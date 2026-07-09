@@ -12,8 +12,15 @@ spec:
       labels: { app: clusterscape }
     spec:
       serviceAccountName: clusterscape
+      # Pin to a3 (the sole control plane, amd64), where the API server AND
+      # Prometheus AND coredns all live locally. clusterscape captures the whole
+      # cluster every INTERVAL_MS — it is network-heavy. On a1 (flaky USB WiFi)
+      # in-cluster DNS to 10.43.0.10 fails and API calls crawl, so captures
+      # overran to ~100s, starved the single Node event loop, and /api/snapshot
+      # (the readiness probe) timed out → pulled from the Service → 503.
+      # Co-locating with its data sources keeps captures local and fast.
       nodeSelector:
-        kubernetes.io/arch: amd64   # CI builds amd64-only
+        inference-club.com/box: a3
       containers:
         - name: bridge
           # tag managed by CI via `images:` in kustomization.yaml
@@ -28,6 +35,9 @@ spec:
             httpGet: { path: /api/snapshot, port: http }
             initialDelaySeconds: 10
             periodSeconds: 15
+            # a full-cluster capture can briefly block the handler; 1s (the
+            # default) is too tight now the cluster is larger (6 nodes/200+ pods).
+            timeoutSeconds: 5
           resources:
             requests: { cpu: 50m, memory: 128Mi }
             limits: { memory: 512Mi }
