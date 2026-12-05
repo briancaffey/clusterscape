@@ -14,9 +14,12 @@
 import { execFileSync } from "node:child_process";
 import { writeFileSync, mkdirSync } from "node:fs";
 
+// KUBECTL overrides the command, e.g. KUBECTL="ssh a3 k3s kubectl" for local
+// dev from a laptop whose kubectl can't reach the API directly.
+const [KUBECTL, ...KUBECTL_PREFIX] = (process.env.KUBECTL ?? "kubectl").split(/\s+/);
 const get = (kind, flags = ["-A"]) =>
   JSON.parse(
-    execFileSync("kubectl", ["get", kind, ...flags, "-o", "json"], {
+    execFileSync(KUBECTL, [...KUBECTL_PREFIX, "get", kind, ...flags, "-o", "json"], {
       maxBuffer: 256 * 1024 * 1024,
     }),
   ).items;

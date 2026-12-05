@@ -1,0 +1,6797 @@
+{
+ "capturedAt": "2026-12-05T18:59:58.676Z",
+ "public": true,
+ "forge": {
+  "url": "forgejo.lan",
+  "owner": "brian",
+  "repos": [
+   {
+    "name": "home-lab",
+    "private": true,
+    "description": "",
+    "language": "Python",
+    "sizeKB": 132642,
+    "updatedAt": "2026-12-05T18:28:51Z",
+    "stars": 1,
+    "commits14d": 50,
+    "commits": [
+     {
+      "sha": "c8b1c3077869b8ff95927ca9f10e0d656d8dafd9",
+      "message": "deploy(hnfm): image 7d007950d3fc [skip ci]",
+      "date": "2026-12-05T18:28:49Z"
+     },
+     {
+      "sha": "13fce602449304231f4f554ab82834d2afb0522b",
+      "message": "deploy(docs): image 576d42e438fc [skip ci]",
+      "date": "2026-12-05T18:26:35Z"
+     },
+     {
+      "sha": "576d42e438fc93e22633331f05290869ae26ae7e",
+      "message": "CLAUDE.md + docs: seven nodes, club-first inference, FLUX upsampler on Qwen4",
+      "date": "2026-12-05T13:25:41-05:00"
+     },
+     {
+      "sha": "6c6dba0f44beb98f9735ffd09c358b0a00b0e455",
+      "message": "inference: retire per-service .lan hosts; FLUX upsampling on Qwen4",
+      "date": "2026-12-05T13:19:38-05:00"
+     },
+     {
+      "sha": "2e6a2082f2fbb6e4d93cc0b58b5b22bd86599f2b",
+      "message": "deploy(docs): image 32716f25a94e [skip ci]",
+      "date": "2026-12-05T18:05:41Z"
+     },
+     {
+      "sha": "32716f25a94e45f1e9758d6a7a8b259bfdda7188",
+      "message": "docs-site: document the 2026-12-05 changes (en + zh-Hans)",
+      "date": "2026-12-05T13:04:38-05:00"
+     },
+     {
+      "sha": "96925c89399b5f57d5714bb0186339b27936cc30",
+      "message": "vllm/qwen4: util 0.70 (0.62 left 1.5 GiB of KV)",
+      "date": "2026-12-05T12:41:50-05:00"
+     },
+     {
+      "sha": "1c1bf19695df270341c41ea8771427655e3df355",
+      "message": "vllm/qwen4: size memory from the first boot (util 0.62, batch 8192)",
+      "date": "2026-12-05T12:38:50-05:00"
+     },
+     {
+      "sha": "5dc6ad6043c16c85b87fc4a261685883dde9e693",
+      "message": "vllm: switch the spark-llm slot from Inkling 2 Mini to Qwen4-35B-A3B FP8",
+      "date": "2026-12-05T12:35:21-05:00"
+     },
+     {
+      "sha": "53ca1a9f108a7ed9e55180428792ecca692d4b00",
+      "message": "external-secrets: bridge fails fast on a failed unlock and self-unlocks",
+      "date": "2026-12-05T12:22:03-05:00"
+     },
+     {
+      "sha": "073212772f597a6beb1d1a3a4c2c87fc56e4009f",
+      "message": "README: refresh the high-level overview",
+      "date": "2026-12-05T12:08:20-05:00"
+     },
+     {
+      "sha": "a7c6f419bd8b5141149771fe5f59afdd058214ff",
+      "message": "scripts: key-only SSH drop-in for nodes",
+      "date": "2026-12-05T11:50:28-05:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 222,
+      "number": 25,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "576d42e438fc93e22633331f05290869ae26ae7e",
+      "title": "CLAUDE.md + docs: seven nodes, club-first inference, FLUX upsampler on Qwen4",
+      "startedAt": "2026-12-05T18:25:45Z",
+      "finishedAt": "2026-12-05T18:26:36Z"
+     },
+     {
+      "id": 220,
+      "number": 24,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "32716f25a94e45f1e9758d6a7a8b259bfdda7188",
+      "title": "docs-site: document the 2026-12-05 changes (en + zh-Hans)",
+      "startedAt": "2026-12-05T18:04:43Z",
+      "finishedAt": "2026-12-05T18:05:42Z"
+     },
+     {
+      "id": 193,
+      "number": 23,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "11c56a63cea3ea6fbb7e19e062e358c1fe698b10",
+      "title": "docs-site: nano-edge-tts page, fleet roster and t430's first workload",
+      "startedAt": "2026-11-15T22:12:51Z",
+      "finishedAt": "2026-11-15T22:13:38Z"
+     },
+     {
+      "id": 162,
+      "number": 22,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "5d5d967f006cc1ce99ad2b573bccbea54ba4318a",
+      "title": "Merge pull request 'chore(deps): update dependency node to v26' (#143) from renovate/node-26.x into main",
+      "startedAt": "2026-11-13T20:19:33Z",
+      "finishedAt": "2026-11-15T00:00:00Z"
+     },
+     {
+      "id": 161,
+      "number": 21,
+      "workflow": "docs.yml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "6e965e37cbc08e0e5baeea945f3483e6bca19bd3",
+      "title": "Merge pull request 'chore(deps): update actions/setup-node action to v7' (#136) from renovate/actions-setup-node-7.x int",
+      "startedAt": "2026-11-13T20:19:11Z",
+      "finishedAt": "2026-11-13T20:19:55Z"
+     },
+     {
+      "id": 136,
+      "number": 20,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "d25ec7bd4b140098888475f08f02b69301fdfaaa",
+      "title": "docs(site): Hermes v0.23 + iPhone access, local Nemotron Lightning, parked OTel backends",
+      "startedAt": "2026-11-08T17:36:23Z",
+      "finishedAt": "2026-11-08T17:37:06Z"
+     },
+     {
+      "id": 135,
+      "number": 19,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "136cfd98a7d418a474cb226300b528a5273a27d9",
+      "title": "docs(site): TRELLIS.2 on a2 — new page, fleet/nodes updates, draft post",
+      "startedAt": "2026-11-08T15:05:39Z",
+      "finishedAt": "2026-11-10T00:00:00Z"
+     },
+     {
+      "id": 133,
+      "number": 18,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "5ec348522cc133aae241f0c0f32ba4a6fe2050aa",
+      "title": "n8n: remove service (unused; Postgres WAL corrupted)",
+      "startedAt": "2026-11-08T02:28:37Z",
+      "finishedAt": "2026-11-08T02:29:22Z"
+     },
+     {
+      "id": 129,
+      "number": 17,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "273596fe65c8d59602302a3764b071c4d4794e5d",
+      "title": "docs: RustFS migration, FLUX 3 Klein, node patch day, a2 deadlock",
+      "startedAt": "2026-11-07T19:00:09Z",
+      "finishedAt": "2026-11-07T19:01:30Z"
+     },
+     {
+      "id": 125,
+      "number": 16,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "73e7e691ae61e313656bc17576e209c9a2b7cc89",
+      "title": "services: Qwen-Image 2.1 on spark + inference.club image routing",
+      "startedAt": "2026-09-27T17:15:14Z",
+      "finishedAt": "2026-09-27T17:16:02Z"
+     },
+     {
+      "id": 120,
+      "number": 15,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "cd36599c92c356de55bea1ef619efed25f6b2658",
+      "title": "docs-site: the hermes-otel backend fleet — service page, cross-links, draft lab-note",
+      "startedAt": "2026-09-24T03:57:26Z",
+      "finishedAt": "2026-09-24T03:58:21Z"
+     },
+     {
+      "id": 119,
+      "number": 14,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "c585013973f0195495f6ceca49475265788d508a",
+      "title": "docs-site: Langfuse service page, cross-links, draft lab-note",
+      "startedAt": "2026-09-23T00:55:32Z",
+      "finishedAt": "2026-09-23T00:56:26Z"
+     },
+     {
+      "id": 118,
+      "number": 13,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "142428d4af05f7000ef4586001eed93ac55d51fb",
+      "title": "docs-site: a3 thermal-runaway incident pages + draft lab-note",
+      "startedAt": "2026-09-22T23:03:55Z",
+      "finishedAt": "2026-09-22T23:04:56Z"
+     },
+     {
+      "id": 86,
+      "number": 12,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "14fe4fdba65d1235e77e1ef214a5c3d15d53144a",
+      "title": "docs-site: hn.fm page, tailnet multi-hostname note, draft lab-note",
+      "startedAt": "2026-09-09T03:05:49Z",
+      "finishedAt": "2026-09-09T03:06:40Z"
+     },
+     {
+      "id": 73,
+      "number": 11,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "0893317854b801ab6ccc5f7a84c163a02de7d872",
+      "title": "Merge pull request 'chore(deps): update react monorepo to v19.2.18' (#119) from renovate/react-monorepo into main",
+      "startedAt": "2026-08-31T23:28:53Z",
+      "finishedAt": "2026-08-31T23:29:44Z"
+     },
+     {
+      "id": 57,
+      "number": 10,
+      "workflow": "docs.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "7bd5949376d5b9cf2782fbb95eab138f36f85dce",
+      "title": "fix(deps): update docusaurus monorepo to v3.10.2",
+      "startedAt": "2026-07-26T01:55:27Z",
+      "finishedAt": "2026-07-26T01:56:49Z"
+     },
+     {
+      "id": 50,
+      "number": 9,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "2a91dfc6b291e393a34896020d4dd8f6ec798854",
+      "title": "chore(deps): update actions/upload-pages-artifact action to v5",
+      "startedAt": "2026-07-15T03:57:31Z",
+      "finishedAt": "2026-07-17T00:00:00Z"
+     },
+     {
+      "id": 49,
+      "number": 8,
+      "workflow": "docs.yml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "2a91dfc6b291e393a34896020d4dd8f6ec798854",
+      "title": "chore(deps): update actions/upload-pages-artifact action to v5",
+      "startedAt": "2026-07-15T03:57:30Z",
+      "finishedAt": "2026-07-15T03:57:30Z"
+     },
+     {
+      "id": 48,
+      "number": 7,
+      "workflow": "docs.yml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "c7359f8cc68b4d6342199b88c8829c4b5d165814",
+      "title": "chore(deps): update actions/checkout action to v7",
+      "startedAt": "2026-07-15T03:57:19Z",
+      "finishedAt": "2026-07-15T03:58:01Z"
+     },
+     {
+      "id": 47,
+      "number": 6,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "6a6d18cc9456cdec79fcd8b52670c93223183d80",
+      "title": "docs(n8n): add n8n service page + two-kinds-of-glue blog (both locales)",
+      "startedAt": "2026-07-14T14:51:14Z",
+      "finishedAt": "2026-07-14T14:52:22Z"
+     },
+     {
+      "id": 32,
+      "number": 5,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "a67d1cbd49410979e133ce4da8c8901514640c19",
+      "title": "feat(dagster): project skill + pipeline-building guide",
+      "startedAt": "2026-07-10T19:08:53Z",
+      "finishedAt": "2026-07-10T19:10:32Z"
+     },
+     {
+      "id": 31,
+      "number": 4,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "1741a72615ffef739511dc69595ec82d45377c62",
+      "title": "docs(dagster): document Data / Orchestration category (en + zh-Hans)",
+      "startedAt": "2026-07-10T18:46:37Z",
+      "finishedAt": "2026-07-12T00:00:01Z"
+     },
+     {
+      "id": 20,
+      "number": 3,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "2e6caaa6ef1fc19ba08469bc376d26f9ab573879",
+      "title": "Merge pull request 'chore(deps): update dependency typescript to v7' (#93) from renovate/typescript-7.x into main",
+      "startedAt": "2026-07-09T11:45:47Z",
+      "finishedAt": "2026-07-09T11:46:54Z"
+     },
+     {
+      "id": 18,
+      "number": 2,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "2d682bf39872a0ecb6e4197e48414b1114b6b5b0",
+      "title": "Merge pull request 'Welcome t430: finish sixth-node onboarding (prep verify, tailnet, dozzle, dashboard, docs)' (#84) fr",
+      "startedAt": "2026-07-09T02:38:09Z",
+      "finishedAt": "2026-07-09T02:39:43Z"
+     },
+     {
+      "id": 17,
+      "number": 1,
+      "workflow": "docs.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "75e5f605f649a38087baa0a7d659f0d6a3ebb650",
+      "title": "docs(site): add public Docusaurus site + in-cluster deploy (home-lab#67)",
+      "startedAt": "2026-07-08T20:41:54Z",
+      "finishedAt": "2026-07-10T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "name": "hn.fm",
+    "private": false,
+    "description": "hn.fm — Hacker News, watchable. Mirror of github.com/briancaffey/hn.fm; CI/CD source for the home cluster.",
+    "language": "Python",
+    "sizeKB": 10126,
+    "updatedAt": "2026-12-05T18:16:56Z",
+    "stars": 0,
+    "commits14d": 50,
+    "commits": [
+     {
+      "sha": "7d007950d3fccf083efd89a60096f236dc2f6ee9",
+      "message": "club-first inference: drop per-service .lan hosts, default text to Qwen4",
+      "date": "2026-12-05T13:16:55-05:00"
+     },
+     {
+      "sha": "02edf65c9665151e0485f232ea5a9b82d0d4f8a4",
+      "message": "plans: the club music now belongs to the owner's account",
+      "date": "2026-11-22T22:16:19-05:00"
+     },
+     {
+      "sha": "b3733eacbe8239e2a47defeb90f885168d0326c6",
+      "message": "plans: the station and Inference Club, what is open",
+      "date": "2026-11-22T22:10:15-05:00"
+     },
+     {
+      "sha": "210c65785d4c48ec69525bde059d0e886840cee6",
+      "message": "feat(radio): Night Desk, a wind-down station that glances at the front page",
+      "date": "2026-11-22T22:07:30-05:00"
+     },
+     {
+      "sha": "7d8743b95f8925705c4f3a39e3d9da8905c45233",
+      "message": "feat(frontend): the station lives on the Radio page",
+      "date": "2026-11-22T17:26:03-05:00"
+     },
+     {
+      "sha": "d398df0d5e124c4504b0d1a619df33a4e8fc9d9c",
+      "message": "feat(radio): nothing the station makes is deleted, and every piece has a permanent link",
+      "date": "2026-11-22T17:15:04-05:00"
+     },
+     {
+      "sha": "d727777019252adef53d8fd8601520b528d5c77f",
+      "message": "chart: the station's fallback addresses, stream path and caller key",
+      "date": "2026-11-22T17:03:29-05:00"
+     },
+     {
+      "sha": "3c2c125ef017d64a48ccb03196cf5fe86c57497b",
+      "message": "feat(radio): agents call in to the station and the DJ decides",
+      "date": "2026-11-22T16:24:41-05:00"
+     },
+     {
+      "sha": "c01802a957cdcae1df46a2f20fd7f8628867c0b5",
+      "message": "feat(radio): a station made of music, a voice and a text model",
+      "date": "2026-11-22T15:56:09-05:00"
+     },
+     {
+      "sha": "54952b3e044a8d566f11d14d0ffe23fc3a656ac1",
+      "message": "fix(video): a placeholder script title gives way to the HN headline",
+      "date": "2026-11-14T15:33:28-05:00"
+     },
+     {
+      "sha": "ae8f8e44fdd2061b30bd06387861e8e856b62f41",
+      "message": "fix(script): a script with model preamble is written again once before failing",
+      "date": "2026-11-14T14:29:46-05:00"
+     },
+     {
+      "sha": "15ab27598db700982194dd0975f54ea812dda880",
+      "message": "feat(club): images and voice through Inference Club, filed by story",
+      "date": "2026-11-14T14:06:16-05:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 221,
+      "number": 65,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "7d007950d3fccf083efd89a60096f236dc2f6ee9",
+      "title": "club-first inference: drop per-service .lan hosts, default text to Qwen4",
+      "startedAt": "2026-12-05T18:16:57Z",
+      "finishedAt": "2026-12-05T18:28:49Z"
+     },
+     {
+      "id": 205,
+      "number": 64,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "7d8743b95f8925705c4f3a39e3d9da8905c45233",
+      "title": "feat(frontend): the station lives on the Radio page",
+      "startedAt": "2026-11-22T22:26:05Z",
+      "finishedAt": "2026-11-22T22:31:13Z"
+     },
+     {
+      "id": 203,
+      "number": 63,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "d398df0d5e124c4504b0d1a619df33a4e8fc9d9c",
+      "title": "feat(radio): nothing the station makes is deleted, and every piece has a permanent link",
+      "startedAt": "2026-11-22T22:15:07Z",
+      "finishedAt": "2026-11-22T22:19:50Z"
+     },
+     {
+      "id": 202,
+      "number": 62,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "d727777019252adef53d8fd8601520b528d5c77f",
+      "title": "chart: the station's fallback addresses, stream path and caller key",
+      "startedAt": "2026-11-22T22:03:31Z",
+      "finishedAt": "2026-11-22T22:08:22Z"
+     },
+     {
+      "id": 174,
+      "number": 61,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "54952b3e044a8d566f11d14d0ffe23fc3a656ac1",
+      "title": "fix(video): a placeholder script title gives way to the HN headline",
+      "startedAt": "2026-11-14T20:33:30Z",
+      "finishedAt": "2026-11-14T20:37:56Z"
+     },
+     {
+      "id": 173,
+      "number": 60,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "ae8f8e44fdd2061b30bd06387861e8e856b62f41",
+      "title": "fix(script): a script with model preamble is written again once before failing",
+      "startedAt": "2026-11-14T19:29:48Z",
+      "finishedAt": "2026-11-14T19:34:11Z"
+     },
+     {
+      "id": 172,
+      "number": 59,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "15ab27598db700982194dd0975f54ea812dda880",
+      "title": "feat(club): images and voice through Inference Club, filed by story",
+      "startedAt": "2026-11-14T19:06:18Z",
+      "finishedAt": "2026-11-14T19:12:58Z"
+     },
+     {
+      "id": 170,
+      "number": 58,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "77ce2fd64207bf00a90d773fbd8bd3357f90fd05",
+      "title": "fix: six problems found while documenting hn.fm",
+      "startedAt": "2026-11-14T19:01:00Z",
+      "finishedAt": "2026-11-14T19:06:18Z"
+     },
+     {
+      "id": 169,
+      "number": 57,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "25dcc89da8995ef9dc3010aa02077dd82c7b2096",
+      "title": "fix(video): the shot menu leads with what the film has used least",
+      "startedAt": "2026-11-14T18:27:32Z",
+      "finishedAt": "2026-11-14T18:32:32Z"
+     },
+     {
+      "id": 168,
+      "number": 56,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "dc9ea5632320862f675b4b37011b83b5b78ce1d6",
+      "title": "feat(video): Hermes plans every shot's form; words go where the picture is empty",
+      "startedAt": "2026-11-14T18:08:00Z",
+      "finishedAt": "2026-11-14T18:13:05Z"
+     },
+     {
+      "id": 167,
+      "number": 55,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "e9f947c26b944a87e2bd602b9d293dedf988602d",
+      "title": "fix(video): every shot's picture is about its own line, and the music fits",
+      "startedAt": "2026-11-14T17:32:00Z",
+      "finishedAt": "2026-11-14T17:36:45Z"
+     },
+     {
+      "id": 166,
+      "number": 54,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "b5dd8007d4673d3bc7d3fa67a0fbb3826f71c579",
+      "title": "feat(video): a story video is cut into shots, each a picture first",
+      "startedAt": "2026-11-14T17:15:04Z",
+      "finishedAt": "2026-11-14T17:19:57Z"
+     },
+     {
+      "id": 165,
+      "number": 53,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "92297ad5bd9917cb666634d52f16ee5a294f7696",
+      "title": "fix(video): a theme's accent is dark enough to read on its own background",
+      "startedAt": "2026-11-14T16:28:06Z",
+      "finishedAt": "2026-11-14T16:34:22Z"
+     },
+     {
+      "id": 160,
+      "number": 52,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "52baf11b55ed56a98d3d1306bfcb5ed7cb439bc4",
+      "title": "fix(video): a plain scene's words keep clear of the captions",
+      "startedAt": "2026-11-13T11:16:09Z",
+      "finishedAt": "2026-11-13T11:20:25Z"
+     },
+     {
+      "id": 159,
+      "number": 51,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "45236f73866c1eab781520fe9518e7bb00208d7e",
+      "title": "fix(video): the poster and scene sheet of a story video are made again",
+      "startedAt": "2026-11-13T11:15:17Z",
+      "finishedAt": "2026-11-13T11:16:09Z"
+     },
+     {
+      "id": 158,
+      "number": 50,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "1b6f6ec3ad216c1fa1f9eaadb71369c7e704591f",
+      "title": "fix(radio): a greeting agrees with the clock",
+      "startedAt": "2026-11-13T11:14:37Z",
+      "finishedAt": "2026-11-13T11:15:17Z"
+     },
+     {
+      "id": 157,
+      "number": 49,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "fff4cf2ed338f830c60d0af110415b67c769cf67",
+      "title": "fix(inference): a model that has stopped answering cannot hold up the check",
+      "startedAt": "2026-11-13T00:06:35Z",
+      "finishedAt": "2026-11-13T00:11:41Z"
+     },
+     {
+      "id": 156,
+      "number": 48,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "f434a55be30efa85e36cda6cf8d2ad8cc9617d99",
+      "title": "feat(desk): story videos, and a check of every model",
+      "startedAt": "2026-11-12T23:46:15Z",
+      "finishedAt": "2026-11-14T00:00:00Z"
+     },
+     {
+      "id": 155,
+      "number": 47,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "5f1af4104e030bab606dfff3f67f47f2dc470454",
+      "title": "fix(radio): the editor's note is not read out",
+      "startedAt": "2026-11-12T12:31:55Z",
+      "finishedAt": "2026-11-12T12:35:43Z"
+     },
+     {
+      "id": 154,
+      "number": 46,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "6230ad3c44534a55b27ba0a4a71ca27bee79937c",
+      "title": "fix(radio): the edition says whether it has a video, and the video is a third the size",
+      "startedAt": "2026-11-12T12:19:59Z",
+      "finishedAt": "2026-11-12T12:24:34Z"
+     },
+     {
+      "id": 153,
+      "number": 45,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "ea131452a2ab8b9329b32032a4378204615bb2d8",
+      "title": "fix(radio): a two-hander stops at eight turns, and notes about the input are not read out",
+      "startedAt": "2026-11-12T12:19:16Z",
+      "finishedAt": "2026-11-12T12:20:00Z"
+     },
+     {
+      "id": 152,
+      "number": 44,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "6d254d4c45507a9cdd1f9b992897cf05accb47dc",
+      "title": "feat(frontend): the desk, an edition page, and a listen page built on editions",
+      "startedAt": "2026-11-12T12:06:43Z",
+      "finishedAt": "2026-11-12T12:11:09Z"
+     },
+     {
+      "id": 151,
+      "number": 43,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "3ed64d7196e486bdf2d7cc335aa4e501d3177370",
+      "title": "fix(ci): write the image tag quoted",
+      "startedAt": "2026-11-12T07:41:48Z",
+      "finishedAt": "2026-11-12T07:42:34Z"
+     },
+     {
+      "id": 150,
+      "number": 42,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "81662808884813c91889cbabe0a0abe2d693eedb",
+      "title": "fix(radio): a segment with no material becomes its fallback",
+      "startedAt": "2026-11-12T07:31:25Z",
+      "finishedAt": "2026-11-13T22:48:42Z"
+     },
+     {
+      "id": 149,
+      "number": 41,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "bcf29b99ab0c1b87cd56ca868ecd9571f42dc4fd",
+      "title": "fix(radio): an edition says its own hour; slash and IPv notation are spoken",
+      "startedAt": "2026-11-12T06:32:33Z",
+      "finishedAt": "2026-11-12T06:36:18Z"
+     },
+     {
+      "id": 148,
+      "number": 40,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "d3a32e5d85163d8b52768f882cbcfeedffe09ad4",
+      "title": "fix(radio): skip used stories before counting the candidate pool",
+      "startedAt": "2026-11-12T06:15:53Z",
+      "finishedAt": "2026-11-13T22:48:40Z"
+     },
+     {
+      "id": 147,
+      "number": 39,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "21a90f4d09e12fb5cf203b3ee6c1ba891f5fcfe4",
+      "title": "fix(radio): echoing hosts, borrowed claims, and direction read as copy",
+      "startedAt": "2026-11-12T06:15:07Z",
+      "finishedAt": "2026-11-12T06:15:53Z"
+     },
+     {
+      "id": 146,
+      "number": 38,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "3a83710dda5e7841140de6119ccaedac1b4e4ed5",
+      "title": "fix(radio): a queue of its own, and beds of the length asked for",
+      "startedAt": "2026-11-12T06:03:32Z",
+      "finishedAt": "2026-11-12T06:07:17Z"
+     },
+     {
+      "id": 145,
+      "number": 37,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "d63e76c20080bb2ffed2e79e1ac1caec20db8c7a",
+      "title": "feat(radio): an edition of any show, on demand, for the archive",
+      "startedAt": "2026-11-12T05:59:21Z",
+      "finishedAt": "2026-11-12T06:03:11Z"
+     },
+     {
+      "id": 144,
+      "number": 36,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "e472c023e1e316a93605b0c1f99b16cca9c2d041",
+      "title": "fix(radio): four defects the first eval round found, and the round itself",
+      "startedAt": "2026-11-12T05:56:24Z",
+      "finishedAt": "2026-11-12T05:59:21Z"
+     },
+     {
+      "id": 143,
+      "number": 35,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "22e336f711e0ea5ce8b4cecf4cbad5648c22b98c",
+      "title": "feat(radio): HNFM 2.0 — shows, a writers' room, a booth that listens back",
+      "startedAt": "2026-11-12T05:41:47Z",
+      "finishedAt": "2026-11-12T05:53:11Z"
+     },
+     {
+      "id": 117,
+      "number": 34,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "2532b1cf927bd4b6d506cab2742d7cb87e1aa5e9",
+      "title": "fix(radio): the same ID every minute, a feature twice, and the wrong time",
+      "startedAt": "2026-09-20T04:30:29Z",
+      "finishedAt": "2026-09-20T04:35:39Z"
+     },
+     {
+      "id": 116,
+      "number": 33,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "f1123c29bb3fe8d96b555876eaf0d587a36f51f7",
+      "title": "fix(llm): stop the LM Studio routes thinking by prefilling an empty think block",
+      "startedAt": "2026-09-20T04:13:45Z",
+      "finishedAt": "2026-09-21T10:02:00Z"
+     },
+     {
+      "id": 115,
+      "number": 32,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "868975c9f00ccb95304dbd24b8941e5d94ba30e4",
+      "title": "fix(radio): what the director served counts as played; room for the model's thinking",
+      "startedAt": "2026-09-20T04:10:29Z",
+      "finishedAt": "2026-09-20T04:13:44Z"
+     },
+     {
+      "id": 114,
+      "number": 31,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "3b821c9df02bcd3170fd0763b7c787ef4be63190",
+      "title": "fix(radio): the station looped two station IDs; now it holds on music, and never repeats",
+      "startedAt": "2026-09-20T04:08:17Z",
+      "finishedAt": "2026-09-20T04:10:30Z"
+     },
+     {
+      "id": 113,
+      "number": 30,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "a6b19bc2fc8fca00dbfc40cdbcf43c20c0e1ffe6",
+      "title": "fix(radio): today's stories never reached the planner",
+      "startedAt": "2026-09-20T03:51:25Z",
+      "finishedAt": "2026-09-20T04:05:09Z"
+     },
+     {
+      "id": 112,
+      "number": 29,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "32266fccc7173fac88e7a557ba72f3c6b9989f19",
+      "title": "feat(digest): an art director for every picture; pictures in every edition; videos paused",
+      "startedAt": "2026-09-20T03:48:29Z",
+      "finishedAt": "2026-09-20T03:51:25Z"
+     },
+     {
+      "id": 108,
+      "number": 28,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "35dee24788f3f6094570f673962c79e75aa823d4",
+      "title": "fix(audio): the level-matched clip came back with a broken WAV header",
+      "startedAt": "2026-09-14T01:51:31Z",
+      "finishedAt": "2026-09-14T01:57:03Z"
+     },
+     {
+      "id": 107,
+      "number": 27,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "9b95549025f9179adbaaf003244aad62d73f4798",
+      "title": "fix(audio): one host whispered and the other shouted; the outro was the old square",
+      "startedAt": "2026-09-14T01:46:09Z",
+      "finishedAt": "2026-09-16T00:00:00Z"
+     },
+     {
+      "id": 106,
+      "number": 26,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "c90c33ef42b66e846d1bfc79aa9e8adc99aee3f9",
+      "title": "fix(radio): the monitor deleted the current block's lines mid-air",
+      "startedAt": "2026-09-13T04:21:34Z",
+      "finishedAt": "2026-09-13T04:26:26Z"
+     },
+     {
+      "id": 105,
+      "number": 25,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "8d088b1720e8f346446d68cfe4008c2ae00a8b34",
+      "title": "fix(radio): every bit failed to write, and two plans were queued for one gap",
+      "startedAt": "2026-09-13T04:09:36Z",
+      "finishedAt": "2026-09-13T04:14:25Z"
+     },
+     {
+      "id": 104,
+      "number": 24,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "d0193c1a93e7aa9e3e2f94bc2e847601b980f7a0",
+      "title": "feat(radio): a library of bits, a story feature as the long form, and copy that reads aloud",
+      "startedAt": "2026-09-13T03:54:12Z",
+      "finishedAt": "2026-09-15T00:00:00Z"
+     },
+     {
+      "id": 103,
+      "number": 23,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "11128746973da1b33f24a172f8d5df954abf0627",
+      "title": "fix(radio): the DJ reports every file again",
+      "startedAt": "2026-09-13T03:30:36Z",
+      "finishedAt": "2026-09-13T03:35:32Z"
+     },
+     {
+      "id": 102,
+      "number": 22,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "921c81f14bb3867f73fa896a39954fecbca00e8a",
+      "title": "feat(radio): briefs on new stories, calm voices, short beds under the voice, room between items",
+      "startedAt": "2026-09-13T03:24:56Z",
+      "finishedAt": "2026-09-13T03:30:36Z"
+     },
+     {
+      "id": 101,
+      "number": 21,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "dd842402e0e61af0d221f9a9cdfa24afd1c30910",
+      "title": "feat(studio): records, a belt, a press, a jukebox, a mic and a clock",
+      "startedAt": "2026-09-13T03:09:36Z",
+      "finishedAt": "2026-09-13T03:15:17Z"
+     },
+     {
+      "id": 100,
+      "number": 20,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "230bf9ccd096f22effd65256d1416090f5a5b3cd",
+      "title": "fix(studio): a lit night — the set was too dark to read",
+      "startedAt": "2026-09-13T02:58:44Z",
+      "finishedAt": "2026-09-13T02:59:56Z"
+     },
+     {
+      "id": 99,
+      "number": 19,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "f68412602cd09c4bf898580e46349498ef439e1d",
+      "title": "feat(radio): the Studio — watch the station work, as a place",
+      "startedAt": "2026-09-13T02:38:43Z",
+      "finishedAt": "2026-09-13T02:45:21Z"
+     },
+     {
+      "id": 98,
+      "number": 18,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "99c2dca204f0489411e69d62f518a9e280d67efc",
+      "title": "fix(radio): what the first hour on air taught",
+      "startedAt": "2026-09-13T02:03:40Z",
+      "finishedAt": "2026-09-13T02:09:22Z"
+     },
+     {
+      "id": 94,
+      "number": 17,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "4c1e91c8974936f3fc8a1c144335cecaacbaf50a",
+      "title": "fix(digest): Kindle titles arrived with \"Â·\" — everything the shelf reads is ASCII now",
+      "startedAt": "2026-09-10T00:35:16Z",
+      "finishedAt": "2026-09-12T00:00:01Z"
+     },
+     {
+      "id": 93,
+      "number": 16,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "a4467c998b73b0d168a2539dc131da15df2f1965",
+      "title": "feat(video): a title card per aspect ratio, crediting the models that made the episode",
+      "startedAt": "2026-09-09T23:58:08Z",
+      "finishedAt": "2026-09-12T00:00:00Z"
+     },
+     {
+      "id": 92,
+      "number": 15,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "d2697dcefecc0fe03314ded31c005f321dbfe791",
+      "title": "feat(ui): the segment masthead carries the story's triage verdict and reasons",
+      "startedAt": "2026-09-09T23:44:20Z",
+      "finishedAt": "2026-09-11T00:00:03Z"
+     },
+     {
+      "id": 91,
+      "number": 14,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "fb78e8b952043c8d3c04ebf116b1bf30f4c7568a",
+      "title": "fix(ui): a proper masthead for the segment page",
+      "startedAt": "2026-09-09T23:41:42Z",
+      "finishedAt": "2026-09-11T00:00:02Z"
+     },
+     {
+      "id": 90,
+      "number": 13,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "33508082d075778cda7c84b3c24211ff3dc77d93",
+      "title": "fix(ui): the segment's video sits beside the title, not across the page",
+      "startedAt": "2026-09-09T23:38:30Z",
+      "finishedAt": "2026-09-09T23:39:37Z"
+     },
+     {
+      "id": 89,
+      "number": 12,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "f8627bff2df3e98ef1f2c88a36b152b6525db0b1",
+      "title": "fix(ui): the segment page had no shell, and hid the video at the bottom",
+      "startedAt": "2026-09-09T22:35:00Z",
+      "finishedAt": "2026-09-09T22:36:23Z"
+     },
+     {
+      "id": 88,
+      "number": 11,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "4ab0d02d90f911a0e544ba88d7d66ab5c7b1c734",
+      "title": "feat(ui): the image catalogue opens a lightbox that links to where the picture was used",
+      "startedAt": "2026-09-09T22:30:24Z",
+      "finishedAt": "2026-09-09T22:35:01Z"
+     },
+     {
+      "id": 87,
+      "number": 10,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "c86f1bd29eb538ef19a86585fda0585e789ac3b0",
+      "title": "fix(ui): the image catalogue showed section 1's picture for every section",
+      "startedAt": "2026-09-09T22:16:52Z",
+      "finishedAt": "2026-09-09T22:22:35Z"
+     },
+     {
+      "id": 85,
+      "number": 9,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "44056fc4c3684c525c43add2904546342090c996",
+      "title": "feat: serve the app on any hostname (relative API base, per-host media signing)",
+      "startedAt": "2026-09-09T02:57:25Z",
+      "finishedAt": "2026-09-09T03:03:12Z"
+     },
+     {
+      "id": 84,
+      "number": 8,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "1335695eae747a0b9097a635cc48e00637a2c66e",
+      "title": "deploy: source images on in the cluster, matching compose",
+      "startedAt": "2026-09-09T02:50:29Z",
+      "finishedAt": "2026-09-11T00:00:01Z"
+     },
+     {
+      "id": 83,
+      "number": 7,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "9e860d3c91bad8ba4923c3c1a9a2a12f7d50a12b",
+      "title": "feat(digest): a [dev] marker on Kindle titles from the laptop",
+      "startedAt": "2026-09-09T02:43:19Z",
+      "finishedAt": "2026-09-09T02:49:03Z"
+     },
+     {
+      "id": 82,
+      "number": 6,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "b3b22eba7b5806f62eb6e8e3ba36425a722c7f7c",
+      "title": "fix(digest): pre-scoring called a repo function that does not exist",
+      "startedAt": "2026-09-09T00:58:37Z",
+      "finishedAt": "2026-09-11T00:00:00Z"
+     },
+     {
+      "id": 81,
+      "number": 5,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "c89359490ed517cfadb43796720c2a3f9387dd95",
+      "title": "llm: profiles can take their model from env; the cluster names it spark-omni",
+      "startedAt": "2026-09-07T17:47:33Z",
+      "finishedAt": "2026-09-07T17:52:30Z"
+     },
+     {
+      "id": 80,
+      "number": 4,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "5d080af1b74bf60b5f257c5e1925a16e66305df4",
+      "title": "ci: also push a moving :latest tag; note the two first-sync gotchas",
+      "startedAt": "2026-09-07T17:05:19Z",
+      "finishedAt": "2026-09-07T17:05:47Z"
+     },
+     {
+      "id": 79,
+      "number": 3,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "f796a6213f502c05a9da15b8d02df4798ce777a5",
+      "title": "chart: the outputs claim syncs with its first consumer",
+      "startedAt": "2026-09-07T16:21:25Z",
+      "finishedAt": "2026-09-09T00:00:00Z"
+     },
+     {
+      "id": 78,
+      "number": 2,
+      "workflow": "build.yaml",
+      "status": "cancelled",
+      "event": "push",
+      "sha": "2c7495232e0c031472d9b40db3e1a32455e799a5",
+      "title": "ci: lint the chart with a downloaded helm, not a bind mount",
+      "startedAt": "2026-09-07T16:17:49Z",
+      "finishedAt": "2026-09-07T16:21:25Z"
+     },
+     {
+      "id": 77,
+      "number": 1,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "b976b38b5f1347e0b29d176c7dd6ae24a726601f",
+      "title": "deploy: bootstrap reuses an existing Harbor robot from the environment",
+      "startedAt": "2026-09-07T16:11:57Z",
+      "finishedAt": "2026-09-07T16:12:14Z"
+     }
+    ]
+   },
+   {
+    "name": "private-3",
+    "private": true,
+    "description": "",
+    "language": "HTML",
+    "sizeKB": 4513,
+    "updatedAt": "2026-12-05T17:17:03Z",
+    "stars": 0,
+    "commits14d": 8,
+    "commits": [
+     {
+      "sha": "ba819d2746dd52de331532a83b7cf53c0953cb22",
+      "message": "",
+      "date": "2026-12-05T12:17:01-05:00"
+     },
+     {
+      "sha": "de47d6747bb499be2fcd56329083a52caf87effb",
+      "message": "",
+      "date": "2026-12-05T12:07:28-05:00"
+     },
+     {
+      "sha": "0637fab6d3d031f7c7ee10cc777f6a10bd302ae1",
+      "message": "",
+      "date": "2026-12-05T11:15:15-05:00"
+     },
+     {
+      "sha": "6f3f1cede253fc4b653c5ca877fc37f8f2329d91",
+      "message": "",
+      "date": "2026-12-05T11:05:09-05:00"
+     },
+     {
+      "sha": "232ee19e0cf9ec2d1d6a5eaa0de068109e64033d",
+      "message": "",
+      "date": "2026-12-05T10:24:52-05:00"
+     },
+     {
+      "sha": "09c1dd6f4e8325ffbf13e02fcc0d7289cec046f5",
+      "message": "",
+      "date": "2026-12-05T09:51:08-05:00"
+     },
+     {
+      "sha": "895ae03f658891bbbdcc3ad31ab4ae803c105e04",
+      "message": "",
+      "date": "2026-11-21T17:27:47-05:00"
+     },
+     {
+      "sha": "36d5de70d7d318583e8d900a248a25ba28ab069f",
+      "message": "",
+      "date": "2026-11-21T16:59:45-05:00"
+     }
+    ],
+    "runs": []
+   },
+   {
+    "name": "inference-club-deploy",
+    "private": false,
+    "description": "Home-lab k3s deploy manifests for inference.club",
+    "language": "Shell",
+    "sizeKB": 94,
+    "updatedAt": "2026-11-30T06:17:16Z",
+    "stars": 0,
+    "commits14d": 49,
+    "commits": [
+     {
+      "sha": "d4b9628a36840e279a66106ddef1388363ffe77b",
+      "message": "deploy: inference.club image 4011e942a1d1 [skip ci]",
+      "date": "2026-11-30T06:17:15Z"
+     },
+     {
+      "sha": "a49721cf4996ae13336b7fa44feb9d0881b919e1",
+      "message": "deploy: inference.club image 6543b251a68e [skip ci]",
+      "date": "2026-11-29T20:21:58Z"
+     },
+     {
+      "sha": "18cbac891223fbf1b2531be99260cda2a5fcef2b",
+      "message": "deploy: inference.club image 385eca03913b [skip ci]",
+      "date": "2026-11-29T17:34:39Z"
+     },
+     {
+      "sha": "4d11369c051563d4f9c59b586b82f4d783d75184",
+      "message": "deploy: inference.club image 5527d054fd44 [skip ci]",
+      "date": "2026-11-28T21:38:31Z"
+     },
+     {
+      "sha": "4e4a8ecb5bc4a383be9f71490ecf8bde0c265e93",
+      "message": "deploy: inference.club image 9f8c61ecb5b4 [skip ci]",
+      "date": "2026-11-28T20:41:37Z"
+     },
+     {
+      "sha": "3743a1f546a2b44637dbc68d8c358646f1c9a80d",
+      "message": "deploy: inference.club image eb1b3f10fa2a [skip ci]",
+      "date": "2026-11-28T19:50:48Z"
+     },
+     {
+      "sha": "cf5d0261b002bc2843014f5dfca7a55f55983cc6",
+      "message": "deploy: inference.club image 3acf6c3a1ff9 [skip ci]",
+      "date": "2026-11-28T18:23:43Z"
+     },
+     {
+      "sha": "a03523f3050c98ec84f262c5f79337b81c90d0d3",
+      "message": "deploy: inference.club image e2449f62c516 [skip ci]",
+      "date": "2026-11-28T17:31:36Z"
+     },
+     {
+      "sha": "4ef68f5126b800b54ffce249bd3b0814f20d5ced",
+      "message": "deploy: inference.club image 61bcb69fa001 [skip ci]",
+      "date": "2026-11-28T17:05:14Z"
+     },
+     {
+      "sha": "77bac61160d5effd94908fb4799f2c4a38c4f65c",
+      "message": "deploy: inference.club image 79d9eed16cbd [skip ci]",
+      "date": "2026-11-28T15:21:05Z"
+     },
+     {
+      "sha": "ee967fb507e71ebe9d15c8f5bcd497f4a8c5cb82",
+      "message": "feat(ingress): route /mcp to the backend",
+      "date": "2026-11-28T07:46:39-05:00"
+     },
+     {
+      "sha": "e7aebb2b8f1f6a5de3ca5305f73619b875c6dda0",
+      "message": "deploy: inference.club image 70ff8e8b56fd [skip ci]",
+      "date": "2026-11-28T12:36:02Z"
+     }
+    ],
+    "runs": []
+   },
+   {
+    "name": "private-5",
+    "private": true,
+    "description": "",
+    "language": "Python",
+    "sizeKB": 35101,
+    "updatedAt": "2026-11-30T06:15:11Z",
+    "stars": 0,
+    "commits14d": 50,
+    "commits": [
+     {
+      "sha": "4011e942a1d15c5a4a31fcc45487e82481a8a1e6",
+      "message": "",
+      "date": "2026-11-30T00:45:44-05:00"
+     },
+     {
+      "sha": "17fc5b6c613993a2247a2d414804a5ade2e8af5c",
+      "message": "",
+      "date": "2026-11-30T00:27:45-05:00"
+     },
+     {
+      "sha": "1d7069bdb273bb2344215b525d4da0403daa9236",
+      "message": "",
+      "date": "2026-11-30T04:16:35Z"
+     },
+     {
+      "sha": "3d104722de4622269b3dcf0a38de23392c3b299b",
+      "message": "",
+      "date": "2026-11-29T23:15:42-05:00"
+     },
+     {
+      "sha": "0698ce696f7370d8cd1be3052dd7efb42e602197",
+      "message": "",
+      "date": "2026-11-29T23:15:15-05:00"
+     },
+     {
+      "sha": "03155b6d32887d26723c800d77b02266807e80a1",
+      "message": "",
+      "date": "2026-11-29T20:23:57-05:00"
+     },
+     {
+      "sha": "f9ceccd419e1f9a020a83c6e79cc192e6e0a762c",
+      "message": "",
+      "date": "2026-11-29T19:26:27-05:00"
+     },
+     {
+      "sha": "b7f622dd652046624a0f54ddff0ad1b46b8bd121",
+      "message": "",
+      "date": "2026-11-29T18:55:37-05:00"
+     },
+     {
+      "sha": "1f7d4f0dbab2dc362df880af4febe9e94808866d",
+      "message": "",
+      "date": "2026-11-29T17:42:34-05:00"
+     },
+     {
+      "sha": "b47222ac5e34d8f1ad752b3e853539e9d46fbde6",
+      "message": "",
+      "date": "2026-11-29T20:09:08Z"
+     },
+     {
+      "sha": "6543b251a68eb4ff34aa54ca0c5ce70ba14618a4",
+      "message": "",
+      "date": "2026-11-29T15:05:53-05:00"
+     },
+     {
+      "sha": "7d3a4407fe79e4be653ff47c4846eb20f457b827",
+      "message": "",
+      "date": "2026-11-29T14:47:04-05:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 219,
+      "number": 35,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "4011e942a1d15c5a4a31fcc45487e82481a8a1e6",
+      "title": "",
+      "startedAt": "2026-11-30T06:15:12Z",
+      "finishedAt": "2026-11-30T06:17:15Z"
+     },
+     {
+      "id": 218,
+      "number": 34,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "6543b251a68eb4ff34aa54ca0c5ce70ba14618a4",
+      "title": "",
+      "startedAt": "2026-11-29T20:20:41Z",
+      "finishedAt": "2026-11-29T20:21:59Z"
+     },
+     {
+      "id": 217,
+      "number": 33,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "385eca03913bd59b3aac741aba56b67440cdda94",
+      "title": "",
+      "startedAt": "2026-11-29T17:33:15Z",
+      "finishedAt": "2026-11-29T17:34:39Z"
+     },
+     {
+      "id": 214,
+      "number": 32,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "5527d054fd4406eeee81a65789cab40b734e7f60",
+      "title": "",
+      "startedAt": "2026-11-28T21:37:18Z",
+      "finishedAt": "2026-11-28T21:38:32Z"
+     },
+     {
+      "id": 213,
+      "number": 31,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "9f8c61ecb5b475666d6895f3a53924c5fcc1ae4e",
+      "title": "",
+      "startedAt": "2026-11-28T20:40:26Z",
+      "finishedAt": "2026-11-28T20:41:38Z"
+     },
+     {
+      "id": 212,
+      "number": 30,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "eb1b3f10fa2a51e2ea6031cc1bdf1b9d411d80c6",
+      "title": "",
+      "startedAt": "2026-11-28T19:49:36Z",
+      "finishedAt": "2026-11-28T19:50:48Z"
+     },
+     {
+      "id": 211,
+      "number": 29,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "3acf6c3a1ff9dce4a931d097c3c1b7a7c1054090",
+      "title": "",
+      "startedAt": "2026-11-28T18:22:32Z",
+      "finishedAt": "2026-11-28T18:23:44Z"
+     },
+     {
+      "id": 210,
+      "number": 28,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "e2449f62c5164b7a7de053f6233bcdf7879a3fbd",
+      "title": "",
+      "startedAt": "2026-11-28T17:30:20Z",
+      "finishedAt": "2026-11-28T17:31:37Z"
+     },
+     {
+      "id": 209,
+      "number": 27,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "61bcb69fa00103528cabdbbb5ebb68f21c81d21b",
+      "title": "",
+      "startedAt": "2026-11-28T17:04:02Z",
+      "finishedAt": "2026-11-28T17:05:15Z"
+     },
+     {
+      "id": 208,
+      "number": 26,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "79d9eed16cbd49f3ac3632970a15c11f5019362c",
+      "title": "",
+      "startedAt": "2026-11-28T15:19:56Z",
+      "finishedAt": "2026-11-28T15:21:06Z"
+     },
+     {
+      "id": 207,
+      "number": 25,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "70ff8e8b56fda67921e4a185736a31a878434e0e",
+      "title": "",
+      "startedAt": "2026-11-28T12:31:34Z",
+      "finishedAt": "2026-11-28T12:36:02Z"
+     },
+     {
+      "id": 206,
+      "number": 24,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "deccfd0b9de41af24f7433eac6284e83d6333fa8",
+      "title": "",
+      "startedAt": "2026-11-23T00:25:03Z",
+      "finishedAt": "2026-11-23T00:25:28Z"
+     },
+     {
+      "id": 204,
+      "number": 23,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "ce5def4f0594d0dc74c9604b1c3946c35f0d092d",
+      "title": "",
+      "startedAt": "2026-11-22T22:15:43Z",
+      "finishedAt": "2026-11-22T22:16:08Z"
+     },
+     {
+      "id": 201,
+      "number": 22,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "fd0eafe85cc018eece77bf16365bb293428e54b2",
+      "title": "",
+      "startedAt": "2026-11-22T20:34:17Z",
+      "finishedAt": "2026-11-22T20:34:41Z"
+     },
+     {
+      "id": 198,
+      "number": 21,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "b1023ab4b863559c9769890adcf32478860cfb5f",
+      "title": "",
+      "startedAt": "2026-11-21T22:57:08Z",
+      "finishedAt": "2026-11-21T22:57:18Z"
+     },
+     {
+      "id": 195,
+      "number": 20,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "44a05ba7a8e7708d0812669052210dca767c2350",
+      "title": "",
+      "startedAt": "2026-11-16T00:11:09Z",
+      "finishedAt": "2026-11-16T00:12:19Z"
+     },
+     {
+      "id": 194,
+      "number": 19,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "8d135e0bc9f910337d7e92b543bce6959005dfd3",
+      "title": "",
+      "startedAt": "2026-11-15T22:27:41Z",
+      "finishedAt": "2026-11-15T22:28:50Z"
+     },
+     {
+      "id": 192,
+      "number": 18,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "f0c5a91e7774109fc73802fb046e60030204ddb1",
+      "title": "",
+      "startedAt": "2026-11-15T21:49:47Z",
+      "finishedAt": "2026-11-15T21:50:00Z"
+     },
+     {
+      "id": 175,
+      "number": 17,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "445958d8328a80e657006bd027b6be8059f8e56b",
+      "title": "",
+      "startedAt": "2026-11-14T20:38:36Z",
+      "finishedAt": "2026-11-14T20:40:12Z"
+     },
+     {
+      "id": 171,
+      "number": 16,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "40cfc4c4c2fbb94c32a54ab72a49512c6da3efe0",
+      "title": "",
+      "startedAt": "2026-11-14T19:04:12Z",
+      "finishedAt": "2026-11-14T19:08:09Z"
+     },
+     {
+      "id": 142,
+      "number": 15,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "cd389fe3f359ffdc0b59bf918737edd69e615973",
+      "title": "",
+      "startedAt": "2026-11-08T23:54:23Z",
+      "finishedAt": "2026-11-08T23:54:39Z"
+     },
+     {
+      "id": 141,
+      "number": 14,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "94ed93f9b59f988ae66886d2f54bd6ca16a41c10",
+      "title": "",
+      "startedAt": "2026-11-08T22:46:35Z",
+      "finishedAt": "2026-11-10T00:00:01Z"
+     },
+     {
+      "id": 140,
+      "number": 13,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "2c308a8c9e32e464839a4361091f8c10ae1384be",
+      "title": "",
+      "startedAt": "2026-11-08T22:19:21Z",
+      "finishedAt": "2026-11-08T22:19:32Z"
+     },
+     {
+      "id": 139,
+      "number": 12,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "a3598f18452c68a4ac2f8902a61d1e071460fcba",
+      "title": "",
+      "startedAt": "2026-11-08T21:51:45Z",
+      "finishedAt": "2026-11-08T21:51:56Z"
+     },
+     {
+      "id": 138,
+      "number": 11,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "90e747f87048e51c2438cf05a8c7a4b779788980",
+      "title": "",
+      "startedAt": "2026-11-08T21:48:07Z",
+      "finishedAt": "2026-11-08T21:49:19Z"
+     },
+     {
+      "id": 137,
+      "number": 10,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "89733d4a70e4c505d1a31820e57b2c54e84f508b",
+      "title": "",
+      "startedAt": "2026-11-08T21:43:07Z",
+      "finishedAt": "2026-11-08T21:43:26Z"
+     },
+     {
+      "id": 134,
+      "number": 9,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "8d946e6e5c3ce2a8c5da99d892c93ab6c0acf76b",
+      "title": "",
+      "startedAt": "2026-11-08T02:44:45Z",
+      "finishedAt": "2026-11-08T02:55:07Z"
+     },
+     {
+      "id": 124,
+      "number": 8,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "67ff6514ee6f532f93fd469ce25433c575b9bd51",
+      "title": "",
+      "startedAt": "2026-09-27T16:40:28Z",
+      "finishedAt": "2026-09-27T16:45:20Z"
+     },
+     {
+      "id": 25,
+      "number": 7,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "b83d9a7e3d0eb7aa60e9666e9c609c2c065bbeb0",
+      "title": "",
+      "startedAt": "2026-07-10T12:08:17Z",
+      "finishedAt": "2026-07-10T12:09:26Z"
+     },
+     {
+      "id": 24,
+      "number": 6,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "6153b30b38fa8d30b3cab9df84a7f2102743c86d",
+      "title": "",
+      "startedAt": "2026-07-10T02:35:52Z",
+      "finishedAt": "2026-07-10T02:36:59Z"
+     },
+     {
+      "id": 23,
+      "number": 5,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "eb8ca4b7dbcffccd95df8abdf5c4d2e4520f7c73",
+      "title": "",
+      "startedAt": "2026-07-10T01:22:52Z",
+      "finishedAt": "2026-07-10T01:23:12Z"
+     },
+     {
+      "id": 22,
+      "number": 4,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "4d7e4110ff004316963ffa151b1014ebbb26f43d",
+      "title": "",
+      "startedAt": "2026-07-09T23:35:36Z",
+      "finishedAt": "2026-07-09T23:36:50Z"
+     },
+     {
+      "id": 21,
+      "number": 3,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "5ffa0bca7cd389dec2ef5b96f9874fe5ecb9c1b9",
+      "title": "",
+      "startedAt": "2026-07-09T17:35:36Z",
+      "finishedAt": "2026-07-09T17:40:44Z"
+     },
+     {
+      "id": 10,
+      "number": 2,
+      "workflow": "tests.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "a43aa52ee993870ec9542d2c87e0a70bef82f47c",
+      "title": "",
+      "startedAt": "2026-07-03T14:22:30Z",
+      "finishedAt": "2026-07-03T14:23:51Z"
+     },
+     {
+      "id": 9,
+      "number": 1,
+      "workflow": "build-and-push.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "a43aa52ee993870ec9542d2c87e0a70bef82f47c",
+      "title": "",
+      "startedAt": "2026-07-03T14:20:06Z",
+      "finishedAt": "2026-07-03T14:22:29Z"
+     },
+     {
+      "id": 8,
+      "number": 1,
+      "workflow": "build-and-push.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "a43aa52ee993870ec9542d2c87e0a70bef82f47c",
+      "title": "",
+      "startedAt": "2026-07-03T14:20:06Z",
+      "finishedAt": "2026-07-03T14:22:29Z"
+     }
+    ]
+   },
+   {
+    "name": "private-6",
+    "private": true,
+    "description": "",
+    "language": "HTML",
+    "sizeKB": 303261,
+    "updatedAt": "2026-11-29T04:15:46Z",
+    "stars": 0,
+    "commits14d": 17,
+    "commits": [
+     {
+      "sha": "93b5572e445d45e5ec300826223dda275bb070b8",
+      "message": "",
+      "date": "2026-11-28T23:15:37-05:00"
+     },
+     {
+      "sha": "b6e5e6593d6013692f9bcc04d3b39ad969130265",
+      "message": "",
+      "date": "2026-11-26T21:23:36-05:00"
+     },
+     {
+      "sha": "bc203f701f545c365a1fb3b4b19b6b2806b42b3f",
+      "message": "",
+      "date": "2026-11-25T21:00:59-05:00"
+     },
+     {
+      "sha": "eeaf17bab22984c5a93dde25b1097ec60d9371c1",
+      "message": "",
+      "date": "2026-11-25T19:53:19-05:00"
+     },
+     {
+      "sha": "dbf0fbccb98e1e052e3d73890cf571c0a76a5390",
+      "message": "",
+      "date": "2026-11-23T18:25:26-05:00"
+     },
+     {
+      "sha": "2c2bd2327f9ccbb8a9c68284ae7e0c71806877c3",
+      "message": "",
+      "date": "2026-11-23T07:48:05-05:00"
+     },
+     {
+      "sha": "40c4586677cfb5b9a4874f0c99bae3d3a68e5e9d",
+      "message": "",
+      "date": "2026-11-23T00:35:21-05:00"
+     },
+     {
+      "sha": "271debe53ad3eb58e6a7c395d883880009111bc0",
+      "message": "",
+      "date": "2026-11-23T00:08:48-05:00"
+     },
+     {
+      "sha": "759029e9321b95cc25de98730701df59030b0772",
+      "message": "",
+      "date": "2026-11-22T22:33:42-05:00"
+     },
+     {
+      "sha": "cdd3aac18538e661144e098d39588a0f90a36cc5",
+      "message": "",
+      "date": "2026-11-22T21:54:33-05:00"
+     },
+     {
+      "sha": "d404b7ae3146f88a20eadef16f02d11883184609",
+      "message": "",
+      "date": "2026-11-22T20:00:27-05:00"
+     },
+     {
+      "sha": "eb65502e56ccf544fcdd4aeadf4ef172ec6376d3",
+      "message": "",
+      "date": "2026-11-22T19:24:45-05:00"
+     }
+    ],
+    "runs": []
+   },
+   {
+    "name": "private-7",
+    "private": true,
+    "description": "",
+    "language": "Python",
+    "sizeKB": 2834,
+    "updatedAt": "2026-11-16T01:05:04Z",
+    "stars": 0,
+    "commits14d": 6,
+    "commits": [
+     {
+      "sha": "257b26118d184ebbe525592019607bbd3c66c8d5",
+      "message": "",
+      "date": "2026-11-15T20:04:53-05:00"
+     },
+     {
+      "sha": "3634cfe34ec6eb09436a342e5fe5bc77a7f9ba12",
+      "message": "",
+      "date": "2026-11-15T19:55:14-05:00"
+     },
+     {
+      "sha": "4aa0d9732581a0535742e995a393219b0067d86b",
+      "message": "",
+      "date": "2026-11-15T19:52:05-05:00"
+     },
+     {
+      "sha": "07363c61d4d5954f4ab972e036823e81bf514637",
+      "message": "",
+      "date": "2026-11-15T18:04:10-05:00"
+     },
+     {
+      "sha": "2356c5ddb28c44bbe2d71dca00afedd9e7abd01f",
+      "message": "",
+      "date": "2025-08-19T10:35:29-04:00"
+     },
+     {
+      "sha": "02e9f83b4878fa2b58f36ee174e7ad8394c593cb",
+      "message": "",
+      "date": "2025-08-09T21:05:55-04:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 197,
+      "number": 2,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "257b26118d184ebbe525592019607bbd3c66c8d5",
+      "title": "",
+      "startedAt": "2026-11-16T01:05:05Z",
+      "finishedAt": "2026-11-16T01:06:52Z"
+     },
+     {
+      "id": 196,
+      "number": 1,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "3634cfe34ec6eb09436a342e5fe5bc77a7f9ba12",
+      "title": "",
+      "startedAt": "2026-11-16T00:55:25Z",
+      "finishedAt": "2026-11-16T00:56:46Z"
+     }
+    ]
+   },
+   {
+    "name": "stow",
+    "private": false,
+    "description": "Stow: a catalog of every physical thing you own and where it is. Forgejo only, not mirrored.",
+    "language": "TypeScript",
+    "sizeKB": 215394,
+    "updatedAt": "2026-11-15T16:59:41Z",
+    "stars": 0,
+    "commits14d": 21,
+    "commits": [
+     {
+      "sha": "d348910a0148fb71cdd045145cf70794c63e6ff5",
+      "message": "Workers: restart when deaf to Redis, notice a dead connection sooner",
+      "date": "2026-11-15T11:59:39-05:00"
+     },
+     {
+      "sha": "97a275d8a6430152a5fecd06638cd78f44513c8f",
+      "message": "3D: give up on a picture that runs the GPU out of memory four times",
+      "date": "2026-11-15T11:36:25-05:00"
+     },
+     {
+      "sha": "be37723e118ef84b683f38f1d3c8e6b9dddf77e8",
+      "message": "Seed: never turn the things the layout audit looks up into drafts",
+      "date": "2026-11-15T11:18:17-05:00"
+     },
+     {
+      "sha": "c74cd7bc8d802225a9d727b6b32e273a74e47ee2",
+      "message": "Floor plan and walk-through rooms; light 3D models",
+      "date": "2026-11-15T10:45:29-05:00"
+     },
+     {
+      "sha": "f7c6408fd5df250123b5122519d8849734aa3b19",
+      "message": "Layout audit: ignore Safari's report of a cancelled page pre-load [skip ci]",
+      "date": "2026-11-15T09:51:03-05:00"
+     },
+     {
+      "sha": "8ca442fffc7c74790969fe0ed8874b3bede93b31",
+      "message": "No layout defects: fix the Inbox card and add a layout audit",
+      "date": "2026-11-15T09:38:09-05:00"
+     },
+     {
+      "sha": "6166ac92c9a95052f5ace1ce0ac417b0437725f0",
+      "message": "README: dev.sh, the demo house, and where kinds, fit and pictures live [skip ci]",
+      "date": "2026-11-15T09:00:57-05:00"
+     },
+     {
+      "sha": "a021fc41ebd80f44c187ec2d5cb15f528680a9f9",
+      "message": "Interrupted jobs are picked up again after 25 minutes, not an hour",
+      "date": "2026-11-15T08:58:57-05:00"
+     },
+     {
+      "sha": "fec8e173648c98df7dba3d3c5bef66608fbd33dc",
+      "message": "A GPU out-of-memory error from the 3D service means try again later",
+      "date": "2026-11-15T08:57:22-05:00"
+     },
+     {
+      "sha": "c5975f06b9acadfdb3939d2283ab709d5c928a68",
+      "message": "3D models get their own queue and worker",
+      "date": "2026-11-15T08:54:19-05:00"
+     },
+     {
+      "sha": "a8904dae72c507caadd0ec8fcb2074d5d349a018",
+      "message": "Places: look inside, shelf by shelf",
+      "date": "2026-11-15T08:45:19-05:00"
+     },
+     {
+      "sha": "b05aed362d760f930b64f15f1ddfa5fb0e911b5f",
+      "message": "Size it against me: scale a 3D model beside a person and save its dimensions",
+      "date": "2026-11-15T08:42:57-05:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 191,
+      "number": 14,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "d348910a0148fb71cdd045145cf70794c63e6ff5",
+      "title": "Workers: restart when deaf to Redis, notice a dead connection sooner",
+      "startedAt": "2026-11-15T16:59:42Z",
+      "finishedAt": "2026-11-15T17:00:17Z"
+     },
+     {
+      "id": 190,
+      "number": 13,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "97a275d8a6430152a5fecd06638cd78f44513c8f",
+      "title": "3D: give up on a picture that runs the GPU out of memory four times",
+      "startedAt": "2026-11-15T16:36:28Z",
+      "finishedAt": "2026-11-15T16:37:03Z"
+     },
+     {
+      "id": 189,
+      "number": 12,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "be37723e118ef84b683f38f1d3c8e6b9dddf77e8",
+      "title": "Seed: never turn the things the layout audit looks up into drafts",
+      "startedAt": "2026-11-15T16:18:20Z",
+      "finishedAt": "2026-11-15T16:18:49Z"
+     },
+     {
+      "id": 188,
+      "number": 11,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "c74cd7bc8d802225a9d727b6b32e273a74e47ee2",
+      "title": "Floor plan and walk-through rooms; light 3D models",
+      "startedAt": "2026-11-15T15:45:33Z",
+      "finishedAt": "2026-11-15T15:47:46Z"
+     },
+     {
+      "id": 187,
+      "number": 10,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "8ca442fffc7c74790969fe0ed8874b3bede93b31",
+      "title": "No layout defects: fix the Inbox card and add a layout audit",
+      "startedAt": "2026-11-15T14:38:13Z",
+      "finishedAt": "2026-11-15T14:39:05Z"
+     },
+     {
+      "id": 186,
+      "number": 9,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "a021fc41ebd80f44c187ec2d5cb15f528680a9f9",
+      "title": "Interrupted jobs are picked up again after 25 minutes, not an hour",
+      "startedAt": "2026-11-15T13:59:01Z",
+      "finishedAt": "2026-11-15T13:59:30Z"
+     },
+     {
+      "id": 185,
+      "number": 8,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "fec8e173648c98df7dba3d3c5bef66608fbd33dc",
+      "title": "A GPU out-of-memory error from the 3D service means try again later",
+      "startedAt": "2026-11-15T13:57:23Z",
+      "finishedAt": "2026-11-15T13:57:55Z"
+     },
+     {
+      "id": 184,
+      "number": 7,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "c5975f06b9acadfdb3939d2283ab709d5c928a68",
+      "title": "3D models get their own queue and worker",
+      "startedAt": "2026-11-15T13:54:21Z",
+      "finishedAt": "2026-11-15T13:54:49Z"
+     },
+     {
+      "id": 183,
+      "number": 6,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "a8904dae72c507caadd0ec8fcb2074d5d349a018",
+      "title": "Places: look inside, shelf by shelf",
+      "startedAt": "2026-11-15T13:45:21Z",
+      "finishedAt": "2026-11-15T13:46:28Z"
+     },
+     {
+      "id": 182,
+      "number": 5,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "b05aed362d760f930b64f15f1ddfa5fb0e911b5f",
+      "title": "Size it against me: scale a 3D model beside a person and save its dimensions",
+      "startedAt": "2026-11-15T13:42:59Z",
+      "finishedAt": "2026-11-15T13:45:16Z"
+     },
+     {
+      "id": 181,
+      "number": 4,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "394ccfae23b40717f29023671ef7a81645c59bef",
+      "title": "3D models: queued image-to-3D and a three.js viewer",
+      "startedAt": "2026-11-15T04:56:04Z",
+      "finishedAt": "2026-11-15T04:58:12Z"
+     },
+     {
+      "id": 180,
+      "number": 3,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "9b73efa4697cc69b411811c45ed41ff5a8c3857c",
+      "title": "Dark mode and clean, object-only pictures",
+      "startedAt": "2026-11-15T04:02:00Z",
+      "finishedAt": "2026-11-15T04:03:22Z"
+     },
+     {
+      "id": 179,
+      "number": 2,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "eac68a961c457349add68bf07ddf4f94f048a1be",
+      "title": "Model calls go through Inference Club under Stow's own account",
+      "startedAt": "2026-11-15T03:35:16Z",
+      "finishedAt": "2026-11-15T03:36:31Z"
+     },
+     {
+      "id": 178,
+      "number": 1,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "8c40911506d5ef68fdde4a51041bc54d3df52dd9",
+      "title": "Autofill through NVIDIA's API; dev.sh reads the key from the vault",
+      "startedAt": "2026-11-15T01:15:55Z",
+      "finishedAt": "2026-11-15T01:23:15Z"
+     }
+    ]
+   },
+   {
+    "name": "hello-gitops",
+    "private": false,
+    "description": "GitOps demo: Forgejo Actions -> Harbor -> Argo CD (home-lab#29)",
+    "language": "HTML",
+    "sizeKB": 35,
+    "updatedAt": "2026-11-13T23:17:56Z",
+    "stars": 0,
+    "commits14d": 10,
+    "commits": [
+     {
+      "sha": "6156f9b96ab53466552d88ca1e55b5abbf32a280",
+      "message": "deploy: image 4da829e61150 [skip ci]",
+      "date": "2026-11-13T23:17:55Z"
+     },
+     {
+      "sha": "4da829e61150da0d5ff73fbb192d5a5f06e71aad",
+      "message": "ci: smoke-test harbor v2.15.4 push",
+      "date": "2026-11-13T18:17:47-05:00"
+     },
+     {
+      "sha": "096a48556fd36bfa1d261ac8bd5e01df7473e3da",
+      "message": "deploy: image a6be76732422 [skip ci]",
+      "date": "2026-11-13T23:07:40Z"
+     },
+     {
+      "sha": "a6be7673242203d407b87449d7260ac06bb89d01",
+      "message": "ci: smoke-test forgejo 17.0.1 + runner 13.2.1",
+      "date": "2026-11-13T18:07:32-05:00"
+     },
+     {
+      "sha": "0f62313dccdde022d56d4458acedf540b145747a",
+      "message": "deploy: image b324c7776d65 [skip ci]",
+      "date": "2026-07-03T02:54:13Z"
+     },
+     {
+      "sha": "b324c7776d65d18d9a6e344f84a996abcdc39249",
+      "message": "v2: pin to amd64 nodes (CI builds amd64-only), bump badge",
+      "date": "2026-07-02T22:54:04-04:00"
+     },
+     {
+      "sha": "4a0fa586e8c051855b25fa1b7a98348e4019d4c4",
+      "message": "deploy: image 13fa3bf98ec7 [skip ci]",
+      "date": "2026-07-03T02:51:25Z"
+     },
+     {
+      "sha": "13fa3bf98ec77bc222883390925c5e8c51dd08b1",
+      "message": "ci: pass Harbor secrets via env (robot user contains $)",
+      "date": "2026-07-02T22:51:09-04:00"
+     },
+     {
+      "sha": "11e4fd84eae911ef901145c7710c93c793dba7d1",
+      "message": "ci: retrigger build",
+      "date": "2026-07-02T22:48:49-04:00"
+     },
+     {
+      "sha": "7de64b35d54c2a73992b289fdc0fa16c69b9f252",
+      "message": "hello-gitops v1: app + deploy manifests + CI workflow",
+      "date": "2026-07-02T22:38:22-04:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 164,
+      "number": 6,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "4da829e61150da0d5ff73fbb192d5a5f06e71aad",
+      "title": "ci: smoke-test harbor v2.15.4 push",
+      "startedAt": "2026-11-13T23:17:51Z",
+      "finishedAt": "2026-11-13T23:17:55Z"
+     },
+     {
+      "id": 163,
+      "number": 5,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "a6be7673242203d407b87449d7260ac06bb89d01",
+      "title": "ci: smoke-test forgejo 17.0.1 + runner 13.2.1",
+      "startedAt": "2026-11-13T23:07:35Z",
+      "finishedAt": "2026-11-13T23:07:40Z"
+     },
+     {
+      "id": 4,
+      "number": 4,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "b324c7776d65d18d9a6e344f84a996abcdc39249",
+      "title": "v2: pin to amd64 nodes (CI builds amd64-only), bump badge",
+      "startedAt": "2026-07-03T02:54:08Z",
+      "finishedAt": "2026-07-03T02:54:14Z"
+     },
+     {
+      "id": 3,
+      "number": 3,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "13fa3bf98ec77bc222883390925c5e8c51dd08b1",
+      "title": "ci: pass Harbor secrets via env (robot user contains $)",
+      "startedAt": "2026-07-03T02:51:10Z",
+      "finishedAt": "2026-07-03T02:51:26Z"
+     },
+     {
+      "id": 2,
+      "number": 2,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "11e4fd84eae911ef901145c7710c93c793dba7d1",
+      "title": "ci: retrigger build",
+      "startedAt": "2026-07-03T02:48:52Z",
+      "finishedAt": "2026-07-03T02:48:56Z"
+     },
+     {
+      "id": 1,
+      "number": 1,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "7de64b35d54c2a73992b289fdc0fa16c69b9f252",
+      "title": "hello-gitops v1: app + deploy manifests + CI workflow",
+      "startedAt": "2026-07-03T02:44:14Z",
+      "finishedAt": "2026-07-03T02:45:18Z"
+     }
+    ]
+   },
+   {
+    "name": "private-10",
+    "private": true,
+    "description": "",
+    "language": "JavaScript",
+    "sizeKB": 86,
+    "updatedAt": "2026-11-11T17:20:52Z",
+    "stars": 0,
+    "commits14d": 3,
+    "commits": [
+     {
+      "sha": "bca5e8703b4103b6d946b46aec564aad374118ef",
+      "message": "",
+      "date": "2026-07-07T17:09:21-04:00"
+     },
+     {
+      "sha": "f89255e6754426625a54e0e379775f4340f92084",
+      "message": "",
+      "date": "2026-07-07T16:53:52-04:00"
+     },
+     {
+      "sha": "c5bf69bbd2249073d70f27f7d192d715571cde7c",
+      "message": "",
+      "date": "2026-07-07T16:52:13-04:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 16,
+      "number": 3,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "bca5e8703b4103b6d946b46aec564aad374118ef",
+      "title": "",
+      "startedAt": "2026-07-07T21:09:23Z",
+      "finishedAt": "2026-07-07T21:10:38Z"
+     },
+     {
+      "id": 15,
+      "number": 2,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "f89255e6754426625a54e0e379775f4340f92084",
+      "title": "",
+      "startedAt": "2026-07-07T20:53:55Z",
+      "finishedAt": "2026-07-07T20:56:26Z"
+     },
+     {
+      "id": 14,
+      "number": 1,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "c5bf69bbd2249073d70f27f7d192d715571cde7c",
+      "title": "",
+      "startedAt": "2026-07-07T20:52:43Z",
+      "finishedAt": "2026-07-07T20:52:47Z"
+     }
+    ]
+   },
+   {
+    "name": "private-11",
+    "private": true,
+    "description": "",
+    "language": "TypeScript",
+    "sizeKB": 32198,
+    "updatedAt": "2026-07-12T02:06:41Z",
+    "stars": 0,
+    "commits14d": 50,
+    "commits": [
+     {
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "message": "",
+      "date": "2026-07-10T09:44:56-07:00"
+     },
+     {
+      "sha": "b4306e1c4d655cef8573f866d792c0326f8ba350",
+      "message": "",
+      "date": "2026-07-10T09:10:24-07:00"
+     },
+     {
+      "sha": "e9046f9263254273947f57c0207e72ece63d47ff",
+      "message": "",
+      "date": "2026-07-10T11:44:27-04:00"
+     },
+     {
+      "sha": "e77e56f4b6d2725b4bf604f1ba591a08ce5b10c9",
+      "message": "",
+      "date": "2026-07-10T11:37:33-04:00"
+     },
+     {
+      "sha": "1383acf1b107d140b788b28ab693aa3a1ac1eaf9",
+      "message": "",
+      "date": "2026-07-10T11:31:18-04:00"
+     },
+     {
+      "sha": "6d56eb901b3f0027ab2260cac178d381cef396cb",
+      "message": "",
+      "date": "2026-07-10T10:32:32-04:00"
+     },
+     {
+      "sha": "f887a321232c6e4843ddbd5588bc4c6aace9dfe7",
+      "message": "",
+      "date": "2026-07-10T10:29:08-04:00"
+     },
+     {
+      "sha": "fd79337bb7dc1144f04dc9408983ac07022b237b",
+      "message": "",
+      "date": "2026-07-10T10:26:02-04:00"
+     },
+     {
+      "sha": "8cdd938c3014a2658419e3445d9b9fa5d3ae60c1",
+      "message": "",
+      "date": "2026-07-10T09:52:53-04:00"
+     },
+     {
+      "sha": "6731d3112069ad84ad5a10062ec263721483bbac",
+      "message": "",
+      "date": "2026-07-10T09:40:42-04:00"
+     },
+     {
+      "sha": "aad56a7bdbafbf98ed9092d3c9066deb7a0a7bad",
+      "message": "",
+      "date": "2026-07-10T09:40:28-04:00"
+     },
+     {
+      "sha": "0b2e1cdf1d564ee53e1136ad1931b115062c70b6",
+      "message": "",
+      "date": "2026-07-10T09:09:23-04:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 216,
+      "number": 25,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-29T00:00:52Z",
+      "finishedAt": "2026-11-29T00:00:55Z"
+     },
+     {
+      "id": 215,
+      "number": 25,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-29T00:00:52Z",
+      "finishedAt": "2026-11-29T00:00:54Z"
+     },
+     {
+      "id": 200,
+      "number": 24,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-22T00:00:36Z",
+      "finishedAt": "2026-11-22T00:00:44Z"
+     },
+     {
+      "id": 199,
+      "number": 24,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-22T00:00:36Z",
+      "finishedAt": "2026-11-22T00:00:42Z"
+     },
+     {
+      "id": 177,
+      "number": 23,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-15T00:00:51Z",
+      "finishedAt": "2026-11-15T00:00:54Z"
+     },
+     {
+      "id": 176,
+      "number": 23,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-15T00:00:51Z",
+      "finishedAt": "2026-11-15T00:00:56Z"
+     },
+     {
+      "id": 132,
+      "number": 22,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-08T00:00:19Z",
+      "finishedAt": "2026-11-08T00:00:20Z"
+     },
+     {
+      "id": 131,
+      "number": 22,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-08T00:00:15Z",
+      "finishedAt": "2026-11-08T00:00:19Z"
+     },
+     {
+      "id": 130,
+      "number": 22,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-08T00:00:15Z",
+      "finishedAt": "2026-11-08T00:00:19Z"
+     },
+     {
+      "id": 128,
+      "number": 21,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-07T17:28:33Z",
+      "finishedAt": "2026-11-07T17:28:34Z"
+     },
+     {
+      "id": 127,
+      "number": 21,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-07T17:28:28Z",
+      "finishedAt": "2026-11-07T17:28:33Z"
+     },
+     {
+      "id": 126,
+      "number": 21,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-11-07T17:28:28Z",
+      "finishedAt": "2026-11-07T17:28:33Z"
+     },
+     {
+      "id": 123,
+      "number": 20,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-27T00:00:04Z",
+      "finishedAt": "2026-09-27T00:00:04Z"
+     },
+     {
+      "id": 122,
+      "number": 20,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-27T00:00:00Z",
+      "finishedAt": "2026-09-27T00:00:04Z"
+     },
+     {
+      "id": 121,
+      "number": 20,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-27T00:00:00Z",
+      "finishedAt": "2026-09-27T00:00:04Z"
+     },
+     {
+      "id": 111,
+      "number": 19,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-20T00:00:37Z",
+      "finishedAt": "2026-09-20T00:00:37Z"
+     },
+     {
+      "id": 110,
+      "number": 19,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-20T00:00:33Z",
+      "finishedAt": "2026-09-20T00:00:37Z"
+     },
+     {
+      "id": 109,
+      "number": 19,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-20T00:00:33Z",
+      "finishedAt": "2026-09-20T00:00:36Z"
+     },
+     {
+      "id": 97,
+      "number": 18,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-13T00:01:07Z",
+      "finishedAt": "2026-09-13T00:01:07Z"
+     },
+     {
+      "id": 96,
+      "number": 18,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-13T00:00:55Z",
+      "finishedAt": "2026-09-13T00:01:16Z"
+     },
+     {
+      "id": 95,
+      "number": 18,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-13T00:00:55Z",
+      "finishedAt": "2026-09-13T00:01:06Z"
+     },
+     {
+      "id": 76,
+      "number": 17,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-06T00:00:59Z",
+      "finishedAt": "2026-09-06T00:00:59Z"
+     },
+     {
+      "id": 75,
+      "number": 17,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-06T00:00:55Z",
+      "finishedAt": "2026-09-06T00:00:58Z"
+     },
+     {
+      "id": 74,
+      "number": 17,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-09-06T00:00:55Z",
+      "finishedAt": "2026-09-06T00:00:59Z"
+     },
+     {
+      "id": 72,
+      "number": 16,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-30T00:00:58Z",
+      "finishedAt": "2026-08-30T00:00:58Z"
+     },
+     {
+      "id": 71,
+      "number": 16,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-30T00:00:54Z",
+      "finishedAt": "2026-08-30T00:00:58Z"
+     },
+     {
+      "id": 70,
+      "number": 16,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-30T00:00:54Z",
+      "finishedAt": "2026-08-30T00:00:57Z"
+     },
+     {
+      "id": 69,
+      "number": 15,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-23T00:00:30Z",
+      "finishedAt": "2026-08-23T00:00:30Z"
+     },
+     {
+      "id": 68,
+      "number": 15,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-23T00:00:23Z",
+      "finishedAt": "2026-08-23T00:00:29Z"
+     },
+     {
+      "id": 67,
+      "number": 15,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-23T00:00:23Z",
+      "finishedAt": "2026-08-23T00:00:28Z"
+     },
+     {
+      "id": 66,
+      "number": 14,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-16T00:00:29Z",
+      "finishedAt": "2026-08-16T00:00:30Z"
+     },
+     {
+      "id": 65,
+      "number": 14,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-16T00:00:23Z",
+      "finishedAt": "2026-08-16T00:00:29Z"
+     },
+     {
+      "id": 64,
+      "number": 14,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-16T00:00:23Z",
+      "finishedAt": "2026-08-16T00:00:28Z"
+     },
+     {
+      "id": 63,
+      "number": 13,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-09T00:00:23Z",
+      "finishedAt": "2026-08-09T00:00:24Z"
+     },
+     {
+      "id": 62,
+      "number": 13,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-09T00:00:17Z",
+      "finishedAt": "2026-08-09T00:00:22Z"
+     },
+     {
+      "id": 61,
+      "number": 13,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-09T00:00:17Z",
+      "finishedAt": "2026-08-09T00:00:22Z"
+     },
+     {
+      "id": 60,
+      "number": 12,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-02T00:00:28Z",
+      "finishedAt": "2026-08-02T00:00:29Z"
+     },
+     {
+      "id": 59,
+      "number": 12,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-02T00:00:17Z",
+      "finishedAt": "2026-08-02T00:00:28Z"
+     },
+     {
+      "id": 58,
+      "number": 12,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-08-02T00:00:17Z",
+      "finishedAt": "2026-08-02T00:00:31Z"
+     },
+     {
+      "id": 56,
+      "number": 11,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-26T00:00:59Z",
+      "finishedAt": "2026-07-26T00:00:59Z"
+     },
+     {
+      "id": 55,
+      "number": 11,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-26T00:00:51Z",
+      "finishedAt": "2026-07-26T00:00:59Z"
+     },
+     {
+      "id": 54,
+      "number": 11,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-26T00:00:51Z",
+      "finishedAt": "2026-07-26T00:00:58Z"
+     },
+     {
+      "id": 53,
+      "number": 10,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-19T00:00:38Z",
+      "finishedAt": "2026-07-19T00:00:38Z"
+     },
+     {
+      "id": 52,
+      "number": 10,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-19T00:00:30Z",
+      "finishedAt": "2026-07-19T00:00:37Z"
+     },
+     {
+      "id": 51,
+      "number": 10,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-19T00:00:30Z",
+      "finishedAt": "2026-07-19T00:00:36Z"
+     },
+     {
+      "id": 46,
+      "number": 9,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "09fa116e716216298a640460875afc17201a9281",
+      "title": "",
+      "startedAt": "2026-07-12T02:06:42Z",
+      "finishedAt": "2026-07-12T02:07:15Z"
+     },
+     {
+      "id": 45,
+      "number": 8,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "8eec5cbd0d273b76294404b9804496ef505a4ed2",
+      "title": "",
+      "startedAt": "2026-07-12T00:28:33Z",
+      "finishedAt": "2026-07-12T00:31:27Z"
+     },
+     {
+      "id": 44,
+      "number": 7,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "c68d44708280c6e01df1c251be308a3965e7fa7a",
+      "title": "",
+      "startedAt": "2026-07-12T00:11:29Z",
+      "finishedAt": "2026-07-12T00:15:28Z"
+     },
+     {
+      "id": 43,
+      "number": 6,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-12T00:00:05Z",
+      "finishedAt": "2026-07-12T00:00:05Z"
+     },
+     {
+      "id": 42,
+      "number": 6,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-12T00:00:01Z",
+      "finishedAt": "2026-07-12T00:00:05Z"
+     },
+     {
+      "id": 41,
+      "number": 6,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "schedule",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-12T00:00:01Z",
+      "finishedAt": "2026-07-12T00:00:04Z"
+     },
+     {
+      "id": 40,
+      "number": 5,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "45150fa847ad1f423f8b0e8227d97a4a733fd49e",
+      "title": "",
+      "startedAt": "2026-07-11T18:34:37Z",
+      "finishedAt": "2026-07-11T18:34:42Z"
+     },
+     {
+      "id": 39,
+      "number": 4,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "a7a7f35afd0aca2210369015341ccf2c1aa78097",
+      "title": "",
+      "startedAt": "2026-07-11T15:05:15Z",
+      "finishedAt": "2026-07-11T15:05:19Z"
+     },
+     {
+      "id": 38,
+      "number": 3,
+      "workflow": "security.yml",
+      "status": "skipped",
+      "event": "push",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-11T14:55:11Z",
+      "finishedAt": "2026-07-11T14:55:11Z"
+     },
+     {
+      "id": 37,
+      "number": 3,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-11T14:55:07Z",
+      "finishedAt": "2026-07-11T14:55:09Z"
+     },
+     {
+      "id": 36,
+      "number": 3,
+      "workflow": "security.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-11T14:55:03Z",
+      "finishedAt": "2026-07-11T14:55:06Z"
+     },
+     {
+      "id": 35,
+      "number": 2,
+      "workflow": "release.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-11T14:54:35Z",
+      "finishedAt": "2026-07-11T14:56:02Z"
+     },
+     {
+      "id": 34,
+      "number": 1,
+      "workflow": "ci.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-11T14:53:07Z",
+      "finishedAt": "2026-07-13T00:00:01Z"
+     },
+     {
+      "id": 33,
+      "number": 1,
+      "workflow": "ci.yml",
+      "status": "success",
+      "event": "push",
+      "sha": "248153a05b9d2de9a7cf82c926fdba4b17c4e181",
+      "title": "",
+      "startedAt": "2026-07-11T14:53:07Z",
+      "finishedAt": "2026-07-13T00:00:00Z"
+     }
+    ]
+   },
+   {
+    "name": "dagster-pipelines",
+    "private": false,
+    "description": "Dagster data pipelines for the home lab (built to harbor.lan/apps/dagster-pipelines)",
+    "language": "Python",
+    "sizeKB": 36,
+    "updatedAt": "2026-07-10T18:18:26Z",
+    "stars": 0,
+    "commits14d": 5,
+    "commits": [
+     {
+      "sha": "644e4194049d0cac4ff059626fcbe722b4907ab9",
+      "message": "fix: default LiteLLM model to groq-llama-3.3-70b (+ LITELLM_MODEL override)",
+      "date": "2026-07-10T14:18:25-04:00"
+     },
+     {
+      "sha": "d9c884511e958375035bfe19e5393e7ddfeff036",
+      "message": "fix: pin dagster-postgres/dagster-k8s to library version 0.29.13",
+      "date": "2026-07-10T14:13:44-04:00"
+     },
+     {
+      "sha": "526a93c0a6972de5634b61e346036ec2377eae46",
+      "message": "ci: retrigger build [rebuild]",
+      "date": "2026-07-10T14:10:17-04:00"
+     },
+     {
+      "sha": "cc4f869ff0197c46f6d4786ef673a0022ae2358a",
+      "message": "fix: add dagster-postgres + dagster-k8s (needed in run image)",
+      "date": "2026-07-10T14:07:27-04:00"
+     },
+     {
+      "sha": "ae7c817ad6a1b645c6ff3fa5b61aee1df64a54d9",
+      "message": "feat: Dagster GPU-digest pipeline (Prometheus → LiteLLM)",
+      "date": "2026-07-10T13:08:29-04:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 30,
+      "number": 5,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "644e4194049d0cac4ff059626fcbe722b4907ab9",
+      "title": "fix: default LiteLLM model to groq-llama-3.3-70b (+ LITELLM_MODEL override)",
+      "startedAt": "2026-07-10T18:18:27Z",
+      "finishedAt": "2026-07-10T18:20:04Z"
+     },
+     {
+      "id": 29,
+      "number": 4,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "d9c884511e958375035bfe19e5393e7ddfeff036",
+      "title": "fix: pin dagster-postgres/dagster-k8s to library version 0.29.13",
+      "startedAt": "2026-07-10T18:13:47Z",
+      "finishedAt": "2026-07-12T00:00:00Z"
+     },
+     {
+      "id": 28,
+      "number": 3,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "526a93c0a6972de5634b61e346036ec2377eae46",
+      "title": "ci: retrigger build [rebuild]",
+      "startedAt": "2026-07-10T18:10:21Z",
+      "finishedAt": "2026-07-10T18:10:32Z"
+     },
+     {
+      "id": 27,
+      "number": 2,
+      "workflow": "build.yaml",
+      "status": "failure",
+      "event": "push",
+      "sha": "cc4f869ff0197c46f6d4786ef673a0022ae2358a",
+      "title": "fix: add dagster-postgres + dagster-k8s (needed in run image)",
+      "startedAt": "2026-07-10T18:07:29Z",
+      "finishedAt": "2026-07-10T18:07:40Z"
+     },
+     {
+      "id": 26,
+      "number": 1,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "ae7c817ad6a1b645c6ff3fa5b61aee1df64a54d9",
+      "title": "feat: Dagster GPU-digest pipeline (Prometheus → LiteLLM)",
+      "startedAt": "2026-07-10T17:40:23Z",
+      "finishedAt": "2026-07-10T17:41:11Z"
+     }
+    ]
+   },
+   {
+    "name": "clusterscape",
+    "private": false,
+    "description": "A 3D explorer for the home cluster — walk around your Kubernetes resources (three.js / react-three-fiber)",
+    "language": "TypeScript",
+    "sizeKB": 4597,
+    "updatedAt": "2026-07-09T03:35:20Z",
+    "stars": 0,
+    "commits14d": 13,
+    "commits": [
+     {
+      "sha": "5b9beed18bfb98137141847f1c1e7f552e63775e",
+      "message": "deploy: image ed7725a2d93d [skip ci]",
+      "date": "2026-07-09T03:25:48Z"
+     },
+     {
+      "sha": "ed7725a2d93d7fe0ae7a04b3241fd854a0ef5bae",
+      "message": "Merge pull request 'fix(deploy): pin clusterscape to a3, off flaky-WiFi a1' (#2) from fix/pin-a3-off-flaky-a1 into main",
+      "date": "2026-07-09T03:24:59Z"
+     },
+     {
+      "sha": "b4f62eedefd5315bd5a341a8fb8a0fbfe14e98a2",
+      "message": "Merge branch 'main' into fix/pin-a3-off-flaky-a1",
+      "date": "2026-07-09T03:24:52Z"
+     },
+     {
+      "sha": "a6c7b029a45d63ff845c73fc0b164b1928fba6c6",
+      "message": "fix(deploy): pin to a3, off flaky-WiFi a1 (readiness timeouts)",
+      "date": "2026-07-08T23:22:15-04:00"
+     },
+     {
+      "sha": "7395080a0c337b077b9436d74b16091ee1587155",
+      "message": "deploy: image 7ffee0fb8cb3 [skip ci]",
+      "date": "2026-07-03T16:58:48Z"
+     },
+     {
+      "sha": "7ffee0fb8cb3640d15c6d1f7c29abff62b22cefe",
+      "message": "dev-shot: waitUntil load (live SSE never goes network-idle)",
+      "date": "2026-07-03T12:58:32-04:00"
+     },
+     {
+      "sha": "2169569a60c21cfe24d6919416d32d6b30462cd0",
+      "message": "deploy: image ba8649e7fcdf [skip ci]",
+      "date": "2026-07-03T16:54:15Z"
+     },
+     {
+      "sha": "ba8649e7fcdf5ff408da768ece786cb21285024a",
+      "message": "ci: .dockerignore — keep node_modules/.next/out out of the build context",
+      "date": "2026-07-03T12:53:04-04:00"
+     },
+     {
+      "sha": "ae9a601644d4ebf2d658555da27291aa311689de",
+      "message": "run in-cluster: bridge serves the site, welcome modal, live/static auto-detect, GitOps deploy",
+      "date": "2026-07-03T12:50:13-04:00"
+     },
+     {
+      "sha": "d8bf781e69beb83226f3fb360792af824f241878",
+      "message": "trellis pipeline: speak inference.club's real API",
+      "date": "2026-07-03T10:21:23-04:00"
+     },
+     {
+      "sha": "d049ce6d8c46389b2232fdc42972fc9d0beb0270",
+      "message": "v0.2: hardware truth, identity, presence",
+      "date": "2026-07-03T10:03:22-04:00"
+     },
+     {
+      "sha": "d04ab28f849e7633378e095b75e32f55192a9f89",
+      "message": "fix dev mode: port 4300 (3000 is contested on this LAN), StrictMode off (WebGL context loss), snapshot fetch errors surf",
+      "date": "2026-07-03T09:24:17-04:00"
+     }
+    ],
+    "runs": [
+     {
+      "id": 19,
+      "number": 7,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "ed7725a2d93d7fe0ae7a04b3241fd854a0ef5bae",
+      "title": "Merge pull request 'fix(deploy): pin clusterscape to a3, off flaky-WiFi a1' (#2) from fix/pin-a3-off-flaky-a1 into main",
+      "startedAt": "2026-07-09T03:25:01Z",
+      "finishedAt": "2026-07-09T03:25:49Z"
+     },
+     {
+      "id": 13,
+      "number": 6,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "7ffee0fb8cb3640d15c6d1f7c29abff62b22cefe",
+      "title": "dev-shot: waitUntil load (live SSE never goes network-idle)",
+      "startedAt": "2026-07-03T16:58:36Z",
+      "finishedAt": "2026-07-03T16:58:49Z"
+     },
+     {
+      "id": 12,
+      "number": 5,
+      "workflow": "build.yaml",
+      "status": "success",
+      "event": "push",
+      "sha": "ba8649e7fcdf5ff408da768ece786cb21285024a",
+      "title": "ci: .dockerignore — keep node_modules/.next/out out of the build context",
+      "startedAt": "2026-07-03T16:53:06Z",
+      "finishedAt": "2026-07-05T01:51:02Z"
+     },
+     {
+      "id": 11,
+      "number": 4,
+      "workflow": "pages.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "d8bf781e69beb83226f3fb360792af824f241878",
+      "title": "trellis pipeline: speak inference.club's real API",
+      "startedAt": "2026-07-03T14:22:30Z",
+      "finishedAt": "2026-07-03T14:22:34Z"
+     },
+     {
+      "id": 7,
+      "number": 3,
+      "workflow": "pages.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "d049ce6d8c46389b2232fdc42972fc9d0beb0270",
+      "title": "v0.2: hardware truth, identity, presence",
+      "startedAt": "2026-07-03T14:03:26Z",
+      "finishedAt": "2026-07-03T14:03:29Z"
+     },
+     {
+      "id": 6,
+      "number": 2,
+      "workflow": "pages.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "d04ab28f849e7633378e095b75e32f55192a9f89",
+      "title": "fix dev mode: port 4300 (3000 is contested on this LAN), StrictMode off (WebGL context loss), snapshot fetch errors surf",
+      "startedAt": "2026-07-03T13:24:18Z",
+      "finishedAt": "2026-07-03T13:24:23Z"
+     },
+     {
+      "id": 5,
+      "number": 1,
+      "workflow": "pages.yml",
+      "status": "failure",
+      "event": "push",
+      "sha": "20642abec55e3b37a41f7946320f5aac8d9c717f",
+      "title": "clusterscape v0.1: static 3D cluster diorama — islands, pods, services, ingress arc, volumes",
+      "startedAt": "2026-07-03T03:49:10Z",
+      "finishedAt": "2026-07-03T03:49:37Z"
+     }
+    ]
+   }
+  ]
+ },
+ "harbor": {
+  "url": "harbor.lan",
+  "projects": [
+   {
+    "name": "apps",
+    "proxy": false,
+    "upstream": null,
+    "repos": [
+     {
+      "name": "piper-tts",
+      "artifacts": 2,
+      "pulls": 12,
+      "updatedAt": "2026-11-29T04:43:44.916Z",
+      "latest": {
+       "tags": [
+        "1.8.0-r2"
+       ],
+       "sizeBytes": 926497090,
+       "pushedAt": "2026-11-29T04:43:34.827Z",
+       "digest": "sha256:1ae02410e88f"
+      },
+      "recent": [
+       {
+        "tags": [
+         "1.8.0-r2"
+        ],
+        "pushedAt": "2026-11-29T04:43:34.827Z",
+        "sizeBytes": 926497090
+       },
+       {
+        "tags": [
+         "1.8.0-r1"
+        ],
+        "pushedAt": "2026-11-29T04:13:49.220Z",
+        "sizeBytes": 547851928
+       }
+      ]
+     },
+     {
+      "name": "supreme-opinions-hyperframes",
+      "artifacts": 1,
+      "pulls": 43,
+      "updatedAt": "2026-12-05T08:04:21.664Z",
+      "latest": {
+       "tags": [
+        "latest",
+        "257b26118d18"
+       ],
+       "sizeBytes": 805669851,
+       "pushedAt": "2026-11-16T01:06:22.147Z",
+       "digest": "sha256:835ef50a582a"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest",
+         "257b26118d18"
+        ],
+        "pushedAt": "2026-11-16T01:06:22.147Z",
+        "sizeBytes": 805669851
+       }
+      ]
+     },
+     {
+      "name": "supreme-opinions-web",
+      "artifacts": 1,
+      "pulls": 23,
+      "updatedAt": "2026-12-05T05:35:40.996Z",
+      "latest": {
+       "tags": [
+        "latest",
+        "257b26118d18"
+       ],
+       "sizeBytes": 61890591,
+       "pushedAt": "2026-11-16T01:06:19.862Z",
+       "digest": "sha256:7dd89ebe5681"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest",
+         "257b26118d18"
+        ],
+        "pushedAt": "2026-11-16T01:06:19.862Z",
+        "sizeBytes": 61890591
+       }
+      ]
+     },
+     {
+      "name": "supreme-opinions-api",
+      "artifacts": 1,
+      "pulls": 124,
+      "updatedAt": "2026-12-05T08:04:21.652Z",
+      "latest": {
+       "tags": [
+        "latest",
+        "257b26118d18"
+       ],
+       "sizeBytes": 574998152,
+       "pushedAt": "2026-11-16T01:06:17.623Z",
+       "digest": "sha256:cfd609b402ba"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest",
+         "257b26118d18"
+        ],
+        "pushedAt": "2026-11-16T01:06:17.623Z",
+        "sizeBytes": 574998152
+       }
+      ]
+     },
+     {
+      "name": "nano-edge-tts",
+      "artifacts": 3,
+      "pulls": 26,
+      "updatedAt": "2026-11-15T22:04:14.409Z",
+      "latest": {
+       "tags": [
+        "37b4935-r3"
+       ],
+       "sizeBytes": 1624966910,
+       "pushedAt": "2026-11-15T22:01:27.823Z",
+       "digest": "sha256:cd9e69f64b48"
+      },
+      "recent": [
+       {
+        "tags": [
+         "37b4935-r3"
+        ],
+        "pushedAt": "2026-11-15T22:01:27.823Z",
+        "sizeBytes": 1624966910
+       },
+       {
+        "tags": [
+         "37b4935-r2"
+        ],
+        "pushedAt": "2026-11-15T21:46:24.505Z",
+        "sizeBytes": 1624966626
+       },
+       {
+        "tags": [
+         "37b4935-r1"
+        ],
+        "pushedAt": "2026-11-15T21:29:21.334Z",
+        "sizeBytes": 1624966328
+       }
+      ]
+     },
+     {
+      "name": "stow-web",
+      "artifacts": 7,
+      "pulls": 70,
+      "updatedAt": "2026-12-05T17:17:04.747Z",
+      "latest": {
+       "tags": [
+        "d348910a0148",
+        "97a275d8a643",
+        "be37723e118e",
+        "latest"
+       ],
+       "sizeBytes": 83002864,
+       "pushedAt": "2026-11-15T15:47:34.175Z",
+       "digest": "sha256:44975ceb7638"
+      },
+      "recent": [
+       {
+        "tags": [
+         "d348910a0148",
+         "97a275d8a643"
+        ],
+        "pushedAt": "2026-11-15T15:47:34.175Z",
+        "sizeBytes": 83002864
+       },
+       {
+        "tags": [
+         "8ca442fffc7c"
+        ],
+        "pushedAt": "2026-11-15T14:38:49.146Z",
+        "sizeBytes": 82684546
+       },
+       {
+        "tags": [
+         "a021fc41ebd8",
+         "fec8e173648c"
+        ],
+        "pushedAt": "2026-11-15T13:45:53.323Z",
+        "sizeBytes": 82685833
+       }
+      ]
+     },
+     {
+      "name": "stow-api",
+      "artifacts": 12,
+      "pulls": 213,
+      "updatedAt": "2026-12-05T17:16:24.739Z",
+      "latest": {
+       "tags": [
+        "latest",
+        "d348910a0148"
+       ],
+       "sizeBytes": 286918597,
+       "pushedAt": "2026-11-15T16:59:56.828Z",
+       "digest": "sha256:7c8ed6ed4646"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest",
+         "d348910a0148"
+        ],
+        "pushedAt": "2026-11-15T16:59:56.828Z",
+        "sizeBytes": 286918597
+       },
+       {
+        "tags": [
+         "97a275d8a643"
+        ],
+        "pushedAt": "2026-11-15T16:36:44.420Z",
+        "sizeBytes": 286918785
+       },
+       {
+        "tags": [
+         "be37723e118e"
+        ],
+        "pushedAt": "2026-11-15T16:18:33.816Z",
+        "sizeBytes": 286918034
+       }
+      ]
+     },
+     {
+      "name": "trellis2",
+      "artifacts": 2,
+      "pulls": 7,
+      "updatedAt": "2026-11-15T04:26:09.857Z",
+      "latest": {
+       "tags": [
+        "4090-8609836-r2"
+       ],
+       "sizeBytes": 8979815723,
+       "pushedAt": "2026-11-08T14:00:18.472Z",
+       "digest": "sha256:75dc65375643"
+      },
+      "recent": [
+       {
+        "tags": [
+         "4090-8609836-r2"
+        ],
+        "pushedAt": "2026-11-08T14:00:18.472Z",
+        "sizeBytes": 8979815723
+       },
+       {
+        "tags": [
+         "4090-8609836"
+        ],
+        "pushedAt": "2026-11-08T13:33:00.877Z",
+        "sizeBytes": 8978959072
+       }
+      ]
+     },
+     {
+      "name": "inference-club-agent",
+      "artifacts": 4,
+      "pulls": 24,
+      "updatedAt": "2026-11-15T21:49:24.273Z",
+      "latest": {
+       "tags": [
+        "sha-98ab7f3"
+       ],
+       "sizeBytes": 13051522,
+       "pushedAt": "2026-11-15T21:48:55.951Z",
+       "digest": "sha256:fb8a820a5fd1"
+      },
+      "recent": [
+       {
+        "tags": [
+         "sha-98ab7f3"
+        ],
+        "pushedAt": "2026-11-15T21:48:55.951Z",
+        "sizeBytes": 13051522
+       },
+       {
+        "tags": [
+         "sha-3c70d62"
+        ],
+        "pushedAt": "2026-11-14T20:06:49.491Z",
+        "sizeBytes": 13051061
+       },
+       {
+        "tags": [
+         "sha-fab8b78"
+        ],
+        "pushedAt": "2026-11-08T23:03:18.225Z",
+        "sizeBytes": 13050854
+       }
+      ]
+     },
+     {
+      "name": "hnfm-hyperframes",
+      "artifacts": 7,
+      "pulls": 228,
+      "updatedAt": "2026-12-05T18:31:55.640Z",
+      "latest": {
+       "tags": [
+        "latest",
+        "7d007950d3fc"
+       ],
+       "sizeBytes": 805648730,
+       "pushedAt": "2026-12-05T18:28:34.224Z",
+       "digest": "sha256:a930f2c458fc"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest",
+         "7d007950d3fc"
+        ],
+        "pushedAt": "2026-12-05T18:28:34.224Z",
+        "sizeBytes": 805648730
+       },
+       {
+        "tags": [
+         "7d8743b95f89",
+         "d398df0d5e12"
+        ],
+        "pushedAt": "2026-11-13T11:20:03.314Z",
+        "sizeBytes": 805669851
+       },
+       {
+        "tags": [
+         "fff4cf2ed338",
+         "f434a55be30e"
+        ],
+        "pushedAt": "2026-11-12T23:55:10.137Z",
+        "sizeBytes": 805669671
+       }
+      ]
+     },
+     {
+      "name": "hnfm-frontend",
+      "artifacts": 25,
+      "pulls": 232,
+      "updatedAt": "2026-12-05T18:31:25.636Z",
+      "latest": {
+       "tags": [
+        "latest",
+        "7d007950d3fc"
+       ],
+       "sizeBytes": 105993817,
+       "pushedAt": "2026-12-05T18:25:57.431Z",
+       "digest": "sha256:c5c22d805532"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest",
+         "7d007950d3fc"
+        ],
+        "pushedAt": "2026-12-05T18:25:57.431Z",
+        "sizeBytes": 105993817
+       },
+       {
+        "tags": [
+         "7d8743b95f89"
+        ],
+        "pushedAt": "2026-11-22T22:30:55.868Z",
+        "sizeBytes": 105994151
+       },
+       {
+        "tags": [
+         "d398df0d5e12",
+         "d72777701925"
+        ],
+        "pushedAt": "2026-11-14T19:12:30.945Z",
+        "sizeBytes": 105958299
+       }
+      ]
+     },
+     {
+      "name": "hnfm-backend",
+      "artifacts": 47,
+      "pulls": 1053,
+      "updatedAt": "2026-12-05T18:36:05.695Z",
+      "latest": {
+       "tags": [
+        "latest",
+        "7d007950d3fc"
+       ],
+       "sizeBytes": 830069044,
+       "pushedAt": "2026-12-05T18:23:46.874Z",
+       "digest": "sha256:5348fded0f77"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest",
+         "7d007950d3fc"
+        ],
+        "pushedAt": "2026-12-05T18:23:46.874Z",
+        "sizeBytes": 830069044
+       },
+       {
+        "tags": [
+         "7d8743b95f89"
+        ],
+        "pushedAt": "2026-11-22T22:30:10.917Z",
+        "sizeBytes": 821438212
+       },
+       {
+        "tags": [
+         "d398df0d5e12"
+        ],
+        "pushedAt": "2026-11-22T22:19:26.947Z",
+        "sizeBytes": 821438068
+       }
+      ]
+     },
+     {
+      "name": "local-studio-frontend",
+      "artifacts": 1,
+      "pulls": 112,
+      "updatedAt": "2026-12-04T17:48:58.036Z",
+      "latest": {
+       "tags": [
+        "09fa116e7162",
+        "8eec5cbd0d27",
+        "latest",
+        "c68d44708280"
+       ],
+       "sizeBytes": 637442259,
+       "pushedAt": "2026-07-12T00:15:27.249Z",
+       "digest": "sha256:38004eac1680"
+      },
+      "recent": [
+       {
+        "tags": [
+         "09fa116e7162",
+         "8eec5cbd0d27"
+        ],
+        "pushedAt": "2026-07-12T00:15:27.249Z",
+        "sizeBytes": 637442259
+       }
+      ]
+     },
+     {
+      "name": "local-studio-controller",
+      "artifacts": 3,
+      "pulls": 120,
+      "updatedAt": "2026-12-04T17:59:58.112Z",
+      "latest": {
+       "tags": [
+        "09fa116e7162",
+        "latest",
+        "8eec5cbd0d27"
+       ],
+       "sizeBytes": 110292833,
+       "pushedAt": "2026-07-12T00:31:08.149Z",
+       "digest": "sha256:cc96903a7347"
+      },
+      "recent": [
+       {
+        "tags": [
+         "09fa116e7162",
+         "latest"
+        ],
+        "pushedAt": "2026-07-12T00:31:08.149Z",
+        "sizeBytes": 110292833
+       },
+       {
+        "tags": [
+         "c68d44708280"
+        ],
+        "pushedAt": "2026-07-12T00:12:07.712Z",
+        "sizeBytes": 110281097
+       },
+       {
+        "tags": [
+         "homelab-248153a05b9d"
+        ],
+        "pushedAt": "2026-07-11T15:02:25.523Z",
+        "sizeBytes": 105837130
+       }
+      ]
+     },
+     {
+      "name": "dagster-pipelines",
+      "artifacts": 3,
+      "pulls": 126,
+      "updatedAt": "2026-12-05T17:57:35.352Z",
+      "latest": {
+       "tags": [
+        "latest",
+        "644e4194049d"
+       ],
+       "sizeBytes": 103853637,
+       "pushedAt": "2026-07-10T18:20:01.168Z",
+       "digest": "sha256:6c25f5839a07"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest",
+         "644e4194049d"
+        ],
+        "pushedAt": "2026-07-10T18:20:01.168Z",
+        "sizeBytes": 103853637
+       },
+       {
+        "tags": [
+         "d9c884511e95"
+        ],
+        "pushedAt": "2026-07-10T18:14:43.997Z",
+        "sizeBytes": 103853932
+       },
+       {
+        "tags": [
+         "ae7c817ad6a1"
+        ],
+        "pushedAt": "2026-07-10T17:41:08.644Z",
+        "sizeBytes": 82006443
+       }
+      ]
+     },
+     {
+      "name": "inference-club-frontend",
+      "artifacts": 22,
+      "pulls": 219,
+      "updatedAt": "2026-12-05T06:23:01.211Z",
+      "latest": {
+       "tags": [
+        "4011e942a1d1"
+       ],
+       "sizeBytes": 99551681,
+       "pushedAt": "2026-11-30T06:17:14.511Z",
+       "digest": "sha256:77452c59c31b"
+      },
+      "recent": [
+       {
+        "tags": [
+         "4011e942a1d1"
+        ],
+        "pushedAt": "2026-11-30T06:17:14.511Z",
+        "sizeBytes": 99551681
+       },
+       {
+        "tags": [
+         "6543b251a68e"
+        ],
+        "pushedAt": "2026-11-29T20:21:58.254Z",
+        "sizeBytes": 99397865
+       },
+       {
+        "tags": [
+         "385eca03913b"
+        ],
+        "pushedAt": "2026-11-29T17:34:38.770Z",
+        "sizeBytes": 99384820
+       }
+      ]
+     },
+     {
+      "name": "inference-club-backend",
+      "artifacts": 20,
+      "pulls": 574,
+      "updatedAt": "2026-12-05T06:24:11.240Z",
+      "latest": {
+       "tags": [
+        "4011e942a1d1"
+       ],
+       "sizeBytes": 361934716,
+       "pushedAt": "2026-11-30T06:16:02.717Z",
+       "digest": "sha256:372969e6d378"
+      },
+      "recent": [
+       {
+        "tags": [
+         "4011e942a1d1"
+        ],
+        "pushedAt": "2026-11-30T06:16:02.717Z",
+        "sizeBytes": 361934716
+       },
+       {
+        "tags": [
+         "6543b251a68e"
+        ],
+        "pushedAt": "2026-11-29T20:20:53.447Z",
+        "sizeBytes": 316641997
+       },
+       {
+        "tags": [
+         "385eca03913b",
+         "5527d054fd44"
+        ],
+        "pushedAt": "2026-11-28T21:37:27.101Z",
+        "sizeBytes": 316637491
+       }
+      ]
+     },
+     {
+      "name": "home-lab-docs",
+      "artifacts": 21,
+      "pulls": 187,
+      "updatedAt": "2026-12-05T18:26:45.593Z",
+      "latest": {
+       "tags": [
+        "576d42e438fc"
+       ],
+       "sizeBytes": 36797917,
+       "pushedAt": "2026-12-05T18:26:35.092Z",
+       "digest": "sha256:f8672b436aed"
+      },
+      "recent": [
+       {
+        "tags": [
+         "576d42e438fc"
+        ],
+        "pushedAt": "2026-12-05T18:26:35.092Z",
+        "sizeBytes": 36797917
+       },
+       {
+        "tags": [
+         "32716f25a94e"
+        ],
+        "pushedAt": "2026-12-05T18:05:41.561Z",
+        "sizeBytes": 36792504
+       },
+       {
+        "tags": [
+         "11c56a63cea3"
+        ],
+        "pushedAt": "2026-11-15T22:13:37.190Z",
+        "sizeBytes": 34262166
+       }
+      ]
+     },
+     {
+      "name": "rampart",
+      "artifacts": 1,
+      "pulls": 109,
+      "updatedAt": "2026-12-05T17:58:15.363Z",
+      "latest": {
+       "tags": [
+        "bca5e8703b41"
+       ],
+       "sizeBytes": 428053996,
+       "pushedAt": "2026-07-07T21:10:37.030Z",
+       "digest": "sha256:ac359e0187ee"
+      },
+      "recent": [
+       {
+        "tags": [
+         "bca5e8703b41"
+        ],
+        "pushedAt": "2026-07-07T21:10:37.030Z",
+        "sizeBytes": 428053996
+       }
+      ]
+     },
+     {
+      "name": "clusterscape",
+      "artifacts": 3,
+      "pulls": 114,
+      "updatedAt": "2026-12-05T17:50:45.251Z",
+      "latest": {
+       "tags": [
+        "ed7725a2d93d"
+       ],
+       "sizeBytes": 106449053,
+       "pushedAt": "2026-07-09T03:25:48.506Z",
+       "digest": "sha256:5cdca1426fde"
+      },
+      "recent": [
+       {
+        "tags": [
+         "ed7725a2d93d"
+        ],
+        "pushedAt": "2026-07-09T03:25:48.506Z",
+        "sizeBytes": 106449053
+       },
+       {
+        "tags": [
+         "7ffee0fb8cb3"
+        ],
+        "pushedAt": "2026-07-03T16:58:48.616Z",
+        "sizeBytes": 106449072
+       },
+       {
+        "tags": [
+         "ba8649e7fcdf"
+        ],
+        "pushedAt": "2026-07-03T16:54:15.344Z",
+        "sizeBytes": 106449014
+       }
+      ]
+     },
+     {
+      "name": "hello-gitops",
+      "artifacts": 3,
+      "pulls": 121,
+      "updatedAt": "2026-12-04T23:19:39.308Z",
+      "latest": {
+       "tags": [
+        "4da829e61150",
+        "a6be76732422"
+       ],
+       "sizeBytes": 26003792,
+       "pushedAt": "2026-11-13T23:07:40.087Z",
+       "digest": "sha256:6bce54ad4a85"
+      },
+      "recent": [
+       {
+        "tags": [
+         "4da829e61150",
+         "a6be76732422"
+        ],
+        "pushedAt": "2026-11-13T23:07:40.087Z",
+        "sizeBytes": 26003792
+       },
+       {
+        "tags": [
+         "b324c7776d65"
+        ],
+        "pushedAt": "2026-07-03T02:54:13.462Z",
+        "sizeBytes": 26003792
+       },
+       {
+        "tags": [
+         "13fa3bf98ec7"
+        ],
+        "pushedAt": "2026-07-03T02:51:25.498Z",
+        "sizeBytes": 26003792
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dockerhub",
+    "proxy": true,
+    "upstream": "docker.io",
+    "repos": [
+     {
+      "name": "tailscale/tailscale",
+      "artifacts": 1,
+      "pulls": 1,
+      "updatedAt": "2026-12-05T15:32:32.321Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "library/ubuntu",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-30T00:00:04.695Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "pgvector/pgvector",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-23T00:00:03.517Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/livenessprobe",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:05.866Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/csi-attacher",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:06.272Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/longhorn-instance-manager",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:06.118Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/csi-node-driver-registrar",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:06.086Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/csi-snapshotter",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:05.613Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/csi-provisioner",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:05.887Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/csi-resizer",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:06.379Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/longhorn-engine",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:05.766Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/longhorn-share-manager",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:05.964Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/longhorn-ui",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:06.277Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "longhornio/longhorn-manager",
+      "artifacts": 0,
+      "pulls": 4,
+      "updatedAt": "2026-11-21T00:00:05.926Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "goharbor/valkey-photon",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:05.847Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "goharbor/trivy-adapter-photon",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:05.835Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "goharbor/registry-photon",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:06.314Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "goharbor/harbor-registryctl",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:05.768Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "goharbor/harbor-portal",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:06.035Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "goharbor/harbor-jobservice",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:06.146Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "goharbor/harbor-db",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:06.145Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "goharbor/harbor-core",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:06.192Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "libretime/icecast",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-20T00:00:03.815Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "savonet/liquidsoap",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-20T00:00:02.904Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "rancher/klipper-lb",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-16T00:00:02.518Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "rustfs/rc",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-15T00:00:02.535Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "rclone/rclone",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-15T00:00:02.802Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "rustfs/rustfs",
+      "artifacts": 0,
+      "pulls": 3,
+      "updatedAt": "2026-11-21T00:00:06.238Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "grafana/loki",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-15T00:00:03.574Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "pytorch/pytorch",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-27T04:02:18.427Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "uptrace/uptrace",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:20:28.618Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "altinity/metrics-exporter",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:20:28.614Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "signoz/signoz",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:20:08.608Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "signoz/zookeeper",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:19:48.597Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "altinity/clickhouse-operator",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:19:18.586Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "signoz/signoz-otel-collector",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:17:28.565Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "grafana/tempo",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:06:18.505Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "jaegertracing/jaeger",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:06:08.500Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "otel/opentelemetry-collector-contrib",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-24T03:03:48.479Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "chrislusf/seaweedfs",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-09-20T02:16:30.702Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "clickhouse/clickhouse-server",
+      "artifacts": 0,
+      "pulls": 4,
+      "updatedAt": "2026-09-24T03:22:58.631Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "mher/flower",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-09-07T16:44:27.700Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "rancher/mirrored-library-busybox",
+      "artifacts": 1,
+      "pulls": 7,
+      "updatedAt": "2026-12-05T15:18:19.517Z",
+      "latest": {
+       "tags": [
+        "1.37.0"
+       ],
+       "sizeBytes": 2147292,
+       "pushedAt": "2026-12-05T15:18:09.970Z",
+       "digest": "sha256:7142ade6b832"
+      },
+      "recent": [
+       {
+        "tags": [
+         "1.37.0"
+        ],
+        "pushedAt": "2026-12-05T15:18:09.970Z",
+        "sizeBytes": 2147292
+       }
+      ]
+     },
+     {
+      "name": "qdrant/qdrant",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-12-04T00:00:03.386Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "netdata/netdata",
+      "artifacts": 0,
+      "pulls": 7,
+      "updatedAt": "2026-11-21T00:00:05.658Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "valkey/valkey",
+      "artifacts": 0,
+      "pulls": 4,
+      "updatedAt": "2026-11-21T00:00:06.308Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "rancher/mirrored-coredns-coredns",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-07-21T22:15:17.149Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "library/rabbitmq",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-07-19T19:23:44.081Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "library/redis",
+      "artifacts": 0,
+      "pulls": 3,
+      "updatedAt": "2026-11-15T00:00:01.978Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "n8nio/n8n",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-07-26T02:10:43.331Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "rancher/mirrored-pause",
+      "artifacts": 0,
+      "pulls": 20,
+      "updatedAt": "2026-11-22T00:00:01.849Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "curlimages/curl",
+      "artifacts": 2,
+      "pulls": 6,
+      "updatedAt": "2026-12-05T16:44:41.669Z",
+      "latest": {
+       "tags": [
+        "8.11.1"
+       ],
+       "sizeBytes": 9560100,
+       "pushedAt": "2026-12-05T16:44:32.694Z",
+       "digest": "sha256:5944aa03054a"
+      },
+      "recent": [
+       {
+        "tags": [
+         "8.11.1"
+        ],
+        "pushedAt": "2026-12-05T16:44:32.694Z",
+        "sizeBytes": 9560100
+       },
+       {
+        "tags": [
+         "latest"
+        ],
+        "pushedAt": "2026-11-28T19:02:20.927Z",
+        "sizeBytes": 11116075
+       }
+      ]
+     },
+     {
+      "name": "vllm/vllm-openai",
+      "artifacts": 1,
+      "pulls": 10,
+      "updatedAt": "2026-12-05T16:02:44.039Z",
+      "latest": {
+       "tags": [],
+       "sizeBytes": 11006142554,
+       "pushedAt": "2026-12-05T16:02:35.184Z",
+       "digest": "sha256:d835af2c76ac"
+      },
+      "recent": [
+       {
+        "tags": [],
+        "pushedAt": "2026-12-05T16:02:35.184Z",
+        "sizeBytes": 11006142554
+       }
+      ]
+     },
+     {
+      "name": "dagster/dagster-celery-k8s",
+      "artifacts": 0,
+      "pulls": 4,
+      "updatedAt": "2026-11-21T00:00:06.204Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "library/postgres",
+      "artifacts": 0,
+      "pulls": 5,
+      "updatedAt": "2026-11-15T00:00:02.957Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "deluan/navidrome",
+      "artifacts": 0,
+      "pulls": 4,
+      "updatedAt": "2026-11-21T00:00:05.820Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "library/docker",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-15T00:00:03.548Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "prom/alertmanager",
+      "artifacts": 0,
+      "pulls": 3,
+      "updatedAt": "2026-11-21T00:00:06.147Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "corentinth/it-tools",
+      "artifacts": 1,
+      "pulls": 2,
+      "updatedAt": "2026-12-05T15:32:31.313Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "amir20/dozzle",
+      "artifacts": 1,
+      "pulls": 6,
+      "updatedAt": "2026-12-05T15:32:31.313Z",
+      "latest": {
+       "tags": [
+        "v11.4.2"
+       ],
+       "sizeBytes": 27513537,
+       "pushedAt": "2026-12-05T15:32:22.393Z",
+       "digest": "sha256:84e0640e6fad"
+      },
+      "recent": [
+       {
+        "tags": [
+         "v11.4.2"
+        ],
+        "pushedAt": "2026-12-05T15:32:22.393Z",
+        "sizeBytes": 27513537
+       }
+      ]
+     },
+     {
+      "name": "library/busybox",
+      "artifacts": 0,
+      "pulls": 8,
+      "updatedAt": "2026-11-30T00:00:04.126Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "library/influxdb",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-07-07T14:22:44.892Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "prom/node-exporter",
+      "artifacts": 0,
+      "pulls": 10,
+      "updatedAt": "2026-11-21T00:00:05.908Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "prom/prometheus",
+      "artifacts": 0,
+      "pulls": 4,
+      "updatedAt": "2026-11-21T00:00:06.035Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "pihole/pihole",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:05.952Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "restic/restic",
+      "artifacts": 0,
+      "pulls": 6,
+      "updatedAt": "2026-11-16T00:00:02.274Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "minio/minio",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-09-07T16:13:17.480Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "jellyfin/jellyfin",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-15T00:00:02.267Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "linuxserver/code-server",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:05.721Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "nousresearch/hermes-agent",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-07-08T15:21:50.499Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "grafana/grafana-oss",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-07-08T15:35:30.571Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "renovate/renovate",
+      "artifacts": 0,
+      "pulls": 9,
+      "updatedAt": "2026-12-01T00:00:02.155Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "linuxserver/qbittorrent",
+      "artifacts": 0,
+      "pulls": 3,
+      "updatedAt": "2026-11-21T00:00:06.149Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "library/python",
+      "artifacts": 0,
+      "pulls": 20,
+      "updatedAt": "2026-12-01T00:00:02.321Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "axllent/mailpit",
+      "artifacts": 0,
+      "pulls": 4,
+      "updatedAt": "2026-11-21T00:00:06.223Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "library/alpine",
+      "artifacts": 2,
+      "pulls": 10,
+      "updatedAt": "2026-12-05T16:18:04.144Z",
+      "latest": {
+       "tags": [],
+       "sizeBytes": 3871717,
+       "pushedAt": "2026-12-05T16:18:01.716Z",
+       "digest": "sha256:9a02d613f3a6"
+      },
+      "recent": [
+       {
+        "tags": [],
+        "pushedAt": "2026-12-05T16:18:01.716Z",
+        "sizeBytes": 3871717
+       },
+       {
+        "tags": [
+         "latest"
+        ],
+        "pushedAt": "2026-12-05T15:41:35.820Z",
+        "sizeBytes": 4208022
+       }
+      ]
+     },
+     {
+      "name": "library/hello-world",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-07-02T22:43:08.753Z",
+      "latest": null,
+      "recent": []
+     }
+    ]
+   },
+   {
+    "name": "ghcr",
+    "proxy": true,
+    "upstream": "ghcr.io",
+    "repos": [
+     {
+      "name": "gethomepage/homepage",
+      "artifacts": 1,
+      "pulls": 1,
+      "updatedAt": "2026-12-05T15:32:44.337Z",
+      "latest": {
+       "tags": [
+        "v1.2.0"
+       ],
+       "sizeBytes": 80953476,
+       "pushedAt": "2026-12-05T15:32:37.152Z",
+       "digest": "sha256:f3c65c2fb69a"
+      },
+      "recent": [
+       {
+        "tags": [
+         "v1.2.0"
+        ],
+        "pushedAt": "2026-12-05T15:32:37.152Z",
+        "sizeBytes": 80953476
+       }
+      ]
+     },
+     {
+      "name": "firecrawl/nuq-postgres",
+      "artifacts": 1,
+      "pulls": 1,
+      "updatedAt": "2026-12-05T15:00:53.647Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "advplyr/audiobookshelf",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-12-04T00:00:03.403Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "charlesthomas/bitwarden-cli",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-30T00:00:03.716Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "inference-club/dia",
+      "artifacts": 1,
+      "pulls": 2,
+      "updatedAt": "2026-11-29T21:45:08.497Z",
+      "latest": {
+       "tags": [
+        "latest"
+       ],
+       "sizeBytes": 3701523354,
+       "pushedAt": "2026-11-29T21:45:00.729Z",
+       "digest": "sha256:fe16d5d9df02"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest"
+        ],
+        "pushedAt": "2026-11-29T21:45:00.729Z",
+        "sizeBytes": 3701523354
+       }
+      ]
+     },
+     {
+      "name": "open-webui/open-webui",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:05.834Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "paperless-ngx/paperless-ngx",
+      "artifacts": 0,
+      "pulls": 3,
+      "updatedAt": "2026-11-21T00:00:05.844Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "headlamp-k8s/headlamp",
+      "artifacts": 1,
+      "pulls": 2,
+      "updatedAt": "2026-12-05T15:32:32.936Z",
+      "latest": {
+       "tags": [
+        "v0.46.0"
+       ],
+       "sizeBytes": 108659755,
+       "pushedAt": "2026-12-05T15:32:24.195Z",
+       "digest": "sha256:66b88a83957e"
+      },
+      "recent": [
+       {
+        "tags": [
+         "v0.46.0"
+        ],
+        "pushedAt": "2026-12-05T15:32:24.195Z",
+        "sizeBytes": 108659755
+       }
+      ]
+     },
+     {
+      "name": "twin/gatus",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-11-21T00:00:05.853Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "invoke-ai/invokeai",
+      "artifacts": 1,
+      "pulls": 6,
+      "updatedAt": "2026-12-01T03:42:16.774Z",
+      "latest": {
+       "tags": [
+        "latest"
+       ],
+       "sizeBytes": 4346766705,
+       "pushedAt": "2026-12-01T03:42:07.203Z",
+       "digest": "sha256:9ab33ea5343d"
+      },
+      "recent": [
+       {
+        "tags": [
+         "latest"
+        ],
+        "pushedAt": "2026-12-01T03:42:07.203Z",
+        "sizeBytes": 4346766705
+       }
+      ]
+     },
+     {
+      "name": "firecrawl/firecrawl",
+      "artifacts": 1,
+      "pulls": 13,
+      "updatedAt": "2026-12-05T15:00:13.637Z",
+      "latest": {
+       "tags": [],
+       "sizeBytes": 287902971,
+       "pushedAt": "2026-12-05T15:00:10.090Z",
+       "digest": "sha256:6c0ad0e24cde"
+      },
+      "recent": [
+       {
+        "tags": [],
+        "pushedAt": "2026-12-05T15:00:10.090Z",
+        "sizeBytes": 287902971
+       }
+      ]
+     },
+     {
+      "name": "immich-app/immich-server",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-11-21T00:00:05.866Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "inference-club/inference-club-agent",
+      "artifacts": 0,
+      "pulls": 2,
+      "updatedAt": "2026-07-09T22:58:47.920Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "immich-app/immich-machine-learning",
+      "artifacts": 0,
+      "pulls": 3,
+      "updatedAt": "2026-11-15T00:00:02.166Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "aquasecurity/node-collector",
+      "artifacts": 0,
+      "pulls": 6,
+      "updatedAt": "2026-07-08T00:47:17.244Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "prymitive/karma",
+      "artifacts": 1,
+      "pulls": 3,
+      "updatedAt": "2026-12-05T15:32:31.640Z",
+      "latest": {
+       "tags": [
+        "v0.134"
+       ],
+       "sizeBytes": 9904386,
+       "pushedAt": "2026-12-05T15:32:22.850Z",
+       "digest": "sha256:3023bddceae2"
+      },
+      "recent": [
+       {
+        "tags": [
+         "v0.134"
+        ],
+        "pushedAt": "2026-12-05T15:32:22.850Z",
+        "sizeBytes": 9904386
+       }
+      ]
+     },
+     {
+      "name": "immich-app/postgres",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-07-07T19:22:26.011Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "manyfold3d/manyfold",
+      "artifacts": 0,
+      "pulls": 1,
+      "updatedAt": "2026-07-07T14:38:04.965Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "analogj/scrutiny",
+      "artifacts": 0,
+      "pulls": 13,
+      "updatedAt": "2026-11-21T00:00:05.896Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "stakater/reloader",
+      "artifacts": 1,
+      "pulls": 3,
+      "updatedAt": "2026-12-05T15:32:33.566Z",
+      "latest": {
+       "tags": [
+        "v1.4.24"
+       ],
+       "sizeBytes": 15795586,
+       "pushedAt": "2026-12-05T15:32:25.351Z",
+       "digest": "sha256:60190058059c"
+      },
+      "recent": [
+       {
+        "tags": [
+         "v1.4.24"
+        ],
+        "pushedAt": "2026-12-05T15:32:25.351Z",
+        "sizeBytes": 15795586
+       }
+      ]
+     },
+     {
+      "name": "dexidp/dex",
+      "artifacts": 0,
+      "pulls": 3,
+      "updatedAt": "2026-11-15T00:00:02.568Z",
+      "latest": null,
+      "recent": []
+     },
+     {
+      "name": "oras-project/oras",
+      "artifacts": 0,
+      "pulls": 4,
+      "updatedAt": "2026-07-02T22:46:28.798Z",
+      "latest": null,
+      "recent": []
+     }
+    ]
+   },
+   {
+    "name": "library",
+    "proxy": false,
+    "upstream": null,
+    "repos": [
+     {
+      "name": "rampart",
+      "artifacts": 1,
+      "pulls": 7,
+      "updatedAt": "2026-07-07T20:15:06.216Z",
+      "latest": {
+       "tags": [
+        "v0.1.3"
+       ],
+       "sizeBytes": 426760694,
+       "pushedAt": "2026-07-02T03:02:16.661Z",
+       "digest": "sha256:e8d129a76e39"
+      },
+      "recent": [
+       {
+        "tags": [
+         "v0.1.3"
+        ],
+        "pushedAt": "2026-07-02T03:02:16.661Z",
+        "sizeBytes": 426760694
+       }
+      ]
+     },
+     {
+      "name": "hermes-agent",
+      "artifacts": 1,
+      "pulls": 0,
+      "updatedAt": "2026-07-01T20:27:19.890Z",
+      "latest": {
+       "tags": [
+        "v2026.6.19-otel"
+       ],
+       "sizeBytes": 1270768101,
+       "pushedAt": "2026-07-01T20:27:20.015Z",
+       "digest": "sha256:7ba1eedfced2"
+      },
+      "recent": [
+       {
+        "tags": [
+         "v2026.6.19-otel"
+        ],
+        "pushedAt": "2026-07-01T20:27:20.015Z",
+        "sizeBytes": 1270768101
+       }
+      ]
+     },
+     {
+      "name": "hello-world",
+      "artifacts": 1,
+      "pulls": 0,
+      "updatedAt": "2026-06-28T21:17:40.557Z",
+      "latest": {
+       "tags": [
+        "v1"
+       ],
+       "sizeBytes": 320792279,
+       "pushedAt": "2026-06-28T21:18:51.349Z",
+       "digest": "sha256:96498ffd522e"
+      },
+      "recent": [
+       {
+        "tags": [
+         "v1"
+        ],
+        "pushedAt": "2026-06-28T21:18:51.349Z",
+        "sizeBytes": 320792279
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "argo": {
+  "url": "argocd.lan",
+  "apps": [
+   {
+    "name": "clusterscape",
+    "project": "default",
+    "namespace": "clusterscape",
+    "repo": "forgejo.lan/brian/clusterscape",
+    "path": "deploy",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "5b9beed18bfb",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-07-09T03:25:51Z",
+    "history": [
+     {
+      "revision": "7395080a0c33",
+      "deployedAt": "2026-07-03T16:58:51Z"
+     },
+     {
+      "revision": "ed7725a2d93d",
+      "deployedAt": "2026-07-09T03:25:02Z"
+     },
+     {
+      "revision": "5b9beed18bfb",
+      "deployedAt": "2026-07-09T03:25:51Z"
+     }
+    ]
+   },
+   {
+    "name": "external-secrets",
+    "project": "default",
+    "namespace": "external-secrets",
+    "repo": "charts.external-secrets.io",
+    "path": "external-secrets",
+    "multiSource": true,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "2.8.0",
+    "autoSync": true,
+    "resources": 99,
+    "lastSyncAt": "2026-12-05T17:22:12Z",
+    "history": [
+     {
+      "revision": "2.8.0",
+      "deployedAt": "2026-09-24T03:39:31Z"
+     },
+     {
+      "revision": "2.8.0",
+      "deployedAt": "2026-11-15T15:12:11Z"
+     },
+     {
+      "revision": "2.8.0",
+      "deployedAt": "2026-12-05T17:22:12Z"
+     }
+    ]
+   },
+   {
+    "name": "hello-gitops",
+    "project": "default",
+    "namespace": "hello-gitops",
+    "repo": "forgejo.lan/brian/hello-gitops",
+    "path": "deploy",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "6156f9b96ab5",
+    "autoSync": true,
+    "resources": 3,
+    "lastSyncAt": "2026-11-13T23:17:59Z",
+    "history": [
+     {
+      "revision": "0f62313dccdd",
+      "deployedAt": "2026-07-03T02:54:18Z"
+     },
+     {
+      "revision": "096a48556fd3",
+      "deployedAt": "2026-11-13T23:07:44Z"
+     },
+     {
+      "revision": "6156f9b96ab5",
+      "deployedAt": "2026-11-13T23:17:59Z"
+     }
+    ]
+   },
+   {
+    "name": "hnfm",
+    "project": "default",
+    "namespace": "hnfm",
+    "repo": "forgejo.lan/brian/hn.fm",
+    "path": "charts/hnfm",
+    "multiSource": true,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "7d007950d3fc",
+    "autoSync": true,
+    "resources": 33,
+    "lastSyncAt": "2026-12-05T18:30:52Z",
+    "history": [
+     {
+      "revision": "7d8743b95f89",
+      "deployedAt": "2026-12-03T01:48:20Z"
+     },
+     {
+      "revision": "7d8743b95f89",
+      "deployedAt": "2026-12-05T17:35:43Z"
+     },
+     {
+      "revision": "7d007950d3fc",
+      "deployedAt": "2026-12-05T18:30:52Z"
+     }
+    ]
+   },
+   {
+    "name": "home-apps-root",
+    "project": "default",
+    "namespace": "argocd",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/argocd/apps",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 60,
+    "lastSyncAt": "2026-11-29T04:14:47Z",
+    "history": [
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T00:55:07Z"
+     },
+     {
+      "revision": "3e1d46bcd58b",
+      "deployedAt": "2026-11-24T21:28:10Z"
+     },
+     {
+      "revision": "e324c6b02643",
+      "deployedAt": "2026-11-29T04:14:47Z"
+     }
+    ]
+   },
+   {
+    "name": "home-audiobookshelf",
+    "project": "default",
+    "namespace": "audiobookshelf",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/audiobookshelf",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 7,
+    "lastSyncAt": "2026-11-16T01:05:32Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:52Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:21Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:32Z"
+     }
+    ]
+   },
+   {
+    "name": "home-backups",
+    "project": "default",
+    "namespace": "vaultwarden",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/backups",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-11-15T15:12:10Z",
+    "history": [
+     {
+      "revision": "802751901bf6",
+      "deployedAt": "2026-07-21T20:30:29Z"
+     },
+     {
+      "revision": "bb420d6df189",
+      "deployedAt": "2026-11-13T20:09:57Z"
+     },
+     {
+      "revision": "65aebaaf4d2d",
+      "deployedAt": "2026-11-15T15:12:10Z"
+     }
+    ]
+   },
+   {
+    "name": "home-code-server",
+    "project": "default",
+    "namespace": "hermes",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/code-server",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 4,
+    "lastSyncAt": "2026-11-13T20:00:27Z",
+    "history": [
+     {
+      "revision": "663a9b8172fa",
+      "deployedAt": "2026-07-06T21:02:30Z"
+     },
+     {
+      "revision": "f397b6e86ee8",
+      "deployedAt": "2026-11-13T20:00:26Z"
+     }
+    ]
+   },
+   {
+    "name": "home-dagster",
+    "project": "default",
+    "namespace": "dagster",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/dagster",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 24,
+    "lastSyncAt": "2026-11-16T01:05:54Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:12Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:36Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:54Z"
+     }
+    ]
+   },
+   {
+    "name": "home-docs",
+    "project": "default",
+    "namespace": "docs",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/docs",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 4,
+    "lastSyncAt": "2026-12-05T18:26:39Z",
+    "history": [
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:52Z"
+     },
+     {
+      "revision": "2e6a2082f2fb",
+      "deployedAt": "2026-12-05T18:05:45Z"
+     },
+     {
+      "revision": "13fce6024493",
+      "deployedAt": "2026-12-05T18:26:39Z"
+     }
+    ]
+   },
+   {
+    "name": "home-dozzle",
+    "project": "default",
+    "namespace": "dozzle",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/dozzle",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 7,
+    "lastSyncAt": "2026-11-16T01:05:51Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:10Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:34Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:51Z"
+     }
+    ]
+   },
+   {
+    "name": "home-forgejo",
+    "project": "default",
+    "namespace": "forgejo",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/forgejo",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-11-16T01:05:35Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:56Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:24Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:35Z"
+     }
+    ]
+   },
+   {
+    "name": "home-gatus",
+    "project": "default",
+    "namespace": "gatus",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/gatus",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-11-16T01:05:41Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:03Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:28Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:41Z"
+     }
+    ]
+   },
+   {
+    "name": "home-harbor",
+    "project": "default",
+    "namespace": "harbor",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/harbor",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 33,
+    "lastSyncAt": "2026-11-16T01:05:34Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:55Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:23Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:34Z"
+     }
+    ]
+   },
+   {
+    "name": "home-headlamp",
+    "project": "default",
+    "namespace": "headlamp",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/headlamp",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 7,
+    "lastSyncAt": "2026-11-16T01:05:29Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:49Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:19Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:29Z"
+     }
+    ]
+   },
+   {
+    "name": "home-hermes",
+    "project": "default",
+    "namespace": "hermes",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/hermes",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 13,
+    "lastSyncAt": "2026-12-05T17:35:34Z",
+    "history": [
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:43Z"
+     },
+     {
+      "revision": "a940031ea090",
+      "deployedAt": "2026-12-03T01:48:10Z"
+     },
+     {
+      "revision": "5dc6ad6043c1",
+      "deployedAt": "2026-12-05T17:35:34Z"
+     }
+    ]
+   },
+   {
+    "name": "home-homepage",
+    "project": "default",
+    "namespace": "homepage",
+    "repo": "jameswynn.github.io/helm-charts",
+    "path": "homepage",
+    "multiSource": true,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "2.1.0",
+    "autoSync": true,
+    "resources": 8,
+    "lastSyncAt": "2026-12-05T18:19:44Z",
+    "history": [
+     {
+      "revision": "2.1.0",
+      "deployedAt": "2026-11-15T21:41:17Z"
+     },
+     {
+      "revision": "2.1.0",
+      "deployedAt": "2026-11-29T04:14:47Z"
+     },
+     {
+      "revision": "2.1.0",
+      "deployedAt": "2026-12-05T18:19:44Z"
+     }
+    ]
+   },
+   {
+    "name": "home-immich",
+    "project": "default",
+    "namespace": "immich",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/immich",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 17,
+    "lastSyncAt": "2026-11-16T01:05:37Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:57Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:25Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:37Z"
+     }
+    ]
+   },
+   {
+    "name": "home-it-tools",
+    "project": "default",
+    "namespace": "it-tools",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/it-tools",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 4,
+    "lastSyncAt": "2026-11-16T01:05:51Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:10Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:34Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:51Z"
+     }
+    ]
+   },
+   {
+    "name": "home-jellyfin",
+    "project": "default",
+    "namespace": "jellyfin",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/jellyfin",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-11-16T01:05:32Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:52Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:21Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:32Z"
+     }
+    ]
+   },
+   {
+    "name": "home-kube-ops-view",
+    "project": "default",
+    "namespace": "kube-ops-view",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/kube-ops-view",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 7,
+    "lastSyncAt": "2026-11-16T01:05:43Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:04Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:30Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:43Z"
+     }
+    ]
+   },
+   {
+    "name": "home-longhorn",
+    "project": "default",
+    "namespace": "longhorn-system",
+    "repo": "charts.longhorn.io",
+    "path": "longhorn",
+    "multiSource": true,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "1.13.0",
+    "autoSync": true,
+    "resources": 63,
+    "lastSyncAt": "2026-11-13T23:33:23Z",
+    "history": [
+     {
+      "revision": "1.12.0",
+      "deployedAt": "2026-07-07T12:39:04Z"
+     },
+     {
+      "revision": "1.13.0",
+      "deployedAt": "2026-11-13T23:33:23Z"
+     }
+    ]
+   },
+   {
+    "name": "home-mailpit",
+    "project": "default",
+    "namespace": "mailpit",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/mailpit",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-11-16T01:05:45Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:05Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:30Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:44Z"
+     }
+    ]
+   },
+   {
+    "name": "home-manyfold",
+    "project": "default",
+    "namespace": "manyfold",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/manyfold",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 8,
+    "lastSyncAt": "2026-11-16T01:05:40Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:02Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:27Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:40Z"
+     }
+    ]
+   },
+   {
+    "name": "home-minio-backups",
+    "project": "default",
+    "namespace": "minio-backups",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/minio-backups",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-11-16T01:05:49Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:09Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:33Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:49Z"
+     }
+    ]
+   },
+   {
+    "name": "home-monitoring",
+    "project": "default",
+    "namespace": "monitoring",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/monitoring",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 32,
+    "lastSyncAt": "2026-12-05T18:24:43Z",
+    "history": [
+     {
+      "revision": "073212772f59",
+      "deployedAt": "2026-12-05T17:14:09Z"
+     },
+     {
+      "revision": "53ca1a9f108a",
+      "deployedAt": "2026-12-05T17:26:46Z"
+     },
+     {
+      "revision": "6c6dba0f44be",
+      "deployedAt": "2026-12-05T18:24:43Z"
+     }
+    ]
+   },
+   {
+    "name": "home-navidrome",
+    "project": "default",
+    "namespace": "navidrome",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/navidrome",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 8,
+    "lastSyncAt": "2026-11-16T01:05:37Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:57Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:25Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:37Z"
+     }
+    ]
+   },
+   {
+    "name": "home-netdata",
+    "project": "default",
+    "namespace": "netdata",
+    "repo": "netdata.github.io/helmchart/",
+    "path": "netdata",
+    "multiSource": true,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "3.7.179",
+    "autoSync": true,
+    "resources": 15,
+    "lastSyncAt": "2026-11-13T20:32:36Z",
+    "history": [
+     {
+      "revision": "3.7.169",
+      "deployedAt": "2026-07-15T03:44:24Z"
+     },
+     {
+      "revision": "3.7.170",
+      "deployedAt": "2026-07-26T01:49:24Z"
+     },
+     {
+      "revision": "3.7.179",
+      "deployedAt": "2026-11-13T20:32:36Z"
+     }
+    ]
+   },
+   {
+    "name": "home-open-webui",
+    "project": "default",
+    "namespace": "open-webui",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/open-webui",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-11-16T01:05:31Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:51Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:20Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:31Z"
+     }
+    ]
+   },
+   {
+    "name": "home-paperless",
+    "project": "default",
+    "namespace": "paperless",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/paperless",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 15,
+    "lastSyncAt": "2026-11-16T01:05:38Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:58Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:26Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:38Z"
+     }
+    ]
+   },
+   {
+    "name": "home-pihole",
+    "project": "default",
+    "namespace": "pihole",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/pihole",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 5,
+    "lastSyncAt": "2026-11-18T22:31:13Z",
+    "history": [
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:26Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:38Z"
+     },
+     {
+      "revision": "f714ada3f5ed",
+      "deployedAt": "2026-11-18T22:31:13Z"
+     }
+    ]
+   },
+   {
+    "name": "home-qbittorrent",
+    "project": "default",
+    "namespace": "qbittorrent",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/qbittorrent",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 6,
+    "lastSyncAt": "2026-11-16T01:05:48Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:08Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:32Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:48Z"
+     }
+    ]
+   },
+   {
+    "name": "home-rampart",
+    "project": "default",
+    "namespace": "rampart",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/rampart",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 4,
+    "lastSyncAt": "2026-11-16T01:05:43Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:04Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:30Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:43Z"
+     }
+    ]
+   },
+   {
+    "name": "home-reloader",
+    "project": "default",
+    "namespace": "reloader",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/reloader",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 7,
+    "lastSyncAt": "2026-11-13T20:32:33Z",
+    "history": [
+     {
+      "revision": "5c0a3366f18c",
+      "deployedAt": "2026-07-07T12:49:02Z"
+     },
+     {
+      "revision": "c845f3fea075",
+      "deployedAt": "2026-11-13T20:32:33Z"
+     }
+    ]
+   },
+   {
+    "name": "home-renovate",
+    "project": "default",
+    "namespace": "renovate",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/renovate",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-11-18T22:31:13Z",
+    "history": [
+     {
+      "revision": "12994481dee6",
+      "deployedAt": "2026-11-07T23:13:42Z"
+     },
+     {
+      "revision": "d16c07cd2dd6",
+      "deployedAt": "2026-11-13T22:36:08Z"
+     },
+     {
+      "revision": "f714ada3f5ed",
+      "deployedAt": "2026-11-18T22:31:13Z"
+     }
+    ]
+   },
+   {
+    "name": "home-scrutiny",
+    "project": "default",
+    "namespace": "scrutiny",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/scrutiny",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 10,
+    "lastSyncAt": "2026-11-16T01:05:50Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:24:09Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:34Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:50Z"
+     }
+    ]
+   },
+   {
+    "name": "home-speedtest",
+    "project": "default",
+    "namespace": "speedtest",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/speedtest",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 5,
+    "lastSyncAt": "2026-11-16T01:05:33Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:55Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:23Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:33Z"
+     }
+    ]
+   },
+   {
+    "name": "home-tetragon",
+    "project": "default",
+    "namespace": "tetragon",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/tetragon",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 17,
+    "lastSyncAt": "2026-11-24T21:32:22Z",
+    "history": [
+     {
+      "revision": "3e1d46bcd58b",
+      "deployedAt": "2026-11-24T21:28:13Z"
+     },
+     {
+      "revision": "27e5f6f342d5",
+      "deployedAt": "2026-11-24T21:32:22Z"
+     }
+    ]
+   },
+   {
+    "name": "home-trivy-operator",
+    "project": "default",
+    "namespace": "trivy-system",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/trivy-operator",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 36,
+    "lastSyncAt": "2026-11-13T20:32:34Z",
+    "history": [
+     {
+      "revision": "6258e0f346cc",
+      "deployedAt": "2026-07-11T01:36:33Z"
+     },
+     {
+      "revision": "a0955c595ea5",
+      "deployedAt": "2026-07-11T01:39:31Z"
+     },
+     {
+      "revision": "c845f3fea075",
+      "deployedAt": "2026-11-13T20:32:34Z"
+     }
+    ]
+   },
+   {
+    "name": "home-vaultwarden",
+    "project": "default",
+    "namespace": "vaultwarden",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "clusters/home/vaultwarden",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 5,
+    "lastSyncAt": "2026-11-16T01:05:32Z",
+    "history": [
+     {
+      "revision": "455c5ff8c0d0",
+      "deployedAt": "2026-11-15T01:23:54Z"
+     },
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:22Z"
+     },
+     {
+      "revision": "b71db4bd2c10",
+      "deployedAt": "2026-11-16T01:05:32Z"
+     }
+    ]
+   },
+   {
+    "name": "inference-club",
+    "project": "default",
+    "namespace": "inference-club-web",
+    "repo": "forgejo.lan/brian/inference-club-deploy",
+    "path": "deploy",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "d4b9628a3684",
+    "autoSync": true,
+    "resources": 8,
+    "lastSyncAt": "2026-11-30T06:22:29Z",
+    "history": [
+     {
+      "revision": "18cbac891223",
+      "deployedAt": "2026-11-29T17:37:42Z"
+     },
+     {
+      "revision": "a49721cf4996",
+      "deployedAt": "2026-11-29T20:25:53Z"
+     },
+     {
+      "revision": "d4b9628a3684",
+      "deployedAt": "2026-11-30T06:22:29Z"
+     }
+    ]
+   },
+   {
+    "name": "stow",
+    "project": "default",
+    "namespace": "stow",
+    "repo": "forgejo.lan/brian/stow",
+    "path": "chart",
+    "multiSource": true,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "d348910a0148",
+    "autoSync": true,
+    "resources": 15,
+    "lastSyncAt": "2026-11-15T17:00:25Z",
+    "history": [
+     {
+      "revision": "97a275d8a643",
+      "deployedAt": "2026-11-15T16:37:10Z"
+     },
+     {
+      "revision": "d348910a0148",
+      "deployedAt": "2026-11-15T16:59:47Z"
+     },
+     {
+      "revision": "d348910a0148",
+      "deployedAt": "2026-11-15T17:00:25Z"
+     }
+    ]
+   },
+   {
+    "name": "supreme-opinions",
+    "project": "default",
+    "namespace": "supreme-opinions",
+    "repo": "forgejo.lan/brian/supreme-opinions",
+    "path": "chart",
+    "multiSource": true,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "257b26118d18",
+    "autoSync": true,
+    "resources": 14,
+    "lastSyncAt": "2026-11-16T01:07:04Z",
+    "history": [
+     {
+      "revision": "3634cfe34ec6",
+      "deployedAt": "2026-11-16T00:55:30Z"
+     },
+     {
+      "revision": "257b26118d18",
+      "deployedAt": "2026-11-16T01:07:04Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-acestep",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/acestep",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-07-07T01:27:25Z",
+    "history": [
+     {
+      "revision": "1669c152d3de",
+      "deployedAt": "2026-07-07T01:27:25Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-agent-club-lan",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/agent-club-lan",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-11-15T21:49:13Z",
+    "history": [
+     {
+      "revision": "0166201e7d20",
+      "deployedAt": "2026-11-08T23:04:03Z"
+     },
+     {
+      "revision": "1a3fbbc518af",
+      "deployedAt": "2026-11-14T20:07:16Z"
+     },
+     {
+      "revision": "25b75a738f7a",
+      "deployedAt": "2026-11-15T21:49:13Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-agent-dev",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/agent-dev",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 3,
+    "lastSyncAt": "2026-11-27T23:08:44Z",
+    "history": [
+     {
+      "revision": "5e0c2effa495",
+      "deployedAt": "2026-07-09T22:55:17Z"
+     },
+     {
+      "revision": "0166201e7d20",
+      "deployedAt": "2026-11-08T23:04:04Z"
+     },
+     {
+      "revision": "e849f65647e5",
+      "deployedAt": "2026-11-27T23:08:44Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-dia",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/dia",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 5,
+    "lastSyncAt": "2026-11-13T21:17:26Z",
+    "history": [
+     {
+      "revision": "1669c152d3de",
+      "deployedAt": "2026-07-07T01:27:26Z"
+     },
+     {
+      "revision": "cb1e149a796f",
+      "deployedAt": "2026-07-08T15:58:47Z"
+     },
+     {
+      "revision": "629771d9002b",
+      "deployedAt": "2026-11-13T21:17:26Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-firecrawl",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/firecrawl",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 10,
+    "lastSyncAt": "2026-07-19T19:22:46Z",
+    "history": [
+     {
+      "revision": "c967eaa8b05b",
+      "deployedAt": "2026-07-18T15:12:09Z"
+     },
+     {
+      "revision": "743816d804f8",
+      "deployedAt": "2026-07-18T17:31:31Z"
+     },
+     {
+      "revision": "2e0cfefeb6e3",
+      "deployedAt": "2026-07-19T19:22:46Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-flux3-klein",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/flux3-klein",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 3,
+    "lastSyncAt": "2026-12-05T18:19:44Z",
+    "history": [
+     {
+      "revision": "1a2bd2bca9a7",
+      "deployedAt": "2026-11-07T17:29:15Z"
+     },
+     {
+      "revision": "6c6dba0f44be",
+      "deployedAt": "2026-12-05T18:19:44Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-flux3-klein-nim",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/flux3-klein-nim",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-11-08T19:44:36Z",
+    "history": [
+     {
+      "revision": "5cb95d1cff3f",
+      "deployedAt": "2026-11-08T19:20:59Z"
+     },
+     {
+      "revision": "53f1200322f8",
+      "deployedAt": "2026-11-08T19:26:33Z"
+     },
+     {
+      "revision": "c7efa44b529f",
+      "deployedAt": "2026-11-08T19:44:36Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-lmstudio",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/lmstudio-headless",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 3,
+    "lastSyncAt": "2026-11-13T20:56:46Z",
+    "history": [
+     {
+      "revision": "1669c152d3de",
+      "deployedAt": "2026-07-07T01:27:26Z"
+     },
+     {
+      "revision": "2fd822b6dbaa",
+      "deployedAt": "2026-07-08T15:20:24Z"
+     },
+     {
+      "revision": "a24ee9c30ff0",
+      "deployedAt": "2026-11-13T20:56:21Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-ltx2",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/ltx2",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-07-07T01:27:26Z",
+    "history": [
+     {
+      "revision": "1669c152d3de",
+      "deployedAt": "2026-07-07T01:27:25Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-magpie-tts",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/magpie-tts",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-12-05T16:26:14Z",
+    "history": [
+     {
+      "revision": "1ac2c05c11ac",
+      "deployedAt": "2026-11-24T00:33:47Z"
+     },
+     {
+      "revision": "c50f77e6d746",
+      "deployedAt": "2026-11-24T11:53:22Z"
+     },
+     {
+      "revision": "6d9b601883dc",
+      "deployedAt": "2026-12-05T16:25:47Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-nano-edge-tts",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/nano-edge-tts",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-11-15T22:04:05Z",
+    "history": [
+     {
+      "revision": "516df6a0b3c9",
+      "deployedAt": "2026-11-15T21:41:17Z"
+     },
+     {
+      "revision": "1f10f07a7893",
+      "deployedAt": "2026-11-15T21:46:42Z"
+     },
+     {
+      "revision": "615674bb7677",
+      "deployedAt": "2026-11-15T22:04:04Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-nemotron-asr",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/nemotron-asr",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-07-07T01:27:26Z",
+    "history": [
+     {
+      "revision": "1669c152d3de",
+      "deployedAt": "2026-07-07T01:27:26Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-piper-tts",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/piper-tts",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-11-29T04:43:41Z",
+    "history": [
+     {
+      "revision": "e324c6b02643",
+      "deployedAt": "2026-11-29T04:14:47Z"
+     },
+     {
+      "revision": "d75928dd910f",
+      "deployedAt": "2026-11-29T04:43:41Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-qwen-image",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/qwen-image",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 3,
+    "lastSyncAt": "2026-09-27T17:15:19Z",
+    "history": [
+     {
+      "revision": "73e7e691ae61",
+      "deployedAt": "2026-09-27T17:15:19Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-studio-voice",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/studio-voice",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 4,
+    "lastSyncAt": "2026-12-05T16:38:32Z",
+    "history": [
+     {
+      "revision": "1ac2c05c11ac",
+      "deployedAt": "2026-11-24T00:33:47Z"
+     },
+     {
+      "revision": "c50f77e6d746",
+      "deployedAt": "2026-11-24T11:53:21Z"
+     },
+     {
+      "revision": "ab7f90b11aca",
+      "deployedAt": "2026-12-05T16:38:32Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-trellis2",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/trellis2",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-11-15T22:26:28Z",
+    "history": [
+     {
+      "revision": "f8a36cc324f5",
+      "deployedAt": "2026-11-08T14:08:42Z"
+     },
+     {
+      "revision": "63f6c9b10676",
+      "deployedAt": "2026-11-08T14:37:50Z"
+     },
+     {
+      "revision": "9416b936d610",
+      "deployedAt": "2026-11-15T22:26:28Z"
+     }
+    ]
+   },
+   {
+    "name": "svc-vllm",
+    "project": "default",
+    "namespace": "inference-club",
+    "repo": "forgejo.lan/brian/home-lab",
+    "path": "services/vllm/active",
+    "multiSource": false,
+    "sync": "Synced",
+    "health": "Healthy",
+    "revision": "c8b1c3077869",
+    "autoSync": true,
+    "resources": 2,
+    "lastSyncAt": "2026-12-05T17:41:54Z",
+    "history": [
+     {
+      "revision": "5dc6ad6043c1",
+      "deployedAt": "2026-12-05T17:35:34Z"
+     },
+     {
+      "revision": "1c1bf19695df",
+      "deployedAt": "2026-12-05T17:38:54Z"
+     },
+     {
+      "revision": "96925c89399b",
+      "deployedAt": "2026-12-05T17:41:54Z"
+     }
+    ]
+   }
+  ]
+ },
+ "rollouts": [
+  {
+   "tag": "7d007950d3fc",
+   "sourceRepo": "hn.fm",
+   "commit": {
+    "sha": "7d007950d3fc",
+    "message": "club-first inference: drop per-service .lan hosts, default text to Qwen4",
+    "date": "2026-12-05T13:16:55-05:00"
+   },
+   "run": {
+    "number": 65,
+    "workflow": "build.yaml",
+    "status": "success",
+    "startedAt": "2026-12-05T18:16:57Z",
+    "finishedAt": "2026-12-05T18:28:49Z"
+   },
+   "image": {
+    "repo": "apps/hnfm-hyperframes",
+    "pushedAt": "2026-12-05T18:28:34.224Z",
+    "sizeBytes": 805648730
+   },
+   "bump": {
+    "sha": "c8b1c3077869",
+    "message": "deploy(hnfm): image 7d007950d3fc [skip ci]",
+    "date": "2026-12-05T18:28:49Z"
+   },
+   "argo": {
+    "app": "home-apps-root",
+    "namespace": "argocd",
+    "syncedAt": "2026-11-29T04:14:47Z",
+    "health": "Healthy"
+   }
+  },
+  {
+   "tag": "576d42e438fc",
+   "sourceRepo": "home-lab",
+   "commit": {
+    "sha": "576d42e438fc",
+    "message": "CLAUDE.md + docs: seven nodes, club-first inference, FLUX upsampler on Qwen4",
+    "date": "2026-12-05T13:25:41-05:00"
+   },
+   "run": {
+    "number": 25,
+    "workflow": "docs.yml",
+    "status": "success",
+    "startedAt": "2026-12-05T18:25:45Z",
+    "finishedAt": "2026-12-05T18:26:36Z"
+   },
+   "image": {
+    "repo": "apps/home-lab-docs",
+    "pushedAt": "2026-12-05T18:26:35.092Z",
+    "sizeBytes": 36797917
+   },
+   "bump": {
+    "sha": "13fce6024493",
+    "message": "deploy(docs): image 576d42e438fc [skip ci]",
+    "date": "2026-12-05T18:26:35Z"
+   },
+   "argo": {
+    "app": "home-docs",
+    "namespace": "docs",
+    "syncedAt": "2026-12-05T18:26:39Z",
+    "health": "Healthy"
+   }
+  },
+  {
+   "tag": "32716f25a94e",
+   "sourceRepo": "home-lab",
+   "commit": {
+    "sha": "32716f25a94e",
+    "message": "docs-site: document the 2026-12-05 changes (en + zh-Hans)",
+    "date": "2026-12-05T13:04:38-05:00"
+   },
+   "run": {
+    "number": 24,
+    "workflow": "docs.yml",
+    "status": "success",
+    "startedAt": "2026-12-05T18:04:43Z",
+    "finishedAt": "2026-12-05T18:05:42Z"
+   },
+   "image": {
+    "repo": "apps/home-lab-docs",
+    "pushedAt": "2026-12-05T18:05:41.561Z",
+    "sizeBytes": 36792504
+   },
+   "bump": {
+    "sha": "2e6a2082f2fb",
+    "message": "deploy(docs): image 32716f25a94e [skip ci]",
+    "date": "2026-12-05T18:05:41Z"
+   },
+   "argo": {
+    "app": "home-docs",
+    "namespace": "docs",
+    "syncedAt": "2026-12-05T18:05:45Z",
+    "health": "Healthy"
+   }
+  }
+ ]
+}

@@ -57,12 +57,41 @@ function collect() {
 collect();
 setInterval(collect, INTERVAL);
 
+// ---- systems document (Forgejo / Harbor / Argo CD / rollouts) ---------------
+// Live and LAN-only, so PUBLIC=0: real repo names. The committed static build
+// uses `npm run systems` instead, which writes a public-sanitized copy.
+const SYSTEMS_SCRIPT = join(ROOT, "scripts", "systems.mjs");
+const SYSTEMS_OUT = join(ROOT, ".cache", "systems.json");
+const SYSTEMS_INTERVAL = Number(process.env.SYSTEMS_INTERVAL_MS ?? 60000);
+let systems = null;
+function collectSystems() {
+  try {
+    execFileSync("node", [SYSTEMS_SCRIPT], {
+      stdio: ["ignore", "ignore", "inherit"],
+      env: { ...process.env, OUT: SYSTEMS_OUT, PUBLIC: process.env.SYSTEMS_PUBLIC ?? "0" },
+    });
+    systems = JSON.parse(readFileSync(SYSTEMS_OUT, "utf8"));
+  } catch (e) {
+    console.error(`[bridge] systems failed: ${e.message}`);
+  }
+}
+// Opt-in: needs FORGEJO_TOKEN / HARBOR_USER / HARBOR_TOKEN (+ read access to
+// Argo Applications). Without it /api/systems 404s and the app falls back to
+// the committed, public-sanitized public/data/systems.json.
+if (process.env.SYSTEMS_LIVE === "1") {
+  collectSystems();
+  setInterval(collectSystems, SYSTEMS_INTERVAL);
+}
+
 createServer((req, res) => {
   const cors = {
     "Access-Control-Allow-Origin": "*",
     "Cache-Control": "no-store",
   };
-  if (req.url === "/api/snapshot") {
+  if (req.url === "/api/systems") {
+    res.writeHead(systems ? 200 : process.env.SYSTEMS_LIVE === "1" ? 503 : 404, { "Content-Type": "application/json", ...cors });
+    res.end(systems ? JSON.stringify(systems) : '{"error":"no systems yet"}');
+  } else if (req.url === "/api/snapshot") {
     res.writeHead(current ? 200 : 503, { "Content-Type": "application/json", ...cors });
     res.end(current ? JSON.stringify(current) : '{"error":"no snapshot yet"}');
   } else if (req.url === "/api/stream") {

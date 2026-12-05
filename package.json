@@ -8,13 +8,15 @@
     "build": "next build",
     "snapshot": "node scripts/snapshot.mjs",
     "serve": "npx serve out",
-    "bridge": "node bridge/server.mjs"
+    "bridge": "node bridge/server.mjs",
+    "systems": "node scripts/systems.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.0.0",
     "@react-three/fiber": "^9.0.0",
     "@react-three/postprocessing": "^3.0.0",
     "next": "^16.0.0",
+    "postprocessing": "^6.39.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "three": "^0.182.0",
