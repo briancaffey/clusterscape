@@ -225,15 +225,20 @@ function stitchRollouts(forge, harbor, argo) {
 // and commit/run text. PUBLIC_REPOS lists private repos whose names are public
 // anyway (home-lab is mirrored to a public GitHub repo).
 const PUBLIC_REPOS = new Set((process.env.PUBLIC_REPOS ?? "home-lab").split(",").filter(Boolean));
+// Commit messages / run titles stay only for repos whose history the tours
+// narrate and that are public anyway; everything else keeps numbers, not text.
+const PUBLIC_TEXT = new Set((process.env.PUBLIC_TEXT_REPOS ?? "home-lab,hn.fm,clusterscape").split(",").filter(Boolean));
 function publicize(doc) {
   const alias = new Map();
   doc.forge.repos.forEach((r, i) => {
+    if (!PUBLIC_TEXT.has(r.name)) {
+      r.commits.forEach((c) => (c.message = ""));
+      r.runs.forEach((w) => (w.title = ""));
+    }
     if (!r.private || PUBLIC_REPOS.has(r.name)) return;
     alias.set(r.name, `private-${i + 1}`);
     r.name = alias.get(r.name);
     r.description = "";
-    r.commits.forEach((c) => (c.message = ""));
-    r.runs.forEach((w) => (w.title = ""));
   });
   for (const ro of doc.rollouts) {
     if (ro.sourceRepo && alias.has(ro.sourceRepo)) {
