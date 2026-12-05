@@ -196,7 +196,15 @@ function stitchRollouts(forge, harbor, argo) {
       }
     }
     const commit = source?.commits.find((c) => c.sha.startsWith(tag)) ?? null;
-    const app = argo.apps.find((a) => a.history.some((h) => bump.sha.startsWith(h.revision)) || bump.sha.startsWith(a.revision || "~"));
+    // The app that deployed this bump: never the app-of-apps root (it tracks
+    // every home-lab commit); prefer the bump's scope, e.g. "deploy(hnfm)".
+    const scope = bump.message.match(/^deploy\(([\w.-]+)\)/)?.[1] ?? null;
+    const hit = (a) => a.history.some((h) => bump.sha.startsWith(h.revision)) || bump.sha.startsWith(a.revision || "~");
+    const cands = argo.apps.filter((a) => !/root$/.test(a.name) && hit(a));
+    const app =
+      cands.find((a) => scope && (a.name === scope || a.name.includes(scope) || a.namespace === scope)) ??
+      argo.apps.find((a) => scope && (a.name === scope || a.namespace === scope)) ??
+      cands[0];
     const synced = app?.history.find((h) => bump.sha.startsWith(h.revision))?.deployedAt ?? app?.lastSyncAt ?? null;
     rollouts.push({
       tag,

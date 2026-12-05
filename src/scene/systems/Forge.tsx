@@ -27,13 +27,14 @@ export function Forge({ station }: { station: StationLayout }) {
     <Station station={station} labelY={Math.max(4, ...repos.map(towerHeight)) + 4.2} subtitle={`${repos.length} repos · ${active} pushed today`}>
       {repos.map((r, i) => {
         const [x, z] = repoSlot(i, repos.length, station.radius);
-        return <Tower key={r.name} repo={r} x={x} z={z} hot={now - new Date(r.updatedAt).getTime() < 24 * HOUR} labelled={i < 3} />;
+        return <Tower key={r.name} repo={r} x={x} z={z} hot={now - new Date(r.updatedAt).getTime() < 24 * HOUR} labelled={i < 3}
+            labelLift={(i % 3) * 0.75} />;
       })}
     </Station>
   );
 }
 
-function Tower({ repo, x, z, hot, labelled }: { repo: ForgeRepo; x: number; z: number; hot: boolean; labelled: boolean }) {
+function Tower({ repo, x, z, hot, labelled, labelLift = 0 }: { repo: ForgeRepo; x: number; z: number; hot: boolean; labelled: boolean; labelLift?: number }) {
   const id = sysIds.repo(repo.name);
   const pick = usePick(id);
   const { active } = useFocus(id);
@@ -67,7 +68,7 @@ function Tower({ repo, x, z, hot, labelled }: { repo: ForgeRepo; x: number; z: n
         </mesh>
       )}
       {(labelled || active) && (
-        <Billboard position={[0, h + 0.9, 0]}>
+        <Billboard position={[0, h + 0.9 + labelLift, 0]}>
           <Text fontSize={0.48} color="#ffe3cf" outlineWidth={0.03} outlineColor="#050913" anchorY="bottom">
             {repo.name}
           </Text>
