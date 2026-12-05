@@ -6,6 +6,7 @@
 
 import { useMemo } from "react";
 import { useStore, nsColor } from "@/state/store";
+import { SystemsDetail, SYSTEM_KINDS } from "./SystemsDetail";
 
 const fmtBytes = (b: number | null | undefined) => {
   if (b == null) return "—";
@@ -50,6 +51,7 @@ export function DetailPanel() {
     return { kind, ns, name: name ?? rest, entity, related, events };
   }, [snapshot, selected]);
 
+  if (selected && SYSTEM_KINDS.has(selected.slice(0, selected.indexOf(":")))) return <SystemsDetail id={selected} />;
   if (!detail || !snapshot) return null;
   const metrics = detail.kind === "node" ? snapshot.metrics?.nodes?.[detail.name] : null;
   const vram =

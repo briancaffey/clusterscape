@@ -6,6 +6,9 @@ import { StaticProvider, LiveProvider } from "@/model/types";
 import { useStore } from "@/state/store";
 import { Hud } from "@/ui/Hud";
 import { Welcome } from "@/ui/Welcome";
+import { TourPanel } from "@/ui/TourPanel";
+import { useSystems } from "@/data/useSystems";
+import { useUrlState } from "@/state/useUrlState";
 
 const Scene = dynamic(() => import("@/scene/Scene").then((m) => m.Scene), { ssr: false });
 
@@ -19,6 +22,9 @@ export default function Page() {
   const setDataMode = useStore((s) => s.setDataMode);
   const setShowWelcome = useStore((s) => s.setShowWelcome);
   const [error, setError] = useState<string | null>(null);
+  const capture = useStore((s) => s.capture);
+  useSystems();
+  useUrlState();
 
   useEffect(() => {
     const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -33,7 +39,7 @@ export default function Page() {
       if (!wantStatic) {
         const live = new LiveProvider(process.env.NEXT_PUBLIC_BRIDGE_URL ?? "");
         try {
-          const snap = await withTimeout(live.getSnapshot(), wantLive ? 20000 : 3000);
+          const snap = await withTimeout(live.getSnapshot(), wantLive ? 20000 : 8000);
           setDataMode("live");
           setSnapshot(snap);
           unsub = live.subscribe?.(setSnapshot);
@@ -83,8 +89,9 @@ export default function Page() {
           )}
         </div>
       )}
-      <Hud />
-      <Welcome />
+      {!capture && <Hud />}
+      {!capture && <Welcome />}
+      <TourPanel />
     </main>
   );
 }

@@ -1,12 +1,24 @@
 "use client";
 
+// Scene root. Composition only — every concern lives in its own module:
+//   env/       lighting, atmosphere, post-processing
+//   nodes/     machine islands (platform, reactor, gauges, crown)
+//   systems/   the GitOps district (Mac, Forgejo, runner, Harbor, Argo CD)
+//   flows/     animated data flows between things
+//   tour/      guided-tour camera + highlight beacons
+//   *.tsx      pods, services, ingresses, volumes, logo badges
+
 import { Canvas } from "@react-three/fiber";
-import { Stars } from "@react-three/drei";
-import { EffectComposer, Bloom, Vignette } from "@react-three/postprocessing";
+import * as THREE from "three";
 import { useStore } from "@/state/store";
-import { PALETTES } from "./palette";
 import { Rig } from "./Rig";
-import { Islands } from "./Islands";
+import { Lighting } from "./env/Lighting";
+import { Atmosphere } from "./env/Atmosphere";
+import { PostFX } from "./env/PostFX";
+import { Islands } from "./nodes/Islands";
+import { District } from "./systems/District";
+import { Flows } from "./flows/Flows";
+import { Beacons } from "./tour/Beacons";
 import { Pods } from "./Pods";
 import { Services } from "./Services";
 import { Ingresses } from "./Ingresses";
@@ -15,42 +27,32 @@ import { LogoBadges } from "./LogoBadges";
 
 export function Scene() {
   const snapshot = useStore((s) => s.snapshot);
-  const theme = useStore((s) => s.theme);
   const setSelected = useStore((s) => s.setSelected);
-  const pal = PALETTES[theme];
   if (!snapshot) return null;
 
   return (
     <Canvas
+      shadows="soft"
       dpr={[1, 2]}
-      gl={{ antialias: true }}
+      gl={{ antialias: false, toneMapping: THREE.NoToneMapping, powerPreference: "high-performance" }}
       onPointerMissed={() => setSelected(null)}
       style={{ position: "absolute", inset: 0 }}
     >
-      <color attach="background" args={[pal.bg]} />
-      <fogExp2 attach="fog" args={[pal.bg, pal.fogDensity]} />
-
-      <ambientLight intensity={pal.ambient} />
-      <directionalLight position={[30, 60, 20]} intensity={pal.keyIntensity} color={pal.keyColor} />
-      <directionalLight position={[-40, 20, -30]} intensity={0.35} color={pal.fillColor} />
-      {!pal.stars && <hemisphereLight intensity={0.5} color="#ffffff" groundColor="#b7c6de" />}
-
-      {pal.stars && (
-        <Stars radius={260} depth={60} count={2600} factor={3} saturation={0} fade speed={0.4} />
-      )}
-
+      <Atmosphere />
+      <Lighting />
       <Rig />
+
       <Islands />
       <Pods />
       <Services />
       <Ingresses />
       <Volumes />
       <LogoBadges />
+      <District />
+      <Flows />
+      <Beacons />
 
-      <EffectComposer>
-        <Bloom mipmapBlur intensity={pal.bloom} luminanceThreshold={0.32} luminanceSmoothing={0.15} />
-        <Vignette eskil={false} offset={0.18} darkness={theme === "night" ? 0.78 : 0.35} />
-      </EffectComposer>
+      <PostFX />
     </Canvas>
   );
 }
