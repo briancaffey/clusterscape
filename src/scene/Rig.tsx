@@ -13,25 +13,37 @@ import { useEffect, useRef } from "react";
 import { useFrame, useThree } from "@react-three/fiber";
 import { MapControls, OrthographicCamera, PerspectiveCamera, PointerLockControls } from "@react-three/drei";
 import * as THREE from "three";
-import { useStore, type CameraMode } from "@/state/store";
+import { useStore } from "@/state/store";
+import { FRONT } from "@/model/layout";
 import { PALETTES } from "./palette";
+import { TourCamera } from "./tour/TourCamera";
 
 export function Rig() {
   const mode = useStore((s) => s.cameraMode);
-  return mode === "iso" ? <IsoRig /> : mode === "fps" ? <FpsRig /> : <TpRig />;
+  return mode === "iso" ? <IsoRig /> : mode === "fps" ? <FpsRig /> : mode === "tour" ? <TourCamera /> : <TpRig />;
 }
 
+/** Isometric god-view, framed from the layout so the whole world fits. */
 function IsoRig() {
+  const layout = useStore((s) => s.layout);
+  const { size } = useThree();
+  // archipelago + the GitOps district in front of it
+  const reach = (layout?.extent ?? 50) + 44;
+  // aim a little toward the district so both halves share the frame
+  const aim: [number, number, number] = [Math.cos(FRONT) * reach * 0.22, 0, Math.sin(FRONT) * reach * 0.22];
+  const zoom = Math.min(size.width, size.height) / (reach * 1.75);
+  const d = reach * 1.1; // close enough that depth fog only touches the far side
   return (
     <>
-      <OrthographicCamera makeDefault position={[46, 44, 46]} zoom={11} near={-500} far={800} />
+      <OrthographicCamera makeDefault position={[aim[0] + d, d * 0.9, aim[2] + d]} zoom={zoom} near={-1000} far={2000} />
       <MapControls
         makeDefault
+        target={aim}
         enableDamping
         dampingFactor={0.08}
         screenSpacePanning={false}
-        minZoom={5}
-        maxZoom={60}
+        minZoom={zoom * 0.5}
+        maxZoom={zoom * 12}
         maxPolarAngle={Math.PI / 2.3}
       />
     </>
