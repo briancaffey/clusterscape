@@ -1,0 +1,76 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 45%, #0b1730 0%, #050913 65%);
+      font-family: "Inter", sans-serif;
+      color: #e6f0ff;
+    }
+    #outro-line {
+      position: absolute;
+      top: 360px;
+      width: 100%;
+      text-align: center;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    #outro-sub {
+      position: absolute;
+      top: 460px;
+      width: 100%;
+      text-align: center;
+      font-size: 30px;
+      color: #a9bbdb;
+    }
+    #outro-sources {
+      position: absolute;
+      top: 560px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+    }
+    .outro-chip {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(62, 240, 255, 0.45);
+      color: #9ff3ff;
+      background: rgba(62, 240, 255, 0.07);
+    }
+    #outro-mark {
+      position: absolute;
+      top: 700px;
+      width: 100%;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      letter-spacing: 0.36em;
+      color: #3ef0ff;
+    }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1920" data-height="1080">
+    <h2 id="outro-line" class="clip" data-start="0.2" data-duration="5.8">The git history is the deployment log</h2>
+    <p id="outro-sub" class="clip" data-start="0.6" data-duration="5.4">Every arrow in that tour was built from what the systems reported</p>
+    <div id="outro-sources" class="clip" data-start="1.0" data-duration="5.0">
+      <span class="outro-chip">Forgejo API</span>
+      <span class="outro-chip">Actions runs</span>
+      <span class="outro-chip">Harbor API</span>
+      <span class="outro-chip">Argo CD</span>
+      <span class="outro-chip">Kubernetes</span>
+      <span class="outro-chip">Prometheus</span>
+    </div>
+    <div id="outro-mark" class="clip" data-start="1.6" data-duration="4.4">CLUSTERSCAPE</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#outro-line", { opacity: 0, y: 20, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "power4.out" }, 0.2);
+    tl.fromTo("#outro-sub", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 0.6);
+    tl.fromTo(".outro-chip", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.09, ease: "power2.out" }, 1.0);
+    tl.fromTo("#outro-mark", { opacity: 0, letterSpacing: "0.7em" }, { opacity: 1, letterSpacing: "0.36em", duration: 1.0, ease: "power3.out" }, 1.6);
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

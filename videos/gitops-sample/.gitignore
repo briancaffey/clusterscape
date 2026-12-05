@@ -1,0 +1,5 @@
+assets/*.mp4
+assets/*.webm
+renders/
+*.mp4
+snapshots/

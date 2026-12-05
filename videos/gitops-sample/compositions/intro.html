@@ -1,0 +1,100 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 60%, #0b1730 0%, #050913 62%);
+      font-family: "Inter", sans-serif;
+      color: #e6f0ff;
+      overflow: hidden;
+    }
+    #intro-grid {
+      position: absolute;
+      left: -10%;
+      right: -10%;
+      bottom: -30%;
+      height: 70%;
+      background-image: linear-gradient(rgba(62, 240, 255, 0.22) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(62, 240, 255, 0.22) 1px, transparent 1px);
+      background-size: 80px 80px;
+      transform-origin: 50% 0%;
+      transform: perspective(700px) rotateX(62deg);
+    }
+    #intro-kicker {
+      position: absolute;
+      top: 330px;
+      width: 100%;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      letter-spacing: 0.42em;
+      color: #3ef0ff;
+    }
+    #intro-title {
+      position: absolute;
+      top: 380px;
+      width: 100%;
+      text-align: center;
+      font-size: 108px;
+      font-weight: 900;
+      letter-spacing: -0.035em;
+    }
+    #intro-sub {
+      position: absolute;
+      top: 530px;
+      width: 100%;
+      text-align: center;
+      font-size: 34px;
+      color: #a9bbdb;
+    }
+    #intro-path {
+      position: absolute;
+      top: 640px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+    }
+    .intro-stop {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #d7e3ff;
+    }
+    .intro-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+    }
+    .intro-arrow {
+      color: #4a5f86;
+    }
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    <div id="intro-grid" class="clip" data-start="0" data-duration="4.5" data-layout-ignore></div>
+    <div id="intro-kicker" class="clip" data-start="0.2" data-duration="4.3">CLUSTERSCAPE</div>
+    <h1 id="intro-title" class="clip" data-start="0.35" data-duration="4.15">From a commit to a running pod</h1>
+    <p id="intro-sub" class="clip" data-start="0.7" data-duration="3.8">GitOps on a seven-machine home lab, replayed from real data</p>
+    <div id="intro-path" class="clip" data-start="1.1" data-duration="3.4">
+      <span class="intro-stop"><span class="intro-dot" style="background:#d7e3ff"></span>MacBook</span><span class="intro-arrow">→</span>
+      <span class="intro-stop"><span class="intro-dot" style="background:#ff8a3d"></span>Forgejo</span><span class="intro-arrow">→</span>
+      <span class="intro-stop"><span class="intro-dot" style="background:#ffb547"></span>runner</span><span class="intro-arrow">→</span>
+      <span class="intro-stop"><span class="intro-dot" style="background:#3ef0ff"></span>Harbor</span><span class="intro-arrow">→</span>
+      <span class="intro-stop"><span class="intro-dot" style="background:#ff6b8b"></span>Argo CD</span><span class="intro-arrow">→</span>
+      <span class="intro-stop"><span class="intro-dot" style="background:#a6ff4d"></span>node</span>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#intro-grid", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 1.6, ease: "power2.out" }, 0);
+    tl.fromTo("#intro-kicker", { opacity: 0, letterSpacing: "0.8em" }, { opacity: 1, letterSpacing: "0.42em", duration: 1.0, ease: "power3.out" }, 0.2);
+    tl.fromTo("#intro-title", { opacity: 0, y: 26, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.9, ease: "power4.out" }, 0.35);
+    tl.fromTo("#intro-sub", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0.7);
+    tl.fromTo(".intro-stop", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.12, ease: "power2.out" }, 1.1);
+    tl.fromTo(".intro-arrow", { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.12 }, 1.2);
+    tl.to(["#intro-title", "#intro-sub", "#intro-kicker", "#intro-path"], { opacity: 0, y: -12, duration: 0.5, ease: "power2.in" }, 3.9);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>
