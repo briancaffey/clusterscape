@@ -11,4 +11,4 @@ resources:
 # CI rewrites newTag on every push to main; Argo CD rolls it out.
 images:
   - name: harbor.lan/apps/clusterscape
-    newTag: ed7725a2d93d
+    newTag: 55a1f30391e7
