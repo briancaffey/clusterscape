@@ -6,7 +6,6 @@
 
 import { useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
-import { Billboard, Text } from "@react-three/drei";
 import * as THREE from "three";
 import type { StationLayout } from "@/model/layout";
 import { sysIds, type ForgeRepo } from "@/model/systems";
@@ -15,6 +14,7 @@ import { useStore } from "@/state/store";
 import { usePick, useFocus } from "../interact";
 import { STATION_COLOR } from "../palette";
 import { Station } from "./Station";
+import { Label } from "../Label";
 
 const HOUR = 3600e3;
 
@@ -68,11 +68,7 @@ function Tower({ repo, x, z, hot, labelled, labelLift = 0 }: { repo: ForgeRepo; 
         </mesh>
       )}
       {(labelled || active) && (
-        <Billboard position={[0, h + 0.9 + labelLift, 0]}>
-          <Text fontSize={0.48} color="#ffe3cf" outlineWidth={0.03} outlineColor="#050913" anchorY="bottom">
-            {repo.name}
-          </Text>
-        </Billboard>
+        <Label position={[0, h + 1.1 + labelLift, 0]} title={repo.name} size={0.5} focus={active} minPx={11} accent={STATION_COLOR.forgejo} />
       )}
     </group>
   );

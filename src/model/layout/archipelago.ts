@@ -5,6 +5,7 @@
 // the ring radius is solved so neighbours never overlap (chord >= r_i + r_j + gap).
 
 import type { ClusterSnapshot, NodeInfo } from "../types";
+import { machineClass, MACHINE_LOOK } from "../hardware";
 import type { Vec3, ZoneLayout } from "./types";
 
 export const ISLAND_GAP = 9;
@@ -38,8 +39,10 @@ export function placeArchipelago(snap: ClusterSnapshot): {
     .filter((n) => n !== center)
     .sort((a, b) => subnetOf(a).localeCompare(subnetOf(b)) || a.name.localeCompare(b.name));
 
-  const rC = islandRadius(snap, center);
-  const radii = ring.map((n) => islandRadius(snap, n));
+  // spacing uses each island's real footprint (the DGX's square hull is wider)
+  const foot = (n: NodeInfo) => islandRadius(snap, n) * MACHINE_LOOK[machineClass(n)].scale;
+  const rC = foot(center);
+  const radii = ring.map(foot);
   const weights = radii.map((r) => r + ISLAND_GAP / 2);
   const total = weights.reduce((a, b) => a + b, 0);
   const slots = weights.map((w) => (w / total) * Math.PI * 2);
@@ -55,13 +58,13 @@ export function placeArchipelago(snap: ClusterSnapshot): {
 
   // start angle: put the gap between the last and first subnet group at the back
   let theta = FRONT + Math.PI - slots[0] / 2;
-  const islands: PlacedIsland[] = [{ node: center, position: [0, 0, 0], radius: rC, angle: null }];
+  const islands: PlacedIsland[] = [{ node: center, position: [0, 0, 0], radius: islandRadius(snap, center), angle: null }];
   const zoneMap = new Map<string, ZoneLayout>();
   ring.forEach((node, i) => {
     const a = theta + slots[i] / 2;
     theta += slots[i];
     const lower = node.arch === "arm64" ? -2.5 : 0; // spark: a little lower, its own world
-    islands.push({ node, position: [Math.cos(a) * R, lower, Math.sin(a) * R], radius: radii[i], angle: a });
+    islands.push({ node, position: [Math.cos(a) * R, lower, Math.sin(a) * R], radius: islandRadius(snap, node), angle: a });
     const sn = subnetOf(node);
     const z = zoneMap.get(sn) ?? { subnet: sn, nodes: [], arc: [a, a] as [number, number], radius: R };
     z.nodes.push(node.name);
@@ -72,6 +75,6 @@ export function placeArchipelago(snap: ClusterSnapshot): {
   const cz = zoneMap.get(subnetOf(center));
   if (cz) cz.nodes.unshift(center.name);
 
-  const extent = Math.max(rC, ...islands.map((il) => Math.hypot(il.position[0], il.position[2]) + il.radius));
+  const extent = Math.max(rC, ...islands.map((il) => Math.hypot(il.position[0], il.position[2]) + foot(il.node)));
   return { islands, ringRadius: R, extent, zones: [...zoneMap.values()] };
 }

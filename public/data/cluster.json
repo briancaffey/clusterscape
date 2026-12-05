@@ -1,34 +1,34 @@
 {
  "metrics": {
-  "capturedAt": "2026-12-05T19:02:38.743Z",
+  "capturedAt": "2026-12-05T19:48:17.373Z",
   "nodes": {
    "a1": {
     "memTotalBytes": 16684326912,
-    "memUsedBytes": 5085671424,
+    "memUsedBytes": 5124116480,
     "diskTotalBytes": 243885932544,
-    "diskUsedBytes": 85991366656,
-    "cpuPct": 7.905932203389909,
-    "cpuTempC": 30,
+    "diskUsedBytes": 85992525824,
+    "cpuPct": 7.846610169491541,
+    "cpuTempC": 41,
     "gpuTempC": 31,
     "gpuUtilPct": 0
    },
    "a2": {
     "memTotalBytes": 67147726848,
-    "memUsedBytes": 20118630400,
+    "memUsedBytes": 20146704384,
     "diskTotalBytes": 1967844950016,
-    "diskUsedBytes": 1601420558336,
-    "cpuPct": 3.523940677966453,
-    "cpuTempC": 64,
+    "diskUsedBytes": 1603360784384,
+    "cpuPct": 3.219385593219448,
+    "cpuTempC": 43,
     "gpuTempC": null,
     "gpuUtilPct": null
    },
    "a3": {
     "memTotalBytes": 67143184384,
-    "memUsedBytes": 23504429056,
+    "memUsedBytes": 23621414912,
     "diskTotalBytes": 243885932544,
-    "diskUsedBytes": 166813736960,
-    "cpuPct": 7.78082627118647,
-    "cpuTempC": 47,
+    "diskUsedBytes": 167137435648,
+    "cpuPct": 7.639724576271112,
+    "cpuTempC": 62,
     "gpuTempC": 37,
     "gpuUtilPct": 0
    },
@@ -44,30 +44,30 @@
    },
    "spark-d2ce": {
     "memTotalBytes": 130661007360,
-    "memUsedBytes": 108731252736,
+    "memUsedBytes": 108751917056,
     "diskTotalBytes": 4031871553536,
-    "diskUsedBytes": 2174983200768,
-    "cpuPct": 3.439491525423688,
-    "cpuTempC": 50.8,
+    "diskUsedBytes": 2174985535488,
+    "cpuPct": 2.7261016949152617,
+    "cpuTempC": 47.8,
     "gpuTempC": null,
     "gpuUtilPct": null
    },
    "t430": {
     "memTotalBytes": 8129445888,
-    "memUsedBytes": 4369547264,
+    "memUsedBytes": 4526215168,
     "diskTotalBytes": 116438282240,
-    "diskUsedBytes": 81935704064,
-    "cpuPct": 22.903389830508345,
+    "diskUsedBytes": 81981591552,
+    "cpuPct": 22.631355932203178,
     "cpuTempC": 47,
     "gpuTempC": null,
     "gpuUtilPct": null
    },
    "x1": {
     "memTotalBytes": 7972364288,
-    "memUsedBytes": 4493316096,
+    "memUsedBytes": 4492263424,
     "diskTotalBytes": 500609097728,
-    "diskUsedBytes": 244972306432,
-    "cpuPct": 11.635593220342933,
+    "diskUsedBytes": 244973051904,
+    "cpuPct": 11.533050847454863,
     "cpuTempC": 37,
     "gpuTempC": null,
     "gpuUtilPct": null
@@ -113,13 +113,13 @@
   ]
  },
  "meta": {
-  "capturedAt": "2026-12-05T19:02:38.744Z",
+  "capturedAt": "2026-12-05T19:48:17.376Z",
   "clusterName": "home-cluster",
   "counts": {
    "nodes": 7,
    "namespaces": 55,
    "workloads": 213,
-   "pods": 279,
+   "pods": 278,
    "services": 199,
    "ingresses": 74,
    "pvcs": 77
@@ -500,7 +500,7 @@
    "replicasDesired": 1,
    "replicasReady": 1,
    "images": [
-    "harbor.lan/apps/clusterscape:ed7725a2d93d"
+    "harbor.lan/apps/clusterscape:55a1f30391e7"
    ],
    "annotations": {}
   },
@@ -555,7 +555,7 @@
    "replicasDesired": 1,
    "replicasReady": 1,
    "images": [
-    "harbor.lan/apps/home-lab-docs:576d42e438fc"
+    "harbor.lan/apps/home-lab-docs:9859c94c61dd"
    ],
    "annotations": {}
   },
@@ -2962,25 +2962,25 @@
   },
   {
    "ns": "clusterscape",
-   "name": "clusterscape-564b9756f7-hg74b",
+   "name": "clusterscape-8664b89dbb-dnf95",
    "node": "a3",
    "phase": "Running",
    "ready": true,
-   "restarts": 46,
+   "restarts": 0,
    "ownerKind": "ReplicaSet",
-   "ownerName": "clusterscape-564b9756f7",
+   "ownerName": "clusterscape-8664b89dbb",
    "gpu": false,
    "containers": [
     {
      "name": "bridge",
-     "image": "harbor.lan/apps/clusterscape:ed7725a2d93d",
+     "image": "harbor.lan/apps/clusterscape:55a1f30391e7",
      "ports": [
       8080
      ]
     }
    ],
    "pvcs": [],
-   "startTime": "2026-07-09T03:25:51Z"
+   "startTime": "2026-12-05T19:40:57Z"
   },
   {
    "ns": "dagster",
@@ -3070,25 +3070,25 @@
   },
   {
    "ns": "docs",
-   "name": "docs-6685656d5c-4bx67",
+   "name": "docs-6dd887d9bc-jvgpl",
    "node": "a2",
    "phase": "Running",
    "ready": true,
    "restarts": 0,
    "ownerKind": "ReplicaSet",
-   "ownerName": "docs-6685656d5c",
+   "ownerName": "docs-6dd887d9bc",
    "gpu": false,
    "containers": [
     {
      "name": "docs",
-     "image": "harbor.lan/apps/home-lab-docs:576d42e438fc",
+     "image": "harbor.lan/apps/home-lab-docs:9859c94c61dd",
      "ports": [
       80
      ]
     }
    ],
    "pvcs": [],
-   "startTime": "2026-12-05T18:26:39Z"
+   "startTime": "2026-12-05T19:19:14Z"
   },
   {
    "ns": "dozzle",
@@ -3786,28 +3786,6 @@
     "hnfm-outputs"
    ],
    "startTime": "2026-12-05T18:30:53Z"
-  },
-  {
-   "ns": "hnfm",
-   "name": "hnfm-migrate-7d007950d3fc-lgrvw",
-   "node": "a2",
-   "phase": "Succeeded",
-   "ready": false,
-   "restarts": 0,
-   "ownerKind": "Job",
-   "ownerName": "hnfm-migrate-7d007950d3fc",
-   "gpu": false,
-   "containers": [
-    {
-     "name": "migrate",
-     "image": "harbor.lan/apps/hnfm-backend:7d007950d3fc",
-     "ports": []
-    }
-   ],
-   "pvcs": [
-    "hnfm-outputs"
-   ],
-   "startTime": "2026-12-05T18:28:58Z"
   },
   {
    "ns": "hnfm",
@@ -15945,984 +15923,134 @@
  ],
  "events": [
   {
-   "ns": "docs",
+   "ns": "clusterscape",
    "kind": "Pod",
-   "name": "docs-5b848947bf-8w68c",
+   "name": "clusterscape-8664b89dbb-dnf95",
    "type": "Normal",
    "reason": "Pulled",
-   "message": "Successfully pulled image \"harbor.lan/apps/home-lab-docs:32716f25a94e\" in 8.956s (8.956s including waiting). Image size: 36792504 bytes.",
+   "message": "Successfully pulled image \"harbor.lan/apps/clusterscape:55a1f30391e7\" in 13.158s (13.158s including waiting). Image size: 106671539 bytes.",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:05:55Z"
+   "lastTimestamp": "2026-12-05T19:41:11Z"
   },
   {
-   "ns": "docs",
+   "ns": "clusterscape",
    "kind": "Pod",
-   "name": "docs-5b848947bf-8w68c",
+   "name": "clusterscape-8664b89dbb-dnf95",
    "type": "Normal",
    "reason": "Started",
    "message": "Container started",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:05:55Z"
-  },
-  {
-   "ns": "docs",
-   "kind": "Pod",
-   "name": "docs-6685656d5c-4bx67",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Successfully pulled image \"harbor.lan/apps/home-lab-docs:576d42e438fc\" in 2.092s (2.092s including waiting). Image size: 36797917 bytes.",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:26:42Z"
+   "lastTimestamp": "2026-12-05T19:41:12Z"
   },
   {
    "ns": "docs",
    "kind": "Pod",
-   "name": "docs-6685656d5c-4bx67",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:26:42Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-beat-7574598449-tlsbh",
+   "name": "docs-6dd887d9bc-jvgpl",
    "type": "Normal",
    "reason": "Pulled",
-   "message": "Container image \"harbor.lan/apps/hnfm-backend:7d007950d3fc\" already present on machine and can be accessed by the pod",
+   "message": "Successfully pulled image \"harbor.lan/apps/home-lab-docs:9859c94c61dd\" in 2.383s (2.384s including waiting). Image size: 36798292 bytes.",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:54Z"
+   "lastTimestamp": "2026-12-05T19:19:17Z"
   },
   {
-   "ns": "hnfm",
+   "ns": "docs",
    "kind": "Pod",
-   "name": "hnfm-beat-7574598449-tlsbh",
+   "name": "docs-6dd887d9bc-jvgpl",
    "type": "Normal",
    "reason": "Started",
    "message": "Container started",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:54Z"
+   "lastTimestamp": "2026-12-05T19:19:17Z"
   },
   {
-   "ns": "hnfm",
+   "ns": "dozzle",
    "kind": "Pod",
-   "name": "hnfm-frontend-7bb7cf5868-rzvc4",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Successfully pulled image \"harbor.lan/apps/hnfm-frontend:7d007950d3fc\" in 24.887s (24.887s including waiting). Image size: 105993817 bytes.",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:31:17Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-frontend-7bb7cf5868-rzvc4",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:31:17Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-hyperframes-7c564b4d5d-tls58",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Successfully pulled image \"harbor.lan/apps/hnfm-hyperframes:7d007950d3fc\" in 1m28.46s (1m28.46s including waiting). Image size: 805648730 bytes.",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:32:21Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-hyperframes-7c564b4d5d-tls58",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:32:21Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-liquidsoap-6886c59fc4-gzjkt",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"curlimages/curl:8.10.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:53Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-liquidsoap-6886c59fc4-gzjkt",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:53Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-liquidsoap-6886c59fc4-gzjkt",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"savonet/liquidsoap:v2.4.5\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:54Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-liquidsoap-6886c59fc4-gzjkt",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:54Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-migrate-7d007950d3fc-lgrvw",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Successfully pulled image \"harbor.lan/apps/hnfm-backend:7d007950d3fc\" in 1m47.417s (1m47.417s including waiting). Image size: 830069044 bytes.",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:47Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-migrate-7d007950d3fc-lgrvw",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:47Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-web-77dbf8c76c-zkmw9",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"harbor.lan/apps/hnfm-backend:7d007950d3fc\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:52Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-web-77dbf8c76c-zkmw9",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:53Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-worker-digest-6b9b698fd4-l5hfp",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"harbor.lan/apps/hnfm-backend:7d007950d3fc\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:56Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-worker-digest-6b9b698fd4-l5hfp",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:56Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-worker-ingest-786b88fcbd-4h9bh",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"harbor.lan/apps/hnfm-backend:7d007950d3fc\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:55Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-worker-ingest-786b88fcbd-4h9bh",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:56Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-worker-render-68bfd47fc-jl57p",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"harbor.lan/apps/hnfm-backend:7d007950d3fc\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:55Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-worker-render-68bfd47fc-jl57p",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:55Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-worker-triage-5495d8fb5d-2c4nr",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"harbor.lan/apps/hnfm-backend:7d007950d3fc\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:55Z"
-  },
-  {
-   "ns": "hnfm",
-   "kind": "Pod",
-   "name": "hnfm-worker-triage-5495d8fb5d-2c4nr",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:30:56Z"
-  },
-  {
-   "ns": "homepage",
-   "kind": "Pod",
-   "name": "homepage-56558549b8-b5wpx",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"ghcr.io/gethomepage/homepage:v1.2.0\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:19:45Z"
-  },
-  {
-   "ns": "homepage",
-   "kind": "Pod",
-   "name": "homepage-56558549b8-b5wpx",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:19:45Z"
-  },
-  {
-   "ns": "inference-club",
-   "kind": "Pod",
-   "name": "flux3-klein-4090-78bc5d458f-dnrg6",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"docker.io/library/python:3.12-slim\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:20:09Z"
-  },
-  {
-   "ns": "inference-club",
-   "kind": "Pod",
-   "name": "flux3-klein-4090-78bc5d458f-dnrg6",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:20:12Z"
-  },
-  {
-   "ns": "inference-club",
-   "kind": "Pod",
-   "name": "flux3-klein-4090-78bc5d458f-dnrg6",
+   "name": "dozzle-74bddc56f6-gddzh",
    "type": "Warning",
    "reason": "Unhealthy",
-   "message": "Startup probe failed: Get \"http://10.42.1.64:8000/health\": dial tcp 10.42.1.64:8000: connect: connection refused",
+   "message": "Readiness probe failed: Get \"http://10.42.3.159:8080/healthcheck\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
    "count": 9,
-   "lastTimestamp": "2026-12-05T18:23:28Z"
-  },
-  {
-   "ns": "inference-club",
-   "kind": "Pod",
-   "name": "flux3-klein-4090-78bc5d458f-dnrg6",
-   "type": "Warning",
-   "reason": "Unhealthy",
-   "message": "Startup probe failed: Get \"http://10.42.1.64:8000/health\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:23:10Z"
-  },
-  {
-   "ns": "node-feature-discovery",
-   "kind": "Pod",
-   "name": "nfd-worker-gc6z2",
-   "type": "Warning",
-   "reason": "Unhealthy",
-   "message": "Readiness probe failed: Get \"http://10.42.1.56:8080/healthz\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:23:10Z"
-  },
-  {
-   "ns": "paperless",
-   "kind": "Pod",
-   "name": "paperless-webserver-85bddcc74b-97pfp",
-   "type": "Warning",
-   "reason": "Unhealthy",
-   "message": "Readiness probe failed: Get \"http://10.42.2.43:8000/accounts/login/?next=/\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
-   "count": 15,
-   "lastTimestamp": "2026-12-05T18:33:10Z"
+   "lastTimestamp": "2026-12-05T19:26:10Z"
   },
   {
    "ns": "trivy-system",
    "kind": "Pod",
-   "name": "scan-vulnerabilityreport-549545ddc8-29n44",
+   "name": "scan-vulnerabilityreport-6845557df7-rjw74",
    "type": "Normal",
    "reason": "Pulled",
    "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:21Z"
+   "lastTimestamp": "2026-12-05T19:19:14Z"
   },
   {
    "ns": "trivy-system",
    "kind": "Pod",
-   "name": "scan-vulnerabilityreport-549545ddc8-29n44",
+   "name": "scan-vulnerabilityreport-6845557df7-rjw74",
    "type": "Normal",
    "reason": "Started",
    "message": "Container started",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:21Z"
+   "lastTimestamp": "2026-12-05T19:19:15Z"
   },
   {
    "ns": "trivy-system",
    "kind": "Pod",
-   "name": "scan-vulnerabilityreport-54cd9dbc7d-nzjm4",
+   "name": "scan-vulnerabilityreport-6c568ddf57-jt4cs",
    "type": "Normal",
    "reason": "Pulled",
    "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:42Z"
+   "lastTimestamp": "2026-12-05T19:40:58Z"
   },
   {
    "ns": "trivy-system",
    "kind": "Pod",
-   "name": "scan-vulnerabilityreport-54cd9dbc7d-nzjm4",
+   "name": "scan-vulnerabilityreport-6c568ddf57-jt4cs",
    "type": "Normal",
    "reason": "Started",
    "message": "Container started",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:42Z"
+   "lastTimestamp": "2026-12-05T19:40:58Z"
   },
   {
    "ns": "trivy-system",
    "kind": "Pod",
-   "name": "scan-vulnerabilityreport-55755d696c-j2d5m",
+   "name": "scan-vulnerabilityreport-6c57cb8cd9-c5d72",
    "type": "Normal",
    "reason": "Pulled",
    "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:31:23Z"
+   "lastTimestamp": "2026-12-05T19:12:47Z"
   },
   {
    "ns": "trivy-system",
    "kind": "Pod",
-   "name": "scan-vulnerabilityreport-55755d696c-j2d5m",
+   "name": "scan-vulnerabilityreport-6c57cb8cd9-c5d72",
    "type": "Normal",
    "reason": "Started",
    "message": "Container started",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:31:23Z"
+   "lastTimestamp": "2026-12-05T19:12:47Z"
   },
   {
    "ns": "trivy-system",
    "kind": "Pod",
-   "name": "scan-vulnerabilityreport-55b9bfd454-45stl",
+   "name": "scan-vulnerabilityreport-fbc87f498-kd4fv",
    "type": "Normal",
    "reason": "Pulled",
    "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:26:40Z"
+   "lastTimestamp": "2026-12-05T19:13:48Z"
   },
   {
    "ns": "trivy-system",
    "kind": "Pod",
-   "name": "scan-vulnerabilityreport-55b9bfd454-45stl",
+   "name": "scan-vulnerabilityreport-fbc87f498-kd4fv",
    "type": "Normal",
    "reason": "Started",
    "message": "Container started",
    "count": 1,
-   "lastTimestamp": "2026-12-05T18:26:40Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-587dc7d946-nncgp",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:33:26Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-587dc7d946-nncgp",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:33:27Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-587dc7d946-nncgp",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:33:27Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-587dc7d946-nncgp",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:33:27Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-5995577987-6n4mr",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:06Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-5995577987-6n4mr",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:06Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-59cd68854f-b9czc",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:58Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-59cd68854f-b9czc",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:58Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-5f7f4f9cc7-54jdl",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:33:56Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-5f7f4f9cc7-54jdl",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:33:56Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-5f98cbf76c-cbm4c",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:18Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-5f98cbf76c-cbm4c",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:18Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-5f98cbf76c-cbm4c",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:18Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-5f98cbf76c-cbm4c",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:18Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-6449566447-pmnns",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:26Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-6449566447-pmnns",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:26Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-64549c5c5c-2qmfs",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:43:16Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-64549c5c5c-2qmfs",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:43:16Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-64d4b854b7-lmcqz",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:05:46Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-64d4b854b7-lmcqz",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:05:46Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-659f75b854-c9gcp",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:34Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-659f75b854-c9gcp",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:34Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-669f94d955-8ch2h",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:31:54Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-669f94d955-8ch2h",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:31:54Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-675ff48ddd-pt5w7",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:40:48Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-675ff48ddd-pt5w7",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:40:48Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-678b6fdd46-7fs94",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:11Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-678b6fdd46-7fs94",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:11Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-6ccbb984d5-87m2v",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:30Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-6ccbb984d5-87m2v",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:30Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-6d5579fc57-sn2tj",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:51Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-6d5579fc57-sn2tj",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:51Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-76b6964f5b-mw2b4",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:34:27Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-76b6964f5b-mw2b4",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:34:27Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-7bc679bbbc-tddgz",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:40:54Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-7bc679bbbc-tddgz",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:40:54Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-7cd464bbdd-jnzrh",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:34:57Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-7cd464bbdd-jnzrh",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:34:57Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-846fd76fdb-zrgfb",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:35:58Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-846fd76fdb-zrgfb",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:35:58Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-867f4586ff-mkqnb",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:28:59Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-867f4586ff-mkqnb",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:28:59Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-86b576f6d6-hr4pq",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:56Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-86b576f6d6-hr4pq",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:56Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-8dff4f8b5-bv47x",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:13Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-8dff4f8b5-bv47x",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:13Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-964d948c5-hssnl",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:03Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-964d948c5-hssnl",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:41:03Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-c9cbfcc74-bpgh4",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:44Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-c9cbfcc74-bpgh4",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:42:44Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-cfbffcf76-5v6bz",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:31:05Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-cfbffcf76-5v6bz",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:31:06Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-fd54df95c-5g2fk",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:19:45Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-fd54df95c-5g2fk",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:19:45Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-ffbf86968-bcr52",
-   "type": "Normal",
-   "reason": "Pulled",
-   "message": "Container image \"mirror.gcr.io/aquasec/trivy:0.76.1\" already present on machine and can be accessed by the pod",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:35:27Z"
-  },
-  {
-   "ns": "trivy-system",
-   "kind": "Pod",
-   "name": "scan-vulnerabilityreport-ffbf86968-bcr52",
-   "type": "Normal",
-   "reason": "Started",
-   "message": "Container started",
-   "count": 1,
-   "lastTimestamp": "2026-12-05T18:35:28Z"
+   "lastTimestamp": "2026-12-05T19:13:48Z"
   }
  ],
  "edges": [
@@ -16983,7 +16111,7 @@
   },
   {
    "type": "runs-on",
-   "from": "pod:clusterscape/clusterscape-564b9756f7-hg74b",
+   "from": "pod:clusterscape/clusterscape-8664b89dbb-dnf95",
    "to": "node:a3"
   },
   {
@@ -17013,7 +16141,7 @@
   },
   {
    "type": "runs-on",
-   "from": "pod:docs/docs-6685656d5c-4bx67",
+   "from": "pod:docs/docs-6dd887d9bc-jvgpl",
    "to": "node:a2"
   },
   {
@@ -17259,16 +16387,6 @@
   {
    "type": "mounts",
    "from": "pod:hnfm/hnfm-liquidsoap-6886c59fc4-gzjkt",
-   "to": "pvc:hnfm/hnfm-outputs"
-  },
-  {
-   "type": "runs-on",
-   "from": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw",
-   "to": "node:a2"
-  },
-  {
-   "type": "mounts",
-   "from": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw",
    "to": "pvc:hnfm/hnfm-outputs"
   },
   {
@@ -18794,7 +17912,7 @@
   {
    "type": "owns",
    "from": "deployment:clusterscape/clusterscape",
-   "to": "pod:clusterscape/clusterscape-564b9756f7-hg74b"
+   "to": "pod:clusterscape/clusterscape-8664b89dbb-dnf95"
   },
   {
    "type": "owns",
@@ -18819,7 +17937,7 @@
   {
    "type": "owns",
    "from": "deployment:docs/docs",
-   "to": "pod:docs/docs-6685656d5c-4bx67"
+   "to": "pod:docs/docs-6dd887d9bc-jvgpl"
   },
   {
    "type": "owns",
@@ -20149,7 +19267,7 @@
   {
    "type": "selects",
    "from": "service:clusterscape/clusterscape",
-   "to": "pod:clusterscape/clusterscape-564b9756f7-hg74b"
+   "to": "pod:clusterscape/clusterscape-8664b89dbb-dnf95"
   },
   {
    "type": "selects",
@@ -20179,7 +19297,7 @@
   {
    "type": "selects",
    "from": "service:docs/docs",
-   "to": "pod:docs/docs-6685656d5c-4bx67"
+   "to": "pod:docs/docs-6dd887d9bc-jvgpl"
   },
   {
    "type": "selects",
@@ -20514,11 +19632,6 @@
   {
    "type": "selects",
    "from": "service:hnfm/hnfm-flower",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-flower",
    "to": "pod:hnfm/hnfm-postgres-6cb844c45d-k9qdh"
   },
   {
@@ -20585,11 +19698,6 @@
    "type": "selects",
    "from": "service:hnfm/hnfm-frontend",
    "to": "pod:hnfm/hnfm-liquidsoap-6886c59fc4-gzjkt"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-frontend",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
   },
   {
    "type": "selects",
@@ -20664,11 +19772,6 @@
   {
    "type": "selects",
    "from": "service:hnfm/hnfm-hyperframes",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-hyperframes",
    "to": "pod:hnfm/hnfm-postgres-6cb844c45d-k9qdh"
   },
   {
@@ -20735,11 +19838,6 @@
    "type": "selects",
    "from": "service:hnfm/hnfm-icecast",
    "to": "pod:hnfm/hnfm-liquidsoap-6886c59fc4-gzjkt"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-icecast",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
   },
   {
    "type": "selects",
@@ -20814,11 +19912,6 @@
   {
    "type": "selects",
    "from": "service:hnfm/hnfm-liquidsoap",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-liquidsoap",
    "to": "pod:hnfm/hnfm-postgres-6cb844c45d-k9qdh"
   },
   {
@@ -20885,11 +19978,6 @@
    "type": "selects",
    "from": "service:hnfm/hnfm-minio",
    "to": "pod:hnfm/hnfm-liquidsoap-6886c59fc4-gzjkt"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-minio",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
   },
   {
    "type": "selects",
@@ -20964,11 +20052,6 @@
   {
    "type": "selects",
    "from": "service:hnfm/hnfm-postgres",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-postgres",
    "to": "pod:hnfm/hnfm-postgres-6cb844c45d-k9qdh"
   },
   {
@@ -21035,11 +20118,6 @@
    "type": "selects",
    "from": "service:hnfm/hnfm-redis",
    "to": "pod:hnfm/hnfm-liquidsoap-6886c59fc4-gzjkt"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-redis",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
   },
   {
    "type": "selects",
@@ -21110,11 +20188,6 @@
    "type": "selects",
    "from": "service:hnfm/hnfm-rustfs",
    "to": "pod:hnfm/hnfm-liquidsoap-6886c59fc4-gzjkt"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-rustfs",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
   },
   {
    "type": "selects",
@@ -21185,11 +20258,6 @@
    "type": "selects",
    "from": "service:hnfm/hnfm-web",
    "to": "pod:hnfm/hnfm-liquidsoap-6886c59fc4-gzjkt"
-  },
-  {
-   "type": "selects",
-   "from": "service:hnfm/hnfm-web",
-   "to": "pod:hnfm/hnfm-migrate-7d007950d3fc-lgrvw"
   },
   {
    "type": "selects",

@@ -7,6 +7,7 @@
 import { useMemo } from "react";
 import { useStore, nsColor } from "@/state/store";
 import { ids, type NodeInfo } from "@/model/types";
+import { machineClass, MACHINE_LOOK } from "@/model/hardware";
 import type { IslandLayout } from "@/model/layout";
 import { usePick, useFocus } from "../interact";
 import { PALETTES, tempColor } from "../palette";
@@ -48,7 +49,8 @@ function Island({ island, node }: { island: IslandLayout; node: NodeInfo }) {
   const { active } = useFocus(id);
   const metrics = snapshot.metrics?.nodes?.[node.name] ?? null;
   const controlPlane = node.roles.includes("control-plane");
-  const trim = !node.ready ? pal.rimNotReady : controlPlane ? "#ffcf6e" : active ? pal.rimHot : pal.rim;
+  const look = MACHINE_LOOK[machineClass(node)];
+  const trim = !node.ready ? pal.rimNotReady : controlPlane ? "#ffcf6e" : active ? pal.rimHot : (look.trim ?? pal.rim);
   const mem = gpuMemGB(node.gpuModel);
   const gpuLabel = node.gpuModel?.replace("NVIDIA ", "").replace("GeForce ", "") ?? null;
   const reactorTop = node.capacity.gpus > 0 || node.gpuModel ? 2.6 + (mem / 128) * 3.2 : 0;
@@ -56,7 +58,15 @@ function Island({ island, node }: { island: IslandLayout; node: NodeInfo }) {
   return (
     <group position={island.position}>
       <group {...pick}>
-        <Platform radius={island.radius} trim={trim} active={active} deckColor={node.ready ? undefined : pal.deckNotReady} />
+        <Platform
+          radius={island.radius * look.scale}
+          trim={trim}
+          active={active}
+          segments={look.segments}
+          height={look.height}
+          pylons={look.segments <= 8}
+          deckColor={node.ready ? undefined : pal.deckNotReady}
+        />
       </group>
 
       {island.pads.map((pad) => (
@@ -79,9 +89,11 @@ function Island({ island, node }: { island: IslandLayout; node: NodeInfo }) {
       <Label
         position={[0, Math.max(reactorTop, 2) + 3.2, 0]}
         title={node.box}
-        subtitle={[node.arch, gpuLabel, controlPlane ? "control plane" : null, node.ready ? null : "NOT READY"].filter(Boolean).join(" · ")}
+        subtitle={[look.label, gpuLabel, controlPlane ? "control plane" : null, node.ready ? null : "NOT READY"].filter(Boolean).join(" · ")}
         accent={trim}
         size={1.25}
+        focus={active}
+        screenMin={15}
       />
     </group>
   );

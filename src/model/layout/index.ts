@@ -28,10 +28,10 @@ export function layoutScene(snap: ClusterSnapshot): SceneLayout {
   });
 
   layoutServices(snap, placements);
-  layoutIngresses(snap, extent, placements);
+  const gateways = layoutIngresses(snap, extent, placements);
   layoutVolumes(snap, islands, placements);
   const stations = layoutDistrict(snap, extent);
   for (const s of stations) placements.set(`sys:${s.id}`, { position: s.position, scale: s.radius });
 
-  return { islands, placements, center: [0, 0, 0], ringRadius, extent, zones, stations };
+  return { islands, placements, center: [0, 0, 0], ringRadius, extent, zones, stations, gateways };
 }

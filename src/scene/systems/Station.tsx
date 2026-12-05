@@ -43,7 +43,7 @@ export function Station({
         <Platform radius={station.radius} trim={color} active={active} segments={segments} height={1.8} pylons={segments <= 8} />
       </group>
       {children}
-      <Label position={[0, labelY, 0]} title={title} subtitle={subtitle ?? sub} accent={color} size={1.15} />
+      <Label position={[0, labelY, 0]} title={title} subtitle={subtitle ?? sub} accent={color} size={1.15} focus={active} screenMin={13} />
     </group>
   );
 }

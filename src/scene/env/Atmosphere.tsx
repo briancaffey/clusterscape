@@ -45,7 +45,8 @@ export function Atmosphere() {
           <group key={z.subnet}>
             <mesh position={[0, FLOOR + 0.05, 0]} rotation={[-Math.PI / 2, 0, 0]}>
               {/* ring arc on the floor under the neighbourhood (theta measured like the layout: +x toward +z) */}
-              <ringGeometry args={[r - 0.35, r + 0.35, 96, 1, -z.arc[1], z.arc[1] - z.arc[0]]} />
+              {/* small gaps at both ends keep neighbouring subnets visibly separate */}
+              <ringGeometry args={[r - 0.35, r + 0.35, 96, 1, -z.arc[1] + 0.06, Math.max(0.05, z.arc[1] - z.arc[0] - 0.12)]} />
               <meshBasicMaterial color={night ? "#2fd3ff" : "#3d6fb0"} transparent opacity={night ? 0.35 : 0.5} toneMapped={false} />
             </mesh>
             <Text

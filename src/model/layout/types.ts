@@ -34,6 +34,16 @@ export interface ZoneLayout {
   radius: number;
 }
 
+/** A structure that hosts many ingresses (the Traefik arch, the tailnet mast). */
+export interface GatewayLayout {
+  id: "traefik" | "tailnet";
+  position: Vec3; // base centre on the floor of the structure
+  rotationY: number; // face points at the archipelago centre
+  width: number;
+  height: number;
+  count: number;
+}
+
 export interface SceneLayout {
   islands: IslandLayout[];
   placements: Map<string, Placement>; // entity id -> where it lives
@@ -42,4 +52,5 @@ export interface SceneLayout {
   extent: number; // radius that contains every island
   zones: ZoneLayout[];
   stations: StationLayout[];
+  gateways: GatewayLayout[];
 }
