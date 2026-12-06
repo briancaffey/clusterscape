@@ -17,12 +17,21 @@ import { writeFileSync, mkdirSync } from "node:fs";
 // KUBECTL overrides the command, e.g. KUBECTL="ssh a3 k3s kubectl" for local
 // dev from a laptop whose kubectl can't reach the API directly.
 const [KUBECTL, ...KUBECTL_PREFIX] = (process.env.KUBECTL ?? "kubectl").split(/\s+/);
-const get = (kind, flags = ["-A"]) =>
-  JSON.parse(
-    execFileSync(KUBECTL, [...KUBECTL_PREFIX, "get", kind, ...flags, "-o", "json"], {
-      maxBuffer: 256 * 1024 * 1024,
-    }),
-  ).items;
+// One kubectl call for every kind (was one process per kind — 12 per
+// collection, ~60k process starts/day from the in-cluster bridge). Items come
+// back as a single List; `get(kind)` picks its kind out of it.
+const KINDS = {
+  nodes: "Node", namespaces: "Namespace", deployments: "Deployment",
+  statefulsets: "StatefulSet", daemonsets: "DaemonSet", pods: "Pod",
+  services: "Service", ingresses: "Ingress", pvc: "PersistentVolumeClaim",
+  pv: "PersistentVolume", events: "Event",
+};
+const ALL = JSON.parse(
+  execFileSync(KUBECTL, [...KUBECTL_PREFIX, "get", Object.keys(KINDS).join(","), "-A", "-o", "json"], {
+    maxBuffer: 512 * 1024 * 1024,
+  }),
+).items;
+const get = (kind) => ALL.filter((i) => i.kind === KINDS[kind]);
 
 const ANNOTATION_ALLOWLIST = [/^gethomepage\.dev\//, /^argocd\.argoproj\.io\/sync-wave$/];
 const pickAnnotations = (meta) =>

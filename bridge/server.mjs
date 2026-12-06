@@ -37,15 +37,18 @@ const MIME = {
 let current = null;
 const clients = new Set();
 
+// Collect only while someone is looking: an open /api/stream, or an
+// /api/snapshot request in the last IDLE_MS. Idle = zero process starts.
+const IDLE_MS = Number(process.env.IDLE_MS ?? 120000);
+let lastWanted = 0;
+const wanted = () => clients.size > 0 || Date.now() - lastWanted < IDLE_MS;
+
 function collect() {
+  if (!wanted()) return;
   try {
     // the snapshot script writes public/data/cluster.json — reuse it verbatim
     execFileSync("node", [SNAPSHOT_SCRIPT], { stdio: ["ignore", "ignore", "inherit"] });
-    current = JSON.parse(
-      execFileSync("cat", [join(dirname(SNAPSHOT_SCRIPT), "..", "public", "data", "cluster.json")], {
-        maxBuffer: 256 * 1024 * 1024,
-      }).toString(),
-    );
+    current = JSON.parse(readFileSync(join(dirname(SNAPSHOT_SCRIPT), "..", "public", "data", "cluster.json"), "utf8"));
     const frame = `data: ${JSON.stringify(current)}\n\n`;
     for (const res of clients) res.write(frame);
     console.error(`[bridge] snapshot ${current.meta.capturedAt} → ${clients.size} client(s)`);
@@ -54,6 +57,7 @@ function collect() {
   }
 }
 
+lastWanted = Date.now(); // one collection at start-up so the first visitor gets data
 collect();
 setInterval(collect, INTERVAL);
 
@@ -92,13 +96,19 @@ createServer((req, res) => {
     res.writeHead(systems ? 200 : process.env.SYSTEMS_LIVE === "1" ? 503 : 404, { "Content-Type": "application/json", ...cors });
     res.end(systems ? JSON.stringify(systems) : '{"error":"no systems yet"}');
   } else if (req.url === "/api/snapshot") {
+    // a stale snapshot (bridge was idle) gets refreshed on the spot
+    const stale = !current || Date.now() - lastWanted > IDLE_MS;
+    lastWanted = Date.now();
+    if (stale) collect();
     res.writeHead(current ? 200 : 503, { "Content-Type": "application/json", ...cors });
     res.end(current ? JSON.stringify(current) : '{"error":"no snapshot yet"}');
   } else if (req.url === "/api/stream") {
     res.writeHead(200, { "Content-Type": "text/event-stream", Connection: "keep-alive", ...cors });
     res.write(":\n\n");
-    if (current) res.write(`data: ${JSON.stringify(current)}\n\n`);
+    const stale = !current || (clients.size === 0 && Date.now() - lastWanted > IDLE_MS);
     clients.add(res);
+    if (stale) collect(); // writes the fresh frame to every client, this one included
+    else if (current) res.write(`data: ${JSON.stringify(current)}\n\n`);
     req.on("close", () => clients.delete(res));
   } else if (STATIC_DIR) {
     const url = (req.url ?? "/").split("?")[0];
