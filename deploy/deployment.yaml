@@ -32,7 +32,7 @@ spec:
           ports:
             - { name: http, containerPort: 8080 }
           readinessProbe:
-            httpGet: { path: /api/snapshot, port: http }
+            httpGet: { path: /healthz, port: http }
             initialDelaySeconds: 10
             periodSeconds: 15
             # a full-cluster capture can briefly block the handler; 1s (the

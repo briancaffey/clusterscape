@@ -92,6 +92,11 @@ createServer((req, res) => {
     "Access-Control-Allow-Origin": "*",
     "Cache-Control": "no-store",
   };
+  if (req.url === "/healthz") {
+    // probes use this: it must not count as someone watching the snapshot
+    res.writeHead(current ? 200 : 503, { "Content-Type": "text/plain", ...cors });
+    return res.end(current ? "ok" : "no snapshot yet");
+  }
   if (req.url === "/api/systems") {
     res.writeHead(systems ? 200 : process.env.SYSTEMS_LIVE === "1" ? 503 : 404, { "Content-Type": "application/json", ...cors });
     res.end(systems ? JSON.stringify(systems) : '{"error":"no systems yet"}');
